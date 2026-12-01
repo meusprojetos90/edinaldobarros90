@@ -35,6 +35,9 @@ def commit(msg):
 
 def puxar():
     antes = git("rev-parse", "HEAD").stdout.strip()
+    ramo = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    if not git("ls-remote", "--heads", "origin", ramo, ok=True).stdout.strip():
+        return antes, antes  # GitHub ainda vazio: nada para baixar
     r = git("pull", "--rebase", "--autostash", ok=True)
     if r.returncode != 0:
         git("rebase", "--abort", ok=True)
@@ -48,7 +51,7 @@ acao = sys.argv[1] if len(sys.argv) > 1 else ""
 if acao == "salvar":
     salvou = commit(sys.argv[2] if len(sys.argv) > 2 else "")
     puxar()
-    git("push")
+    git("push", "-u", "origin", "HEAD")
     print("SALVO no GitHub." if salvou else "Nada novo para salvar; GitHub já está em dia.")
 elif acao == "atualizar":
     commit("")  # guarda o trabalho local antes de baixar
