@@ -1,0 +1,130 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .lg-grupo {
+      position: absolute; left: 0; right: 0; top: 1100px; text-align: center; opacity: 0; visibility: hidden;
+      font-family: "Montserrat", sans-serif; font-weight: 900; font-size: 66px; line-height: 1.1;
+      color: #FBF3E2; -webkit-text-stroke: 14px #16193A; paint-order: stroke fill; overflow: visible;
+      padding: 0 120px;
+    }
+    .lg-p { display: inline-block; text-shadow: 0 6px 0 rgba(22,25,58,0.6); }
+  </style>
+  <div id="root" data-composition-id="legendas" data-width="1080" data-height="1920">
+    <div id="lg-g0" class="lg-grupo"><span id="lg-w0" class="lg-p">TUDO</span> <span id="lg-w1" class="lg-p">O</span> <span id="lg-w2" class="lg-p">QUE</span></div>
+    <div id="lg-g1" class="lg-grupo"><span id="lg-w3" class="lg-p">VOCÊ</span> <span id="lg-w4" class="lg-p">VIVE</span></div>
+    <div id="lg-g2" class="lg-grupo"><span id="lg-w5" class="lg-p">FICA</span> <span id="lg-w6" class="lg-p">GRAVADO</span> <span id="lg-w7" class="lg-p">NA</span></div>
+    <div id="lg-g3" class="lg-grupo"><span id="lg-w8" class="lg-p">ALMA.</span></div>
+    <div id="lg-g4" class="lg-grupo"><span id="lg-w9" class="lg-p">IMAGENS,</span></div>
+    <div id="lg-g5" class="lg-grupo"><span id="lg-w10" class="lg-p">CORES,</span></div>
+    <div id="lg-g6" class="lg-grupo"><span id="lg-w11" class="lg-p">SONS,</span></div>
+    <div id="lg-g7" class="lg-grupo"><span id="lg-w12" class="lg-p">CHEIROS,</span></div>
+    <div id="lg-g8" class="lg-grupo"><span id="lg-w13" class="lg-p">EMOÇÕES.</span></div>
+    <div id="lg-g9" class="lg-grupo"><span id="lg-w14" class="lg-p">E</span> <span id="lg-w15" class="lg-p">É</span> <span id="lg-w16" class="lg-p">LÁ</span></div>
+    <div id="lg-g10" class="lg-grupo"><span id="lg-w17" class="lg-p">QUE</span> <span id="lg-w18" class="lg-p">A</span> <span id="lg-w19" class="lg-p">TERAPIA</span></div>
+    <div id="lg-g11" class="lg-grupo"><span id="lg-w20" class="lg-p">DE</span> <span id="lg-w21" class="lg-p">REGRESSÃO</span></div>
+    <div id="lg-g12" class="lg-grupo"><span id="lg-w22" class="lg-p">VAI</span> <span id="lg-w23" class="lg-p">BUSCAR</span> <span id="lg-w24" class="lg-p">A</span></div>
+    <div id="lg-g13" class="lg-grupo"><span id="lg-w25" class="lg-p">ORIGEM</span> <span id="lg-w26" class="lg-p">DA</span> <span id="lg-w27" class="lg-p">DOR.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#lg-g0", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 0.561);
+    tl.to("#lg-w0", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 0.641);
+    tl.to("#lg-w0", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 0.812);
+    tl.to("#lg-w1", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 0.855);
+    tl.to("#lg-w1", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 0.897);
+    tl.to("#lg-w2", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 0.940);
+    tl.to("#lg-w2", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 0.983);
+    tl.to("#lg-g0", { opacity: 0, duration: 0.1, ease: "power2.in" }, 0.845);
+    tl.set("#lg-g0", { opacity: 0, visibility: "hidden" }, 0.945);
+    tl.fromTo("#lg-g1", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 0.945);
+    tl.to("#lg-w3", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 1.025);
+    tl.to("#lg-w3", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 1.196);
+    tl.to("#lg-w4", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 1.239);
+    tl.to("#lg-w4", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 1.452);
+    tl.to("#lg-g1", { opacity: 0, duration: 0.1, ease: "power2.in" }, 1.656);
+    tl.set("#lg-g1", { opacity: 0, visibility: "hidden" }, 1.756);
+    tl.fromTo("#lg-g2", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 1.756);
+    tl.to("#lg-w5", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 1.836);
+    tl.to("#lg-w5", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 2.092);
+    tl.to("#lg-w6", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 2.177);
+    tl.to("#lg-w6", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 2.732);
+    tl.to("#lg-w7", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 2.775);
+    tl.to("#lg-w7", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 2.860);
+    tl.to("#lg-g2", { opacity: 0, duration: 0.1, ease: "power2.in" }, 2.723);
+    tl.set("#lg-g2", { opacity: 0, visibility: "hidden" }, 2.823);
+    tl.fromTo("#lg-g3", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 2.823);
+    tl.to("#lg-w8", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 2.903);
+    tl.to("#lg-w8", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 3.220);
+    tl.to("#lg-g3", { opacity: 0, duration: 0.1, ease: "power2.in" }, 3.620);
+    tl.set("#lg-g3", { opacity: 0, visibility: "hidden" }, 3.720);
+    tl.fromTo("#lg-g4", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 3.880);
+    tl.to("#lg-w9", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 3.960);
+    tl.to("#lg-w9", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 4.664);
+    tl.to("#lg-g4", { opacity: 0, duration: 0.1, ease: "power2.in" }, 4.633);
+    tl.set("#lg-g4", { opacity: 0, visibility: "hidden" }, 4.733);
+    tl.fromTo("#lg-g5", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 4.733);
+    tl.to("#lg-w10", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 4.813);
+    tl.to("#lg-w10", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 5.261);
+    tl.to("#lg-g5", { opacity: 0, duration: 0.1, ease: "power2.in" }, 5.273);
+    tl.set("#lg-g5", { opacity: 0, visibility: "hidden" }, 5.373);
+    tl.fromTo("#lg-g6", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 5.373);
+    tl.to("#lg-w11", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 5.453);
+    tl.to("#lg-w11", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 6.050);
+    tl.to("#lg-g6", { opacity: 0, duration: 0.1, ease: "power2.in" }, 6.041);
+    tl.set("#lg-g6", { opacity: 0, visibility: "hidden" }, 6.141);
+    tl.fromTo("#lg-g7", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 6.141);
+    tl.to("#lg-w12", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 6.221);
+    tl.to("#lg-w12", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 6.861);
+    tl.to("#lg-g7", { opacity: 0, duration: 0.1, ease: "power2.in" }, 6.809);
+    tl.set("#lg-g7", { opacity: 0, visibility: "hidden" }, 6.909);
+    tl.fromTo("#lg-g8", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 6.909);
+    tl.to("#lg-w13", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 6.989);
+    tl.to("#lg-w13", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 7.603);
+    tl.to("#lg-g8", { opacity: 0, duration: 0.1, ease: "power2.in" }, 8.003);
+    tl.set("#lg-g8", { opacity: 0, visibility: "hidden" }, 8.103);
+    tl.fromTo("#lg-g9", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 8.216);
+    tl.to("#lg-w14", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 8.296);
+    tl.to("#lg-w14", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 8.424);
+    tl.to("#lg-w15", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 8.467);
+    tl.to("#lg-w15", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 8.552);
+    tl.to("#lg-w16", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 8.595);
+    tl.to("#lg-w16", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 8.765);
+    tl.to("#lg-g9", { opacity: 0, duration: 0.1, ease: "power2.in" }, 8.671);
+    tl.set("#lg-g9", { opacity: 0, visibility: "hidden" }, 8.771);
+    tl.fromTo("#lg-g10", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 8.771);
+    tl.to("#lg-w17", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 8.851);
+    tl.to("#lg-w17", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 8.893);
+    tl.to("#lg-w18", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 8.936);
+    tl.to("#lg-w18", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 8.979);
+    tl.to("#lg-w19", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 9.021);
+    tl.to("#lg-w19", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 9.448);
+    tl.to("#lg-g10", { opacity: 0, duration: 0.1, ease: "power2.in" }, 9.311);
+    tl.set("#lg-g10", { opacity: 0, visibility: "hidden" }, 9.411);
+    tl.fromTo("#lg-g11", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 9.411);
+    tl.to("#lg-w20", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 9.491);
+    tl.to("#lg-w20", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 9.533);
+    tl.to("#lg-w21", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 9.619);
+    tl.to("#lg-w21", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 10.173);
+    tl.to("#lg-g11", { opacity: 0, duration: 0.1, ease: "power2.in" }, 10.164);
+    tl.set("#lg-g11", { opacity: 0, visibility: "hidden" }, 10.264);
+    tl.fromTo("#lg-g12", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 10.264);
+    tl.to("#lg-w22", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 10.344);
+    tl.to("#lg-w22", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 10.600);
+    tl.to("#lg-w23", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 10.643);
+    tl.to("#lg-w23", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 10.984);
+    tl.to("#lg-w24", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 11.027);
+    tl.to("#lg-w24", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 11.069);
+    tl.to("#lg-g12", { opacity: 0, duration: 0.1, ease: "power2.in" }, 10.932);
+    tl.set("#lg-g12", { opacity: 0, visibility: "hidden" }, 11.032);
+    tl.fromTo("#lg-g13", { opacity: 0, scale: 0.86, visibility: "visible" }, { opacity: 1, scale: 1, duration: 0.14, ease: "back.out(3)" }, 11.032);
+    tl.to("#lg-w25", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 11.112);
+    tl.to("#lg-w25", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 11.453);
+    tl.to("#lg-w26", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 11.496);
+    tl.to("#lg-w26", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 11.581);
+    tl.to("#lg-w27", { color: "#F5C870", scale: 1.08, duration: 0.06 }, 11.624);
+    tl.to("#lg-w27", { color: "#FBF3E2", scale: 1, duration: 0.08 }, 11.854);
+    tl.to("#lg-g13", { opacity: 0, duration: 0.1, ease: "power2.in" }, 12.254);
+    tl.set("#lg-g13", { opacity: 0, visibility: "hidden" }, 12.354);
+    window.__timelines["legendas"] = tl;
+  </script>
+</template>

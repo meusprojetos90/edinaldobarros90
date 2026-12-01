@@ -1,0 +1,56 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #divan-fundo { background: linear-gradient(180deg, #f1d7a4 0%, #e2bd80 64%, #a67a4c 64%, #8d6440 100%); }
+  </style>
+  <div id="root" data-composition-id="divan" data-width="1080" data-height="1920">
+    <div id="divan-fundo" class="cena-fundo"></div>
+    <svg id="divan-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <defs>
+        <radialGradient id="divan-luz"><stop offset="0" stop-color="#fff6d8"/><stop offset="0.5" stop-color="#f5c870" stop-opacity="0.6"/><stop offset="1" stop-color="#f5c870" stop-opacity="0"/></radialGradient>
+      </defs>
+      <!-- abajur de sal -->
+      <circle cx="930" cy="760" r="150" fill="url(#divan-luz)"/>
+      <path d="M890 820 Q880 740 930 700 Q980 740 970 820 Z" fill="#f2a65a" stroke="#1d1a2b" stroke-width="6"/>
+      <rect x="880" y="820" width="100" height="26" rx="6" fill="#6b4a30" stroke="#1d1a2b" stroke-width="6"/>
+      <!-- caminho dourado até a origem -->
+      <path id="divan-caminho" d="M330 930 C220 860 420 800 320 730 C220 660 400 610 280 560" fill="none" stroke="#e0a63f" stroke-width="9" stroke-linecap="round" stroke-dasharray="4 22"/>
+      <circle id="divan-origem" cx="280" cy="560" r="48" fill="url(#divan-luz)"/>
+      <!-- divã -->
+      <rect x="90" y="1010" width="560" height="110" rx="40" fill="#c9a87a" stroke="#1d1a2b" stroke-width="8"/>
+      <path d="M90 1060 Q60 940 150 930 L210 1010 Z" fill="#c9a87a" stroke="#1d1a2b" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M130 1120 L120 1170 M610 1120 L620 1170" stroke="#1d1a2b" stroke-width="12" stroke-linecap="round"/>
+      <!-- paciente deitado -->
+      <g transform="translate(600 1010) rotate(-90) scale(1.05)"><g id="divan-paciente-slot"></g></g>
+      <!-- terapeuta sentado -->
+      <g transform="translate(830 1200) scale(1.15)"><g id="divan-terapeuta-slot"></g></g>
+      <g transform="translate(830 1200)">
+        <rect x="-110" y="-150" width="220" height="70" rx="18" fill="#7a5638" stroke="#1d1a2b" stroke-width="8"/>
+        <rect x="-110" y="-320" width="40" height="230" rx="16" fill="#7a5638" stroke="#1d1a2b" stroke-width="8"/>
+        <path d="M-80 -80 L-90 0 M80 -80 L90 0" stroke="#1d1a2b" stroke-width="12" stroke-linecap="round"/>
+      </g>
+      <g id="divan-prancheta" transform="translate(735 980) rotate(-18)"><rect x="-45" y="-60" width="90" height="120" rx="8" fill="#fffdf6" stroke="#1d1a2b" stroke-width="6"/><path d="M-28 -30 L28 -30 M-28 -6 L28 -6 M-28 18 L14 18" stroke="#c9c3b8" stroke-width="7" stroke-linecap="round"/></g>
+      <rect x="0" y="1340" width="1080" height="580" fill="#6e4d31" opacity="0.45"/>
+    </svg>
+    <h1 id="divan-titulo" class="titulo claro clip" data-start="0" data-duration="3.9"><span>Regressão</span></h1>
+  </div>
+  <script>
+    document.querySelector("#divan-paciente-slot").innerHTML = Boneco.svg("dp", { tipo: "voce", humor: "sereno" });
+    document.querySelector("#divan-terapeuta-slot").innerHTML = Boneco.svg("dt", { tipo: "terapeuta", humor: "neutro" });
+    document.querySelector("#dt-pernas").setAttribute("opacity", "0");
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#divan-titulo span", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0);
+    // "regressão": o terapeuta olha para o paciente e o caminho começa a se desenhar
+    tl.fromTo("#dt-cabeca", { rotation: 0, svgOrigin: "0 -280" }, { rotation: -12, svgOrigin: "0 -280", duration: 0.5, ease: "sine.out" }, 0.3);
+    tl.fromTo("#dt-bracoE", { rotation: 0, svgOrigin: "0 0" }, { rotation: -40, svgOrigin: "0 0", duration: 0.5, ease: "back.out(2)" }, 0.35);
+    Boneco.humor(tl, "dt", "neutro", "sereno", 0.9);
+    tl.fromTo("#divan-caminho", { strokeDashoffset: 0, opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.95);
+    tl.fromTo("#divan-caminho", { strokeDasharray: "0 900" }, { strokeDasharray: "900 0", duration: 1.5, ease: "power1.inOut" }, 0.95);
+    // "buscar a origem": a origem acende
+    tl.fromTo("#divan-origem", { scale: 0, svgOrigin: "280 560" }, { scale: 2.2, svgOrigin: "280 560", duration: 0.5, ease: "back.out(2)" }, 2.9);
+    tl.to("#divan-origem", { scale: 1.8, svgOrigin: "280 560", duration: 0.5, ease: "sine.inOut" }, 3.4);
+    Boneco.respira(tl, "dp", 3.9);
+    Boneco.respira(tl, "dt", 3.9, 0.4);
+    window.__timelines["divan"] = tl;
+  </script>
+</template>

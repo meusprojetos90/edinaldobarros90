@@ -1,0 +1,18 @@
+{
+ "motor": "heygen",
+ "voz_heygen": "a3a4aa242aaf431ea8ec2c4b3bb332fa",
+ "falas": [
+  "A Marina tinha pavor de água desde criança.",
+  "Fez todos os exames. Nenhum explicava.",
+  "Na terapia de regressão, ela fechou os olhos...",
+  "e se viu num navio, no meio de uma tempestade.",
+  "Hoje, ela entra no mar sorrindo."
+ ],
+ "pausas": [
+  0.25,
+  0.25,
+  0.25,
+  0.25,
+  0.25
+ ]
+}

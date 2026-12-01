@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #exames-fundo { background: linear-gradient(180deg, #f3ddb0 0%, #e8c98f 62%, #b98a55 62%, #9c7146 100%); }
+  </style>
+  <div id="root" data-composition-id="exames" data-width="1080" data-height="1920">
+    <div id="exames-fundo" class="cena-fundo"></div>
+    <svg id="exames-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <!-- quadro na parede e luz de consultório -->
+      <rect x="90" y="560" width="230" height="170" rx="8" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="7"/>
+      <path d="M205 590 L205 700 M150 645 L260 645" stroke="#d9534f" stroke-width="22"/>
+      <g transform="translate(330 1190) scale(1.4)"><g id="exames-boneco-slot"></g></g>
+      <!-- prancheta de exames -->
+      <g id="exames-prancheta" transform="translate(790 880)">
+        <rect x="-170" y="-230" width="340" height="440" rx="18" fill="#8a5a33" stroke="#1d1a2b" stroke-width="8"/>
+        <rect x="-140" y="-190" width="280" height="370" rx="6" fill="#fffdf6" stroke="#1d1a2b" stroke-width="5"/>
+        <rect x="-60" y="-250" width="120" height="44" rx="10" fill="#c9c3b8" stroke="#1d1a2b" stroke-width="6"/>
+        <text x="0" y="-130" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="40" fill="#1d1a2b">EXAMES</text>
+        <g id="exames-l1"><path d="M-110 -70 L60 -70" stroke="#c9c3b8" stroke-width="12" stroke-linecap="round"/><path d="M80 -84 L94 -64 L120 -96" stroke="#4f9d8a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g id="exames-l2"><path d="M-110 0 L40 0" stroke="#c9c3b8" stroke-width="12" stroke-linecap="round"/><path d="M80 -14 L94 6 L120 -26" stroke="#4f9d8a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g id="exames-l3"><path d="M-110 70 L70 70" stroke="#c9c3b8" stroke-width="12" stroke-linecap="round"/><path d="M80 56 L94 76 L120 44" stroke="#4f9d8a" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <text id="exames-normal" x="0" y="150" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="38" fill="#4f9d8a">TUDO NORMAL</text>
+      </g>
+      <text id="exames-interroga" x="330" y="560" text-anchor="middle" font-family="Playfair Display" font-weight="900" font-size="170" fill="#e0a63f" stroke="#1d1a2b" stroke-width="10" paint-order="stroke">?</text>
+      <rect x="0" y="1340" width="1080" height="580" fill="#6e4d31" opacity="0.45"/>
+    </svg>
+    <h1 id="exames-titulo" class="titulo claro clip" data-start="0" data-duration="5.25"><span>E os exames?</span></h1>
+  </div>
+  <script>
+    document.querySelector("#exames-boneco-slot").innerHTML = Boneco.svg("ge", { tipo: "voce", humor: "neutro" });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#exames-titulo span", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0);
+    // "dor emocional": mão no peito, rosto triste
+    Boneco.humor(tl, "ge", "neutro", "triste", 1.35);
+    tl.fromTo("#ge-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: 95, svgOrigin: "0 0", duration: 0.45, ease: "back.out(2)" }, 1.4);
+    tl.fromTo("#ge-cabeca", { rotation: 0, svgOrigin: "0 -280" }, { rotation: 8, svgOrigin: "0 -280", duration: 0.6, ease: "sine.out" }, 1.45);
+    // "causa física... exames": a prancheta entra e marca tudo ok
+    tl.fromTo("#exames-prancheta", { x: 1290, y: 880, rotation: 12, svgOrigin: "790 880" }, { x: 790, y: 880, rotation: -3, svgOrigin: "790 880", duration: 0.6, ease: "back.out(1.6)" }, 2.7);
+    ["#exames-l1", "#exames-l2", "#exames-l3"].forEach((id, i) => {
+      tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: 0.15 }, 3.4 + i * 0.22);
+    });
+    tl.fromTo("#exames-normal", { opacity: 0, scale: 0.6, svgOrigin: "790 1030" }, { opacity: 1, scale: 1, svgOrigin: "790 1030", duration: 0.3, ease: "back.out(3)" }, 4.1);
+    // "encontrem": não acharam nada — interrogação e cabeça olhando para a prancheta
+    Boneco.humor(tl, "ge", "triste", "pensativo", 4.45);
+    tl.to("#ge-cabeca", { rotation: -6, svgOrigin: "0 -280", duration: 0.4, ease: "power2.out" }, 4.5);
+    tl.fromTo("#exames-interroga", { opacity: 0, scale: 0.3, svgOrigin: "330 520" }, { opacity: 1, scale: 1, svgOrigin: "330 520", duration: 0.35, ease: "back.out(3)" }, 4.55);
+    Boneco.respira(tl, "ge", 5);
+    window.__timelines["exames"] = tl;
+  </script>
+</template>

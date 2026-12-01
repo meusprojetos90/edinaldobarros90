@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #tecnicas-fundo { background: radial-gradient(65% 42% at 50% 48%, #34397a 0%, #1e2254 55%, #101230 100%); }
+  </style>
+  <div id="root" data-composition-id="tecnicas" data-width="1080" data-height="1920">
+    <div id="tecnicas-fundo" class="cena-fundo"></div>
+    <svg id="tecnicas-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <!-- cartão 1: hipnose -->
+      <g id="tecnicas-c1">
+        <rect x="70" y="560" width="290" height="330" rx="28" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="8"/>
+        <path d="M215 600 L215 720" stroke="#1d1a2b" stroke-width="5"/><circle cx="215" cy="596" r="8" fill="#1d1a2b"/>
+        <circle cx="215" cy="740" r="28" fill="#e0a63f" stroke="#1d1a2b" stroke-width="6"/>
+        <text x="215" y="840" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="38" fill="#1d1a2b">HIPNOSE</text>
+      </g>
+      <!-- cartão 2: naturalistas -->
+      <g id="tecnicas-c2">
+        <rect x="395" y="560" width="290" height="330" rx="28" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="8"/>
+        <path d="M540 760 C470 740 470 640 560 620 C600 680 600 750 540 760 Z" fill="#4f9d8a" stroke="#1d1a2b" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M540 760 Q545 700 565 640" stroke="#1d1a2b" stroke-width="5" fill="none"/>
+        <path d="M455 690 Q480 680 470 660 M610 700 Q640 690 625 670" stroke="#8c7bc4" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <text x="540" y="840" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="32" fill="#1d1a2b">NATURALISTA</text>
+      </g>
+      <!-- cartão 3: mistura -->
+      <g id="tecnicas-c3">
+        <rect x="720" y="560" width="290" height="330" rx="28" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="8"/>
+        <circle cx="825" cy="710" r="26" fill="#e0a63f" stroke="#1d1a2b" stroke-width="6"/>
+        <text x="865" y="725" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="48" fill="#1d1a2b">+</text>
+        <path d="M915 740 C875 730 875 670 925 660 C950 690 950 735 915 740 Z" fill="#4f9d8a" stroke="#1d1a2b" stroke-width="6"/>
+        <text x="865" y="840" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="38" fill="#1d1a2b">MISTURA</text>
+      </g>
+      <g transform="translate(540 1200) scale(0.72)"><g class="boneco-luz"><g id="tecnicas-boneco-slot"></g></g></g>
+      <rect x="0" y="1340" width="1080" height="580" fill="#0e1028" opacity="0.5"/>
+    </svg>
+    <h1 id="tecnicas-titulo" class="titulo clip" data-start="0" data-duration="6.6"><span>Várias</span><br /><span>técnicas</span></h1>
+  </div>
+  <script>
+    document.querySelector("#tecnicas-boneco-slot").innerHTML = Boneco.svg("tc", { tipo: "voce", humor: "curioso" });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#tecnicas-titulo span", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.1 }, 0);
+    const cartoes = [["#tecnicas-c1", 2.5, "215 725"], ["#tecnicas-c2", 3.4, "540 725"], ["#tecnicas-c3", 4.9, "865 725"]];
+    cartoes.forEach(([id, t, o]) => {
+      tl.fromTo(id, { opacity: 0, scale: 0.5, rotation: -8, svgOrigin: o }, { opacity: 1, scale: 1, rotation: 0, svgOrigin: o, duration: 0.4, ease: "back.out(2.4)" }, t);
+    });
+    // a cabeça do boneco acompanha os cartões
+    tl.fromTo("#tc-cabeca", { rotation: 0, svgOrigin: "0 -280" }, { rotation: -14, svgOrigin: "0 -280", duration: 0.35, ease: "sine.out" }, 2.5);
+    tl.to("#tc-cabeca", { rotation: 0, svgOrigin: "0 -280", duration: 0.35, ease: "sine.out" }, 3.4);
+    tl.to("#tc-cabeca", { rotation: 14, svgOrigin: "0 -280", duration: 0.35, ease: "sine.out" }, 4.9);
+    // "das duas": entende e sorri
+    Boneco.humor(tl, "tc", "curioso", "feliz", 5.75);
+    tl.to("#tc-cabeca", { rotation: 0, svgOrigin: "0 -280", duration: 0.4, ease: "back.out(2)" }, 5.8);
+    Boneco.respira(tl, "tc", 6.6);
+    window.__timelines["tecnicas"] = tl;
+  </script>
+</template>

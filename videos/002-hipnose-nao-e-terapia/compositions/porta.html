@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #porta-fundo { background: radial-gradient(55% 40% at 50% 50%, #3a2f6e 0%, #1c1d48 55%, #0f1030 100%); }
+  </style>
+  <div id="root" data-composition-id="porta" data-width="1080" data-height="1920">
+    <div id="porta-fundo" class="cena-fundo"></div>
+    <svg id="porta-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <defs>
+        <radialGradient id="porta-luz"><stop offset="0" stop-color="#fff6d8"/><stop offset="0.45" stop-color="#f5c870" stop-opacity="0.75"/><stop offset="1" stop-color="#f5c870" stop-opacity="0"/></radialGradient>
+        <linearGradient id="porta-vao" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6d8"/><stop offset="1" stop-color="#f5c870"/></linearGradient>
+      </defs>
+      <circle id="porta-halo" cx="540" cy="900" r="420" fill="url(#porta-luz)"/>
+      <!-- vão luminoso + batente -->
+      <rect x="390" y="640" width="300" height="540" fill="url(#porta-vao)"/>
+      <rect x="380" y="630" width="320" height="560" fill="none" stroke="#1d1a2b" stroke-width="12"/>
+      <!-- folha da porta (abre pela dobradiça da esquerda) -->
+      <g id="porta-folha">
+        <rect x="390" y="640" width="300" height="540" fill="#7a5638" stroke="#1d1a2b" stroke-width="8"/>
+        <rect x="425" y="680" width="230" height="200" fill="none" stroke="#5e3b20" stroke-width="8"/>
+        <rect x="425" y="920" width="230" height="220" fill="none" stroke="#5e3b20" stroke-width="8"/>
+        <circle cx="650" cy="910" r="14" fill="#e0a63f" stroke="#1d1a2b" stroke-width="5"/>
+      </g>
+      <g transform="translate(200 1210) scale(1.15)"><g class="boneco-luz"><g id="porta-terap-slot"></g></g></g>
+      <g id="porta-voce"><g transform="translate(880 1210) scale(1.15)"><g class="boneco-luz"><g id="porta-voce-slot"></g></g></g></g>
+      <rect x="0" y="1340" width="1080" height="580" fill="#0e1028" opacity="0.5"/>
+    </svg>
+    <h1 id="porta-titulo" class="titulo clip" data-start="0" data-duration="7.3"><span>Só a porta</span><br /><span>de entrada</span></h1>
+  </div>
+  <script>
+    document.querySelector("#porta-terap-slot").innerHTML = Boneco.svg("pt", { tipo: "terapeuta", humor: "neutro" });
+    document.querySelector("#porta-voce-slot").innerHTML = Boneco.svg("pv", { tipo: "voce", humor: "curioso" });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#porta-titulo span", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.1 }, 0);
+    tl.fromTo("#porta-halo", { opacity: 0.15, scale: 0.6, svgOrigin: "540 900" }, { opacity: 0.15, scale: 0.6, svgOrigin: "540 900", duration: 0.01 }, 0);
+    // "porta": o Terapeuta estende a mão e a porta abre
+    tl.fromTo("#pt-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: -70, svgOrigin: "0 0", duration: 0.45, ease: "back.out(2)" }, 2.3);
+    Boneco.humor(tl, "pt", "neutro", "feliz", 2.4);
+    tl.fromTo("#porta-folha", { scaleX: 1, svgOrigin: "390 910" }, { scaleX: 0.14, svgOrigin: "390 910", duration: 0.7, ease: "power2.inOut" }, 2.65);
+    tl.to("#porta-halo", { opacity: 1, scale: 1, svgOrigin: "540 900", duration: 0.8, ease: "power3.out" }, 2.85);
+    Boneco.humor(tl, "pv", "curioso", "surpreso", 3.0);
+    // "acontece depois, lá dentro": o Você atravessa para a luz
+    Boneco.humor(tl, "pv", "surpreso", "sereno", 4.6);
+    tl.fromTo("#porta-voce", { x: 0, y: 0, scale: 1, opacity: 1, svgOrigin: "880 1210" }, { x: -340, y: -40, scale: 0.8, svgOrigin: "880 1210", duration: 1.3, ease: "power1.inOut" }, 4.75);
+    tl.to("#porta-voce", { opacity: 0, duration: 0.4, ease: "power2.in" }, 5.95);
+    tl.to("#porta-halo", { scale: 1.25, svgOrigin: "540 900", duration: 0.4, ease: "power2.out" }, 6.0);
+    Boneco.respira(tl, "pt", 7.3);
+    window.__timelines["porta"] = tl;
+  </script>
+</template>

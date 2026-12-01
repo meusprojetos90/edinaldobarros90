@@ -1,0 +1,16 @@
+{
+ "motor": "heygen",
+ "voz_heygen": "a3a4aa242aaf431ea8ec2c4b3bb332fa",
+ "falas": [
+  "Toda semana alguém me pergunta: hipnose é terapia?",
+  "Não. A hipnose é só a porta de entrada.",
+  "A terapia acontece depois, quando a gente encontra a origem da dor.",
+  "Manda a sua pergunta aqui nos comentários."
+ ],
+ "pausas": [
+  0.25,
+  0.25,
+  0.25,
+  0.25
+ ]
+}

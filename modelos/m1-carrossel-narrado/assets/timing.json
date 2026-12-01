@@ -1,0 +1,221 @@
+{
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "end": 3.461,
+   "text": "Tudo o que você vive fica gravado na alma."
+  },
+  {
+   "id": "s2",
+   "start": 3.661,
+   "end": 7.84,
+   "text": "Imagens, cores, sons, cheiros, emoções."
+  },
+  {
+   "id": "s3",
+   "start": 8.04,
+   "end": 12.089,
+   "text": "E é lá que a terapia de regressão vai buscar a origem da dor."
+  }
+ ],
+ "words": [
+  {
+   "id": "w0",
+   "text": "Tudo",
+   "start": 0.641,
+   "end": 0.812,
+   "seg": 0
+  },
+  {
+   "id": "w1",
+   "text": "o",
+   "start": 0.855,
+   "end": 0.897,
+   "seg": 0
+  },
+  {
+   "id": "w2",
+   "text": "que",
+   "start": 0.94,
+   "end": 0.983,
+   "seg": 0
+  },
+  {
+   "id": "w3",
+   "text": "você",
+   "start": 1.025,
+   "end": 1.196,
+   "seg": 0
+  },
+  {
+   "id": "w4",
+   "text": "vive",
+   "start": 1.239,
+   "end": 1.452,
+   "seg": 0
+  },
+  {
+   "id": "w5",
+   "text": "fica",
+   "start": 1.836,
+   "end": 2.092,
+   "seg": 0
+  },
+  {
+   "id": "w6",
+   "text": "gravado",
+   "start": 2.177,
+   "end": 2.732,
+   "seg": 0
+  },
+  {
+   "id": "w7",
+   "text": "na",
+   "start": 2.775,
+   "end": 2.86,
+   "seg": 0
+  },
+  {
+   "id": "w8",
+   "text": "alma.",
+   "start": 2.903,
+   "end": 3.22,
+   "seg": 0
+  },
+  {
+   "id": "w9",
+   "text": "Imagens,",
+   "start": 3.96,
+   "end": 4.664,
+   "seg": 1
+  },
+  {
+   "id": "w10",
+   "text": "cores,",
+   "start": 4.813,
+   "end": 5.261,
+   "seg": 1
+  },
+  {
+   "id": "w11",
+   "text": "sons,",
+   "start": 5.453,
+   "end": 6.05,
+   "seg": 1
+  },
+  {
+   "id": "w12",
+   "text": "cheiros,",
+   "start": 6.221,
+   "end": 6.861,
+   "seg": 1
+  },
+  {
+   "id": "w13",
+   "text": "emoções.",
+   "start": 6.989,
+   "end": 7.603,
+   "seg": 1
+  },
+  {
+   "id": "w14",
+   "text": "E",
+   "start": 8.296,
+   "end": 8.424,
+   "seg": 2
+  },
+  {
+   "id": "w15",
+   "text": "é",
+   "start": 8.467,
+   "end": 8.552,
+   "seg": 2
+  },
+  {
+   "id": "w16",
+   "text": "lá",
+   "start": 8.595,
+   "end": 8.765,
+   "seg": 2
+  },
+  {
+   "id": "w17",
+   "text": "que",
+   "start": 8.851,
+   "end": 8.893,
+   "seg": 2
+  },
+  {
+   "id": "w18",
+   "text": "a",
+   "start": 8.936,
+   "end": 8.979,
+   "seg": 2
+  },
+  {
+   "id": "w19",
+   "text": "terapia",
+   "start": 9.021,
+   "end": 9.448,
+   "seg": 2
+  },
+  {
+   "id": "w20",
+   "text": "de",
+   "start": 9.491,
+   "end": 9.533,
+   "seg": 2
+  },
+  {
+   "id": "w21",
+   "text": "regressão",
+   "start": 9.619,
+   "end": 10.173,
+   "seg": 2
+  },
+  {
+   "id": "w22",
+   "text": "vai",
+   "start": 10.344,
+   "end": 10.6,
+   "seg": 2
+  },
+  {
+   "id": "w23",
+   "text": "buscar",
+   "start": 10.643,
+   "end": 10.984,
+   "seg": 2
+  },
+  {
+   "id": "w24",
+   "text": "a",
+   "start": 11.027,
+   "end": 11.069,
+   "seg": 2
+  },
+  {
+   "id": "w25",
+   "text": "origem",
+   "start": 11.112,
+   "end": 11.453,
+   "seg": 2
+  },
+  {
+   "id": "w26",
+   "text": "da",
+   "start": 11.496,
+   "end": 11.581,
+   "seg": 2
+  },
+  {
+   "id": "w27",
+   "text": "dor.",
+   "start": 11.624,
+   "end": 11.854,
+   "seg": 2
+  }
+ ],
+ "total": 12.289
+}

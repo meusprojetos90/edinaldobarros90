@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/boneco.js"></script>
+    <style>
+      /* ===== MARCA "MEMÓRIA DA ALMA" — tokens fixos (ver /marca/GUIA-DE-MARCA.md) ===== */
+      :root {
+        --noite: #16193a; --indigo: #2a2f66; --lavanda: #8c7bc4; --ouro: #e0a63f; --ambar: #f5c870;
+        --creme: #fbf3e2; --parede: #edd3a0; --tinta: #1d1a2b;
+        --font-titulo: "Playfair Display", serif; --font-legenda: "Montserrat", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--noite); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      .fundo { position: absolute; inset: 0; }
+      .fundo-noite { background: radial-gradient(65% 42% at 50% 46%, #3b3478 0%, #22265a 48%, #12142f 100%); }
+      .arte { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+      .boneco-luz { filter: drop-shadow(0 0 4px rgba(251, 243, 226, 0.65)); }
+      .assinatura {
+        position: absolute; left: 0; right: 0; top: 1200px; text-align: center;
+        font-family: var(--font-legenda); font-weight: 800; font-size: 30px; letter-spacing: 0.12em;
+        color: rgba(251, 243, 226, 0.92);
+      }
+      .assinatura b { color: var(--ambar); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="14" data-width="1080" data-height="1920">
+      <div class="fundo fundo-noite"></div>
+      <div id="m1-selo" class="clip" data-start="0" data-duration="14" style="position:absolute;left:0;right:0;top:215px;text-align:center;font-family:var(--font-titulo);font-weight:900;font-size:58px;color:var(--ambar);letter-spacing:0.02em">Memória da Alma</div>
+      <!-- cartões do carrossel (imagens do próprio post) -->
+      <div id="m1-cartao-a" class="clip" data-start="0" data-duration="8.4" style="position:absolute;left:180px;top:320px;width:720px;height:720px;border-radius:30px;overflow:hidden;border:8px solid var(--ambar);box-shadow:0 24px 60px rgba(0,0,0,.45)">
+        <img id="m1-img-a" src="assets/slide-alma.jpg" style="width:100%;height:100%;object-fit:cover" />
+      </div>
+      <div id="m1-cartao-b" class="clip" data-start="7.6" data-duration="6.4" style="position:absolute;left:180px;top:320px;width:720px;height:720px;border-radius:30px;overflow:hidden;border:8px solid var(--ambar);box-shadow:0 24px 60px rgba(0,0,0,.45)">
+        <img id="m1-img-b" src="assets/slide-terapia.jpg" style="width:100%;height:100%;object-fit:cover" />
+      </div>
+      <!-- pontinhos do carrossel -->
+      <div class="clip" data-start="0" data-duration="14" style="position:absolute;left:0;right:0;top:1062px;display:flex;justify-content:center;gap:18px">
+        <span id="m1-p1" style="width:18px;height:18px;border-radius:50%;background:var(--ambar)"></span>
+        <span id="m1-p2" style="width:18px;height:18px;border-radius:50%;background:rgba(251,243,226,.35)"></span>
+      </div>
+      <div id="m1-fim" class="assinatura clip" data-start="12.45" data-duration="1.55">EDINALDO BARROS · <b>@edinaldobarros90</b></div>
+      <div id="legendas" data-composition-id="legendas" data-composition-src="compositions/legendas.html" data-start="0" data-duration="14" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:10"></div>
+      <audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="12.09" data-track-index="3" data-volume="1"></audio>
+      <audio id="sfx-passa" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="7.55" data-duration="1.5" data-track-index="4" data-volume="0.45"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#m1-cartao-a", { y: 20, rotation: -2 }, { y: 0, rotation: 0, duration: 0.6, ease: "power3.out" }, 0);
+      tl.fromTo("#m1-img-a", { scale: 1 }, { scale: 1.14, duration: 8.4, ease: "none" }, 0);
+      // destaque: o cartão "respira" a cada item listado
+      [3.96, 4.81, 5.45, 6.22, 6.99].forEach((t) => {
+        tl.to("#m1-cartao-a", { scale: 1.025, duration: 0.12, ease: "power2.out" }, t);
+        tl.to("#m1-cartao-a", { scale: 1, duration: 0.3, ease: "sine.out" }, t + 0.12);
+      });
+      // deslize para o próximo slide
+      tl.to("#m1-cartao-a", { x: -1000, rotation: -6, duration: 0.6, ease: "power3.in" }, 7.65);
+      tl.fromTo("#m1-cartao-b", { x: 1000, rotation: 6 }, { x: 0, rotation: 0, duration: 0.7, ease: "power3.out" }, 7.85);
+      tl.fromTo("#m1-img-b", { scale: 1.15, xPercent: 0 }, { scale: 1.02, xPercent: -2, duration: 6.1, ease: "none" }, 7.85);
+      tl.to("#m1-p1", { background: "rgba(251,243,226,.35)", duration: 0.2 }, 7.9);
+      tl.to("#m1-p2", { background: "#f5c870", duration: 0.2 }, 7.9);
+      tl.fromTo("#m1-fim", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 12.5);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

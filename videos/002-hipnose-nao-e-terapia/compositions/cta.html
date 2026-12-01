@@ -1,0 +1,70 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #cta-fundo { background: radial-gradient(60% 40% at 50% 50%, #4a3f8f 0%, #2a2f66 50%, #14163a 100%); }
+    #cta-cartao {
+      position: absolute; left: 90px; right: 90px; top: 540px; height: 680px;
+      background: var(--creme); border-radius: 44px; border: 8px solid var(--tinta);
+      box-shadow: 0 18px 0 rgba(14, 16, 40, 0.6);
+    }
+    #cta-nome {
+      position: absolute; left: 0; right: 0; top: 330px; text-align: center;
+      font-family: var(--font-titulo); font-weight: 900; font-size: 70px; color: var(--tinta);
+    }
+    #cta-sub {
+      position: absolute; left: 60px; right: 60px; top: 430px; text-align: center;
+      font-family: var(--font-legenda); font-weight: 700; font-size: 36px; color: #6b5a4e; line-height: 1.3;
+    }
+    #cta-handle {
+      position: absolute; left: 0; right: 0; top: 560px; text-align: center;
+      font-family: var(--font-legenda); font-weight: 900; font-size: 44px; color: #8a5a12;
+    }
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div id="cta-fundo" class="cena-fundo"></div>
+    <svg id="cta-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <g id="cta-cena">
+        <g class="boneco-luz" transform="translate(360 1180) scale(1.3)"><g id="cta-voce-slot"></g></g>
+        <g class="boneco-luz" transform="translate(760 1180) scale(1.3)"><g id="cta-terap-slot"></g></g>
+        <!-- balão de comentário -->
+        <g transform="translate(830 560)"><g id="cta-balao">
+          <path d="M-110 -70 H110 Q140 -70 140 -40 V40 Q140 70 110 70 H-30 L-70 110 L-60 70 H-110 Q-140 70 -140 40 V-40 Q-140 -70 -110 -70 Z" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="8" stroke-linejoin="round"/>
+          <circle cx="-50" cy="0" r="14" fill="#e0a63f"/><circle cx="0" cy="0" r="14" fill="#e0a63f"/><circle cx="50" cy="0" r="14" fill="#e0a63f"/>
+        </g></g>
+      </g>
+      <rect x="0" y="1340" width="1080" height="580" fill="#0e1028" opacity="0.5"/>
+    </svg>
+    <h1 id="cta-titulo" class="titulo clip" data-start="0" data-duration="7.6"><span>Já foi</span><br /><span>hipnotizado?</span></h1>
+    <div id="cta-final" class="clip" data-start="7.6" data-duration="2.6">
+      <div id="cta-cartao">
+        <svg viewBox="-110 -470 220 220" style="position:absolute;left:50%;top:40px;width:260px;height:260px;margin-left:-130px;overflow:hidden" data-layout-ignore><g id="cta-avatar-slot"></g></svg>
+        <div id="cta-nome">Edinaldo Barros</div>
+        <div id="cta-sub">Terapia de Regressão de<br />Memória e Vidas Passadas</div>
+        <div id="cta-handle" data-var-text="handle">@edinaldobarros90</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    document.querySelector("#cta-voce-slot").innerHTML = Boneco.svg("cv", { tipo: "voce", humor: "pensativo" });
+    document.querySelector("#cta-terap-slot").innerHTML = Boneco.svg("ct", { tipo: "terapeuta", humor: "neutro" });
+    document.querySelector("#cta-avatar-slot").innerHTML = Boneco.svg("ca", { tipo: "terapeuta", humor: "feliz" });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cta-titulo span", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.1 }, 0.1);
+    // "E você?": o terapeuta se vira para o espectador
+    tl.fromTo("#cv-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: 150, svgOrigin: "0 0", duration: 0.5, ease: "back.out(2)" }, 0.6);
+    tl.fromTo("#cv-cabeca", { rotation: 0, svgOrigin: "0 -280" }, { rotation: -10, svgOrigin: "0 -280", duration: 0.8, ease: "sine.inOut" }, 0.7);
+    Boneco.humor(tl, "ct", "neutro", "feliz", 0.2);
+    // "Me conta aqui nos comentários": aponta para o balão
+    tl.fromTo("#ct-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: -130, svgOrigin: "0 0", duration: 0.45, ease: "back.out(2.2)" }, 3.9);
+    tl.fromTo("#cta-balao", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, transformOrigin: "50% 50%", duration: 0.45, ease: "back.out(2.5)" }, 4.05);
+    tl.to("#cta-balao", { y: -12, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3 }, 4.55);
+    Boneco.humor(tl, "cv", "pensativo", "surpreso", 1.3);
+    Boneco.humor(tl, "cv", "surpreso", "feliz", 4.3);
+    Boneco.respira(tl, "cv", 7.6);
+    Boneco.respira(tl, "ct", 7.6, 0.5);
+    // cartão final com a assinatura da marca
+    tl.fromTo("#cta-cena", { opacity: 1 }, { opacity: 0, duration: 0.3 }, 7.55);
+    tl.fromTo("#cta-cartao", { y: 120, scale: 0.9, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.7)" }, 7.65);
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

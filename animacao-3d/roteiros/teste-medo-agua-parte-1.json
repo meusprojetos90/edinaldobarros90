@@ -1,0 +1,49 @@
+{
+ "motor": "mac",
+ "modelo": "A",
+ "destaques": [
+  "pavor",
+  "água",
+  "exames",
+  "regressão",
+  "navio",
+  "tempestade",
+  "sorrindo"
+ ],
+ "titulo": "Medo de água — parte 1",
+ "parte": {
+  "n": 1,
+  "de": 2
+ },
+ "falas": [
+  "O Rafael tinha pavor de água desde criança.",
+  "Não entrava no mar, nem em piscina.",
+  "Fez todos os exames. Nenhum explicava.",
+  "Na parte dois, você vai ver o que ele lembrou na regressão."
+ ],
+ "cenas": [
+  {
+   "cena": "praia_medo",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "consultorio_medico",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "sala_regressao",
+   "fala": 4,
+   "opcoes": {
+    "prot": "homem",
+    "flashFim": false
+   }
+  }
+ ],
+ "legenda_post": "Parte 1 de 2 · O medo que nenhum exame explicava. 🌊\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento"
+}

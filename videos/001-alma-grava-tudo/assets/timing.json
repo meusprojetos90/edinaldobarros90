@@ -1,0 +1,587 @@
+{
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "end": 3.812,
+   "text": "Você sabia que a sua alma grava tudo o que você vive?"
+  },
+  {
+   "id": "s2",
+   "start": 4.162,
+   "end": 6.831,
+   "text": "Imagens, cores, sons, cheiros."
+  },
+  {
+   "id": "s3",
+   "start": 7.131,
+   "end": 9.657,
+   "text": "Emoções, pensamentos e sentimentos."
+  },
+  {
+   "id": "s4",
+   "start": 10.107,
+   "end": 15.191,
+   "text": "Por isso, quando uma dor emocional não tem uma causa física que os exames encontrem,"
+  },
+  {
+   "id": "s5",
+   "start": 15.341,
+   "end": 17.62,
+   "text": "ela pode estar guardada numa memória."
+  },
+  {
+   "id": "s6",
+   "start": 18.12,
+   "end": 21.596,
+   "text": "A terapia de regressão vai até lá, buscar a origem."
+  },
+  {
+   "id": "s7",
+   "start": 21.996,
+   "end": 25.155,
+   "text": "E ela é pesquisada há mais de cento e cinquenta anos."
+  },
+  {
+   "id": "s8",
+   "start": 25.755,
+   "end": 31.028,
+   "text": "E você? Onde será que a sua dor começou? Me conta aqui nos comentários."
+  }
+ ],
+ "words": [
+  {
+   "id": "w0",
+   "text": "Você",
+   "start": 0.3,
+   "end": 0.59,
+   "seg": 0
+  },
+  {
+   "id": "w1",
+   "text": "sabia",
+   "start": 0.616,
+   "end": 0.959,
+   "seg": 0
+  },
+  {
+   "id": "w2",
+   "text": "que",
+   "start": 0.989,
+   "end": 1.226,
+   "seg": 0
+  },
+  {
+   "id": "w3",
+   "text": "a",
+   "start": 1.247,
+   "end": 1.379,
+   "seg": 0
+  },
+  {
+   "id": "w4",
+   "text": "sua",
+   "start": 1.39,
+   "end": 1.628,
+   "seg": 0
+  },
+  {
+   "id": "w5",
+   "text": "alma",
+   "start": 1.649,
+   "end": 1.939,
+   "seg": 0
+  },
+  {
+   "id": "w6",
+   "text": "grava",
+   "start": 1.964,
+   "end": 2.307,
+   "seg": 0
+  },
+  {
+   "id": "w7",
+   "text": "tudo",
+   "start": 2.337,
+   "end": 2.628,
+   "seg": 0
+  },
+  {
+   "id": "w8",
+   "text": "o",
+   "start": 2.653,
+   "end": 2.785,
+   "seg": 0
+  },
+  {
+   "id": "w9",
+   "text": "que",
+   "start": 2.796,
+   "end": 3.034,
+   "seg": 0
+  },
+  {
+   "id": "w10",
+   "text": "você",
+   "start": 3.055,
+   "end": 3.345,
+   "seg": 0
+  },
+  {
+   "id": "w11",
+   "text": "vive?",
+   "start": 3.37,
+   "end": 3.777,
+   "seg": 0
+  },
+  {
+   "id": "w12",
+   "text": "Imagens,",
+   "start": 4.162,
+   "end": 4.857,
+   "seg": 1
+  },
+  {
+   "id": "w13",
+   "text": "cores,",
+   "start": 4.918,
+   "end": 5.483,
+   "seg": 1
+  },
+  {
+   "id": "w14",
+   "text": "sons,",
+   "start": 5.532,
+   "end": 6.032,
+   "seg": 1
+  },
+  {
+   "id": "w15",
+   "text": "cheiros.",
+   "start": 6.075,
+   "end": 6.771,
+   "seg": 1
+  },
+  {
+   "id": "w16",
+   "text": "Emoções,",
+   "start": 7.131,
+   "end": 7.746,
+   "seg": 2
+  },
+  {
+   "id": "w17",
+   "text": "pensamentos",
+   "start": 7.8,
+   "end": 8.519,
+   "seg": 2
+  },
+  {
+   "id": "w18",
+   "text": "e",
+   "start": 8.582,
+   "end": 8.725,
+   "seg": 2
+  },
+  {
+   "id": "w19",
+   "text": "sentimentos.",
+   "start": 8.738,
+   "end": 9.583,
+   "seg": 2
+  },
+  {
+   "id": "w20",
+   "text": "Por",
+   "start": 10.107,
+   "end": 10.329,
+   "seg": 3
+  },
+  {
+   "id": "w21",
+   "text": "isso,",
+   "start": 10.348,
+   "end": 10.727,
+   "seg": 3
+  },
+  {
+   "id": "w22",
+   "text": "quando",
+   "start": 10.76,
+   "end": 11.13,
+   "seg": 3
+  },
+  {
+   "id": "w23",
+   "text": "uma",
+   "start": 11.162,
+   "end": 11.384,
+   "seg": 3
+  },
+  {
+   "id": "w24",
+   "text": "dor",
+   "start": 11.403,
+   "end": 11.625,
+   "seg": 3
+  },
+  {
+   "id": "w25",
+   "text": "emocional",
+   "start": 11.644,
+   "end": 12.162,
+   "seg": 3
+  },
+  {
+   "id": "w26",
+   "text": "não",
+   "start": 12.207,
+   "end": 12.429,
+   "seg": 3
+  },
+  {
+   "id": "w27",
+   "text": "tem",
+   "start": 12.448,
+   "end": 12.67,
+   "seg": 3
+  },
+  {
+   "id": "w28",
+   "text": "uma",
+   "start": 12.689,
+   "end": 12.911,
+   "seg": 3
+  },
+  {
+   "id": "w29",
+   "text": "causa",
+   "start": 12.93,
+   "end": 13.25,
+   "seg": 3
+  },
+  {
+   "id": "w30",
+   "text": "física",
+   "start": 13.278,
+   "end": 13.648,
+   "seg": 3
+  },
+  {
+   "id": "w31",
+   "text": "que",
+   "start": 13.68,
+   "end": 13.902,
+   "seg": 3
+  },
+  {
+   "id": "w32",
+   "text": "os",
+   "start": 13.921,
+   "end": 14.093,
+   "seg": 3
+  },
+  {
+   "id": "w33",
+   "text": "exames",
+   "start": 14.108,
+   "end": 14.478,
+   "seg": 3
+  },
+  {
+   "id": "w34",
+   "text": "encontrem,",
+   "start": 14.51,
+   "end": 15.136,
+   "seg": 3
+  },
+  {
+   "id": "w35",
+   "text": "ela",
+   "start": 15.341,
+   "end": 15.564,
+   "seg": 4
+  },
+  {
+   "id": "w36",
+   "text": "pode",
+   "start": 15.584,
+   "end": 15.857,
+   "seg": 4
+  },
+  {
+   "id": "w37",
+   "text": "estar",
+   "start": 15.881,
+   "end": 16.204,
+   "seg": 4
+  },
+  {
+   "id": "w38",
+   "text": "guardada",
+   "start": 16.232,
+   "end": 16.704,
+   "seg": 4
+  },
+  {
+   "id": "w39",
+   "text": "numa",
+   "start": 16.745,
+   "end": 17.019,
+   "seg": 4
+  },
+  {
+   "id": "w40",
+   "text": "memória.",
+   "start": 17.042,
+   "end": 17.574,
+   "seg": 4
+  },
+  {
+   "id": "w41",
+   "text": "A",
+   "start": 18.12,
+   "end": 18.255,
+   "seg": 5
+  },
+  {
+   "id": "w42",
+   "text": "terapia",
+   "start": 18.267,
+   "end": 18.724,
+   "seg": 5
+  },
+  {
+   "id": "w43",
+   "text": "de",
+   "start": 18.764,
+   "end": 18.952,
+   "seg": 5
+  },
+  {
+   "id": "w44",
+   "text": "regressão",
+   "start": 18.969,
+   "end": 19.534,
+   "seg": 5
+  },
+  {
+   "id": "w45",
+   "text": "vai",
+   "start": 19.583,
+   "end": 19.825,
+   "seg": 5
+  },
+  {
+   "id": "w46",
+   "text": "até",
+   "start": 19.846,
+   "end": 20.089,
+   "seg": 5
+  },
+  {
+   "id": "w47",
+   "text": "lá,",
+   "start": 20.11,
+   "end": 20.417,
+   "seg": 5
+  },
+  {
+   "id": "w48",
+   "text": "buscar",
+   "start": 20.443,
+   "end": 20.847,
+   "seg": 5
+  },
+  {
+   "id": "w49",
+   "text": "a",
+   "start": 20.882,
+   "end": 21.017,
+   "seg": 5
+  },
+  {
+   "id": "w50",
+   "text": "origem.",
+   "start": 21.028,
+   "end": 21.55,
+   "seg": 5
+  },
+  {
+   "id": "w51",
+   "text": "E",
+   "start": 21.996,
+   "end": 22.115,
+   "seg": 6
+  },
+  {
+   "id": "w52",
+   "text": "ela",
+   "start": 22.126,
+   "end": 22.341,
+   "seg": 6
+  },
+  {
+   "id": "w53",
+   "text": "é",
+   "start": 22.36,
+   "end": 22.48,
+   "seg": 6
+  },
+  {
+   "id": "w54",
+   "text": "pesquisada",
+   "start": 22.49,
+   "end": 23.041,
+   "seg": 6
+  },
+  {
+   "id": "w55",
+   "text": "há",
+   "start": 23.089,
+   "end": 23.256,
+   "seg": 6
+  },
+  {
+   "id": "w56",
+   "text": "mais",
+   "start": 23.271,
+   "end": 23.534,
+   "seg": 6
+  },
+  {
+   "id": "w57",
+   "text": "de",
+   "start": 23.557,
+   "end": 23.725,
+   "seg": 6
+  },
+  {
+   "id": "w58",
+   "text": "cento",
+   "start": 23.739,
+   "end": 24.051,
+   "seg": 6
+  },
+  {
+   "id": "w59",
+   "text": "e",
+   "start": 24.078,
+   "end": 24.198,
+   "seg": 6
+  },
+  {
+   "id": "w60",
+   "text": "cinquenta",
+   "start": 24.208,
+   "end": 24.711,
+   "seg": 6
+  },
+  {
+   "id": "w61",
+   "text": "anos.",
+   "start": 24.754,
+   "end": 25.123,
+   "seg": 6
+  },
+  {
+   "id": "w62",
+   "text": "E",
+   "start": 25.755,
+   "end": 25.902,
+   "seg": 7
+  },
+  {
+   "id": "w63",
+   "text": "você?",
+   "start": 25.915,
+   "end": 26.367,
+   "seg": 7
+  },
+  {
+   "id": "w64",
+   "text": "Onde",
+   "start": 26.406,
+   "end": 26.729,
+   "seg": 7
+  },
+  {
+   "id": "w65",
+   "text": "será",
+   "start": 26.757,
+   "end": 27.08,
+   "seg": 7
+  },
+  {
+   "id": "w66",
+   "text": "que",
+   "start": 27.108,
+   "end": 27.373,
+   "seg": 7
+  },
+  {
+   "id": "w67",
+   "text": "a",
+   "start": 27.396,
+   "end": 27.542,
+   "seg": 7
+  },
+  {
+   "id": "w68",
+   "text": "sua",
+   "start": 27.555,
+   "end": 27.82,
+   "seg": 7
+  },
+  {
+   "id": "w69",
+   "text": "dor",
+   "start": 27.842,
+   "end": 28.107,
+   "seg": 7
+  },
+  {
+   "id": "w70",
+   "text": "começou?",
+   "start": 28.13,
+   "end": 28.758,
+   "seg": 7
+  },
+  {
+   "id": "w71",
+   "text": "Me",
+   "start": 28.813,
+   "end": 29.018,
+   "seg": 7
+  },
+  {
+   "id": "w72",
+   "text": "conta",
+   "start": 29.036,
+   "end": 29.418,
+   "seg": 7
+  },
+  {
+   "id": "w73",
+   "text": "aqui",
+   "start": 29.451,
+   "end": 29.774,
+   "seg": 7
+  },
+  {
+   "id": "w74",
+   "text": "nos",
+   "start": 29.802,
+   "end": 30.066,
+   "seg": 7
+  },
+  {
+   "id": "w75",
+   "text": "comentários.",
+   "start": 30.089,
+   "end": 30.953,
+   "seg": 7
+  }
+ ],
+ "total": 31.028
+}

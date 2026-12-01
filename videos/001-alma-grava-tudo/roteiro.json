@@ -1,0 +1,25 @@
+{
+  "post_origem": "https://www.instagram.com/p/Dd7XdARltjc/",
+  "voz": "Reed (Português (Brasil))",
+  "velocidade": 175,
+  "falas": [
+    "Você sabia que a sua alma grava tudo o que você vive?",
+    "Imagens, cores, sons, cheiros.",
+    "Emoções, pensamentos e sentimentos.",
+    "Por isso, quando uma dor emocional não tem uma causa física que os exames encontrem,",
+    "ela pode estar guardada numa memória.",
+    "A terapia de regressão vai até lá, buscar a origem.",
+    "E ela é pesquisada há mais de cento e cinquenta anos.",
+    "E você? Onde será que a sua dor começou? Me conta aqui nos comentários."
+  ],
+  "pausas": [0.35, 0.3, 0.45, 0.15, 0.5, 0.4, 0.6, 0],
+  "cenas": [
+    { "id": "gancho", "titulo": "Sua alma grava tudo", "fala": 1, "visual": "Você em noite estrelada, alma dourada acende no peito; reação de surpresa em 'grava tudo'." },
+    { "id": "grava", "titulo": "Tudo fica gravado", "fala": "2-3", "visual": "Ícones (imagem, paleta, nota, cheiro, coração, pensamento) voam para a alma, um por palavra." },
+    { "id": "exames", "titulo": "E os exames?", "fala": 4, "visual": "Consultório; mão no peito, triste; prancheta 'TUDO NORMAL'; '?' sobre a cabeça." },
+    { "id": "memoria", "titulo": "Guardada na memória", "fala": 5, "visual": "Dentro da cabeça: baú treme e abre, foto antiga sobe com luz." },
+    { "id": "divan", "titulo": "Regressão", "fala": 6, "visual": "Você deitado no divã, Terapeuta sentado com prancheta; caminho dourado até a origem." },
+    { "id": "anos", "titulo": "Há mais de 150+ anos de pesquisa", "fala": 7, "visual": "Contador 0→150, livro aberto, raios dourados." },
+    { "id": "cta", "titulo": "Onde sua dor começou?", "fala": 8, "visual": "Os dois bonecos; Terapeuta aponta para balão de comentário; cartão de assinatura." }
+  ]
+}

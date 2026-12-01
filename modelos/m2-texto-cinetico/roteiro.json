@@ -1,0 +1,14 @@
+{
+ "motor": "heygen",
+ "voz_heygen": "a3a4aa242aaf431ea8ec2c4b3bb332fa",
+ "falas": [
+  "Hipnose não é terapia.",
+  "Ela é só a porta de entrada.",
+  "A terapia acontece depois. Lá dentro."
+ ],
+ "pausas": [
+  0.2,
+  0.2,
+  0.2
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "motor": "heygen",
+ "voz_heygen": "a3a4aa242aaf431ea8ec2c4b3bb332fa",
+ "falas": [
+  "Mito: hipnose é terapia.",
+  "Verdade: a hipnose é só um conjunto de técnicas pra levar você a um estado ampliado de consciência.",
+  "A terapia vem depois."
+ ],
+ "pausas": [
+  0.2,
+  0.2,
+  0.2
+ ]
+}

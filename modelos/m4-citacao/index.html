@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/boneco.js"></script>
+    <style>
+      /* ===== MARCA "MEMÓRIA DA ALMA" — tokens fixos (ver /marca/GUIA-DE-MARCA.md) ===== */
+      :root {
+        --noite: #16193a; --indigo: #2a2f66; --lavanda: #8c7bc4; --ouro: #e0a63f; --ambar: #f5c870;
+        --creme: #fbf3e2; --parede: #edd3a0; --tinta: #1d1a2b;
+        --font-titulo: "Playfair Display", serif; --font-legenda: "Montserrat", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--noite); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      .fundo { position: absolute; inset: 0; }
+      .fundo-noite { background: radial-gradient(65% 42% at 50% 46%, #3b3478 0%, #22265a 48%, #12142f 100%); }
+      .arte { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+      .boneco-luz { filter: drop-shadow(0 0 4px rgba(251, 243, 226, 0.65)); }
+      .assinatura {
+        position: absolute; left: 0; right: 0; top: 1200px; text-align: center;
+        font-family: var(--font-legenda); font-weight: 800; font-size: 30px; letter-spacing: 0.12em;
+        color: rgba(251, 243, 226, 0.92);
+      }
+      .assinatura b { color: var(--ambar); }
+    </style>
+  </head>
+  <body>
+    <style>
+      #m4-frase { position: absolute; left: 110px; right: 110px; top: 500px; font-family: var(--font-titulo); font-weight: 700; font-size: 74px; line-height: 1.2; color: var(--tinta); }
+      #m4-frase span { opacity: 0.3; }
+    </style>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="10.5" data-width="1080" data-height="1920">
+      <div class="fundo" style="background:linear-gradient(180deg,#fbf3e2 0%,#f3e3c3 100%)"></div>
+      <svg class="arte" viewBox="0 0 1080 1920" data-layout-ignore>
+        <text id="m4-aspas" x="90" y="500" font-family="Playfair Display" font-weight="900" font-size="320" fill="#e0a63f">“</text>
+        <path id="m4-linha" d="M110 1060 L560 1060" stroke="#e0a63f" stroke-width="10" stroke-linecap="round"/>
+        <g transform="translate(200 1230) scale(0.5)"><g id="m4-av"></g></g>
+      </svg>
+      <div id="m4-frase" class="clip" data-start="0" data-duration="10.5">
+        <span id="m4-w0">Toda</span> <span id="m4-w1">doença</span> <span id="m4-w2">emocional</span> <span id="m4-w3">que</span> <span id="m4-w4">não</span> <span id="m4-w5">tem</span> <span id="m4-w6">uma</span> <span id="m4-w7">causa</span> <span id="m4-w8">física</span> <span id="m4-w9">diagnosticável</span> <span id="m4-w10" style="color:#b07a1f">reside</span> <span id="m4-w11" style="color:#b07a1f">na</span> <span id="m4-w12" style="color:#b07a1f">alma</span> <span id="m4-w13" style="color:#b07a1f">da</span> <span id="m4-w14" style="color:#b07a1f">pessoa.</span>
+      </div>
+      <div id="m4-autor" class="clip" data-start="0" data-duration="10.5" style="position:absolute;left:290px;top:1100px;font-family:var(--font-legenda);font-weight:800;font-size:38px;color:var(--tinta)">Edinaldo Barros<br /><span style="font-weight:600;font-size:28px;color:#6b5a4e">Terapeuta de Regressão</span></div>
+      <div id="m4-cta" class="clip" data-start="6.4" data-duration="4.1" style="position:absolute;left:0;right:0;top:330px;text-align:center">
+        <span style="display:inline-block;background:var(--noite);color:var(--ambar);font-family:var(--font-legenda);font-weight:900;font-size:46px;padding:22px 46px;border-radius:60px">VOCÊ CONCORDA?</span>
+      </div>
+      <audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="8.73" data-track-index="3" data-volume="1"></audio>
+      <audio id="sfx-brilho" class="clip" src="assets/sfx/sparkle.mp3" data-start="4.3" data-duration="1.5" data-track-index="4" data-volume="0.25"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      document.querySelector("#m4-av").innerHTML = Boneco.svg("ma", { tipo: "terapeuta", humor: "sereno" });
+      const tl = gsap.timeline({ paused: true });
+      const tempos = [0.6, 0.9, 1.24, 1.84, 1.96, 2.13, 2.26, 2.43, 2.73, 3.24, 4.31, 4.91, 5.04, 5.33, 5.42];
+      tl.fromTo("#m4-aspas", { y: 10 }, { y: 0, duration: 0.5, ease: "back.out(2)" }, 0);
+      tl.fromTo("#m4-linha", { strokeDasharray: "0 500" }, { strokeDasharray: "500 0", duration: 0.8, ease: "power2.out" }, 0.2);
+      tempos.forEach((t, i) => tl.to("#m4-w" + i, { opacity: 1, duration: 0.15 }, t - 0.05));
+      tl.fromTo("#m4-frase", { y: 0 }, { y: -12, duration: 5.5, ease: "sine.inOut" }, 0);
+      tl.fromTo("#m4-cta span", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.5)" }, 6.5);
+      Boneco.humor(tl, "ma", "sereno", "feliz", 6.6);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

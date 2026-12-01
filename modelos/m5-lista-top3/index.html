@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/boneco.js"></script>
+    <style>
+      /* ===== MARCA "MEMÓRIA DA ALMA" — tokens fixos (ver /marca/GUIA-DE-MARCA.md) ===== */
+      :root {
+        --noite: #16193a; --indigo: #2a2f66; --lavanda: #8c7bc4; --ouro: #e0a63f; --ambar: #f5c870;
+        --creme: #fbf3e2; --parede: #edd3a0; --tinta: #1d1a2b;
+        --font-titulo: "Playfair Display", serif; --font-legenda: "Montserrat", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--noite); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      .fundo { position: absolute; inset: 0; }
+      .fundo-noite { background: radial-gradient(65% 42% at 50% 46%, #3b3478 0%, #22265a 48%, #12142f 100%); }
+      .arte { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+      .boneco-luz { filter: drop-shadow(0 0 4px rgba(251, 243, 226, 0.65)); }
+      .assinatura {
+        position: absolute; left: 0; right: 0; top: 1200px; text-align: center;
+        font-family: var(--font-legenda); font-weight: 800; font-size: 30px; letter-spacing: 0.12em;
+        color: rgba(251, 243, 226, 0.92);
+      }
+      .assinatura b { color: var(--ambar); }
+    </style>
+  </head>
+  <body>
+    <style>
+      .m5-item { position: absolute; left: 130px; right: 130px; height: 190px; border-radius: 34px; background: rgba(251,243,226,.08); border: 4px solid rgba(245,200,112,.5); display: flex; align-items: center; gap: 34px; padding: 0 34px; }
+      .m5-num { flex: none; width: 128px; height: 128px; border-radius: 50%; background: var(--ambar); border: 6px solid var(--tinta); font-family: var(--font-titulo); font-weight: 900; font-size: 84px; line-height: 112px; text-align: center; color: var(--tinta); }
+      .m5-txt { font-family: var(--font-legenda); font-weight: 900; font-size: 50px; line-height: 1.05; color: var(--creme); text-transform: uppercase; }
+      .m5-txt small { display: block; font-size: 30px; font-weight: 700; color: var(--ambar); letter-spacing: .06em; margin-top: 8px; }
+    </style>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15.5" data-width="1080" data-height="1920">
+      <div class="fundo fundo-noite"></div>
+      <div id="m5-titulo" class="clip" data-start="0" data-duration="15.5" style="position:absolute;left:90px;right:90px;top:310px;text-align:center;font-family:var(--font-titulo);font-weight:900;font-size:86px;line-height:1.05;color:var(--ambar);text-transform:uppercase">3 coisas que sua<br />alma guarda</div>
+      <div id="m5-i1" class="m5-item clip" data-start="0" data-duration="15.5" style="top:540px"><div class="m5-num">1</div><div class="m5-txt">Imagens e cores<small>o que você viu</small></div></div>
+      <div id="m5-i2" class="m5-item clip" data-start="0" data-duration="15.5" style="top:750px"><div class="m5-num">2</div><div class="m5-txt">Sons e cheiros<small>o que você sentiu no corpo</small></div></div>
+      <div id="m5-i3" class="m5-item clip" data-start="0" data-duration="15.5" style="top:960px"><div class="m5-num">3</div><div class="m5-txt">Emoções e sentimentos<small>o que ficou na alma</small></div></div>
+      <div id="m5-pergunta" class="clip" data-start="11.9" data-duration="3.6" style="position:absolute;left:0;right:0;top:1172px;text-align:center">
+        <span style="display:inline-block;background:var(--creme);color:var(--tinta);font-family:var(--font-legenda);font-weight:900;font-size:44px;padding:20px 44px;border-radius:60px;border:6px solid var(--tinta)">QUAL MAIS TE MARCA?</span>
+      </div>
+      <audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="13.74" data-track-index="3" data-volume="1"></audio>
+      <audio id="sfx-p1" class="clip" src="assets/sfx/pop.mp3" data-start="3.66" data-duration="0.6" data-track-index="4" data-volume="0.5"></audio>
+      <audio id="sfx-p2" class="clip" src="assets/sfx/pop.mp3" data-start="6.65" data-duration="0.6" data-track-index="4" data-volume="0.5"></audio>
+      <audio id="sfx-p3" class="clip" src="assets/sfx/pop.mp3" data-start="9.17" data-duration="0.6" data-track-index="4" data-volume="0.5"></audio>
+      <audio id="sfx-brilho" class="clip" src="assets/sfx/sparkle.mp3" data-start="11.95" data-duration="1.5" data-track-index="5" data-volume="0.25"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#m5-titulo", { scale: 1.08 }, { scale: 1, duration: 0.45, ease: "back.out(2)" }, 0);
+      [["#m5-i1", 3.62], ["#m5-i2", 6.6], ["#m5-i3", 9.12]].forEach(([id, t]) => {
+        tl.fromTo(id, { x: -1100, opacity: 1 }, { x: 0, opacity: 1, duration: 0.45, ease: "back.out(1.4)" }, t);
+        tl.fromTo(id + " .m5-num", { rotation: -180, scale: 0.4 }, { rotation: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, t + 0.1);
+      });
+      tl.fromTo("#m5-pergunta span", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(2)" }, 12.0);
+      [["#m5-i1", 12.4], ["#m5-i2", 12.6], ["#m5-i3", 12.8]].forEach(([id, t]) => {
+        tl.to(id, { scale: 1.03, borderColor: "#f5c870", duration: 0.15 }, t);
+        tl.to(id, { scale: 1, duration: 0.3 }, t + 0.15);
+      });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

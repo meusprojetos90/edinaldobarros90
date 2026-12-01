@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/boneco.js"></script>
+    <style>
+      /* ===== MARCA "MEMÓRIA DA ALMA" — tokens fixos (ver /marca/GUIA-DE-MARCA.md) ===== */
+      :root {
+        --noite: #16193a; --indigo: #2a2f66; --lavanda: #8c7bc4; --ouro: #e0a63f; --ambar: #f5c870;
+        --creme: #fbf3e2; --parede: #edd3a0; --tinta: #1d1a2b;
+        --font-titulo: "Playfair Display", serif; --font-legenda: "Montserrat", sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--noite); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      .fundo { position: absolute; inset: 0; }
+      .fundo-noite { background: radial-gradient(65% 42% at 50% 46%, #3b3478 0%, #22265a 48%, #12142f 100%); }
+      .arte { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+      .boneco-luz { filter: drop-shadow(0 0 4px rgba(251, 243, 226, 0.65)); }
+      .assinatura {
+        position: absolute; left: 0; right: 0; top: 1200px; text-align: center;
+        font-family: var(--font-legenda); font-weight: 800; font-size: 30px; letter-spacing: 0.12em;
+        color: rgba(251, 243, 226, 0.92);
+      }
+      .assinatura b { color: var(--ambar); }
+    </style>
+  </head>
+  <body>
+    <style>
+      .m3-cartao { position: absolute; left: 110px; width: 860px; top: 360px; height: 560px; border-radius: 40px; border: 8px solid var(--tinta); padding: 120px 60px 0; text-align: center; box-shadow: 0 18px 0 rgba(14,16,40,.55); }
+      .m3-selo { position: absolute; left: 50%; top: -48px; margin-left: -170px; width: 340px; height: 96px; border-radius: 48px; border: 7px solid var(--tinta); font-family: var(--font-legenda); font-weight: 900; font-size: 54px; line-height: 82px; letter-spacing: 0.08em; }
+      .m3-txt { font-family: var(--font-titulo); font-weight: 900; color: var(--tinta); line-height: 1.12; }
+    </style>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="13.5" data-width="1080" data-height="1920">
+      <div id="m3-fundo-a" class="fundo" style="background:radial-gradient(65% 42% at 50% 46%, #6b2f3f 0%, #3a1c33 55%, #16122a 100%)"></div>
+      <div id="m3-fundo-b" class="fundo fundo-noite" style="opacity:0"></div>
+      <div id="m3-mito" class="m3-cartao clip" data-start="0" data-duration="4.3" style="background:#f6e3df">
+        <div class="m3-selo" style="background:#e8584f;color:#fff">MITO</div>
+        <div class="m3-txt" style="font-size:96px;margin-top:40px">“Hipnose<br />é terapia.”</div>
+        <svg id="m3-x" viewBox="0 0 200 200" style="position:absolute;left:300px;top:150px;width:260px;height:260px;overflow:visible" data-layout-ignore><path d="M30 30 L170 170 M170 30 L30 170" stroke="#e8584f" stroke-width="30" stroke-linecap="round" fill="none"/></svg>
+      </div>
+      <div id="m3-verdade" class="m3-cartao clip" data-start="3.9" data-duration="9.6" style="background:var(--creme)">
+        <div class="m3-selo" style="background:var(--ambar);color:var(--tinta)">VERDADE</div>
+        <div class="m3-txt" style="font-size:66px">Hipnose é só um <span style="color:#b07a1f">conjunto de técnicas</span> pra levar você ao <span style="color:#b07a1f">estado ampliado de consciência.</span></div>
+      </div>
+      <div id="m3-banner" class="clip" data-start="10.2" data-duration="3.3" style="position:absolute;left:150px;right:150px;top:990px;height:120px;border-radius:60px;background:var(--ambar);border:7px solid var(--tinta);text-align:center;font-family:var(--font-legenda);font-weight:900;font-size:50px;line-height:106px;color:var(--tinta)">A TERAPIA VEM DEPOIS</div>
+      <svg class="arte" viewBox="0 0 1080 1920" data-layout-ignore><g class="boneco-luz" transform="translate(860 1330) scale(0.8)"><g id="m3-terap"></g></g></svg>
+      <div id="m3-fim" class="assinatura clip" data-start="11.9" data-duration="1.6" style="text-align:left;padding-left:110px">EDINALDO BARROS · <b>@edinaldobarros90</b></div>
+      <audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="11.8" data-track-index="3" data-volume="1"></audio>
+      <audio id="sfx-x" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="2.5" data-duration="1.2" data-track-index="4" data-volume="0.45"></audio>
+      <audio id="sfx-vira" class="clip" src="assets/sfx/whoosh.mp3" data-start="3.85" data-duration="1" data-track-index="5" data-volume="0.4"></audio>
+      <audio id="sfx-brilho" class="clip" src="assets/sfx/sparkle.mp3" data-start="10.25" data-duration="1.5" data-track-index="6" data-volume="0.3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      document.querySelector("#m3-terap").innerHTML = Boneco.svg("mt", { tipo: "terapeuta", humor: "neutro" });
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#m3-mito", { y: 20, rotation: -3 }, { y: 0, rotation: -2, duration: 0.5, ease: "back.out(1.8)" }, 0);
+      tl.fromTo("#m3-mito .m3-txt", { scale: 1 }, { scale: 1.06, duration: 3.2, ease: "sine.inOut" }, 0.6);
+      tl.fromTo("#m3-x", { scale: 2.2, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 0.92, duration: 0.25, ease: "power4.out" }, 2.5);
+      Boneco.humor(tl, "mt", "neutro", "pensativo", 1.4);
+      tl.fromTo("#mt-cabeca", { rotation: 0, svgOrigin: "0 -280" }, { rotation: 10, svgOrigin: "0 -280", duration: 0.5, ease: "sine.out" }, 1.4);
+      // vira o cartão
+      tl.to("#m3-mito", { rotationY: 90, duration: 0.3, ease: "power2.in" }, 3.9);
+      tl.fromTo("#m3-verdade", { rotationY: -90 }, { rotationY: 0, rotation: 1.5, duration: 0.4, ease: "back.out(1.6)" }, 4.2);
+      tl.to("#m3-fundo-b", { opacity: 1, duration: 0.5 }, 4.0);
+      Boneco.humor(tl, "mt", "pensativo", "feliz", 4.2);
+      tl.to("#mt-cabeca", { rotation: 0, svgOrigin: "0 -280", duration: 0.4, ease: "back.out(2)" }, 4.25);
+      tl.fromTo("#mt-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: -150, svgOrigin: "0 0", duration: 0.45, ease: "back.out(2)" }, 4.3);
+      tl.fromTo("#m3-banner", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.6)" }, 10.3);
+      tl.fromTo("#m3-fim", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 11.95);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

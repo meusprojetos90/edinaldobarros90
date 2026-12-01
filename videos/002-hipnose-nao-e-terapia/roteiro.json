@@ -1,0 +1,24 @@
+{
+  "post_origem": "https://www.instagram.com/p/DeOIn1BFmWo/",
+  "voz": "Reed (Português (Brasil))",
+  "velocidade": 175,
+  "falas": [
+    "Hipnose não é terapia. Parece estranho, né?",
+    "Na terapia de regressão, a primeira etapa é a indução.",
+    "É levar você a um estado ampliado de consciência,",
+    "o famoso transe.",
+    "Existem várias técnicas pra isso: a hipnose, as naturalistas, ou uma mistura das duas.",
+    "A hipnose é a mais usada, mas ela é só a porta de entrada.",
+    "A terapia acontece depois, lá dentro.",
+    "E você? Já foi hipnotizado, ou tem medo de tentar? Me conta aqui nos comentários."
+  ],
+  "pausas": [0.45, 0.4, 0.15, 0.5, 0.45, 0.25, 0.6, 0],
+  "cenas": [
+    { "id": "gancho", "titulo": "Hipnose não é terapia", "fala": 1, "visual": "Pêndulo dourado balança; os olhos do Você seguem; em 'parece estranho' fica pensativo." },
+    { "id": "etapa", "titulo": "1ª etapa: indução", "fala": 2, "visual": "Escada de etapas; o Terapeuta aponta o degrau 1, que acende." },
+    { "id": "transe", "titulo": "Estado ampliado", "fala": "3-4", "visual": "Você sereno flutua no espaço azul; anéis de luz se expandem; em 'transe' explodem." },
+    { "id": "tecnicas", "titulo": "Várias técnicas", "fala": 5, "visual": "Três cartões entram na palavra: Hipnose (pêndulo), Naturalista (folha/respiração), Mistura (os dois)." },
+    { "id": "porta", "titulo": "Só a porta de entrada", "fala": "6-7", "visual": "Porta luminosa; o Terapeuta abre; em 'lá dentro' o Você entra na luz." },
+    { "id": "cta", "titulo": "Já foi hipnotizado?", "fala": 8, "visual": "Os dois bonecos; Terapeuta aponta o balão de comentário; cartão de assinatura." }
+  ]
+}

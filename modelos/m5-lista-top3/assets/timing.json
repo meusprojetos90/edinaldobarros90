@@ -1,0 +1,205 @@
+{
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "end": 3.147,
+   "text": "Três coisas que a sua alma guarda."
+  },
+  {
+   "id": "s2",
+   "start": 3.347,
+   "end": 6.142,
+   "text": "Um: imagens e cores."
+  },
+  {
+   "id": "s3",
+   "start": 6.342,
+   "end": 8.615,
+   "text": "Dois: sons e cheiros."
+  },
+  {
+   "id": "s4",
+   "start": 8.815,
+   "end": 11.61,
+   "text": "Três: emoções e sentimentos."
+  },
+  {
+   "id": "s5",
+   "start": 11.81,
+   "end": 13.743,
+   "text": "Qual delas mais te marca?"
+  }
+ ],
+ "words": [
+  {
+   "id": "w0",
+   "text": "Três",
+   "start": 0.641,
+   "end": 0.855,
+   "seg": 0
+  },
+  {
+   "id": "w1",
+   "text": "coisas",
+   "start": 0.94,
+   "end": 1.324,
+   "seg": 0
+  },
+  {
+   "id": "w2",
+   "text": "que",
+   "start": 1.495,
+   "end": 1.708,
+   "seg": 0
+  },
+  {
+   "id": "w3",
+   "text": "a",
+   "start": 1.751,
+   "end": 1.793,
+   "seg": 0
+  },
+  {
+   "id": "w4",
+   "text": "sua",
+   "start": 1.836,
+   "end": 2.092,
+   "seg": 0
+  },
+  {
+   "id": "w5",
+   "text": "alma",
+   "start": 2.177,
+   "end": 2.433,
+   "seg": 0
+  },
+  {
+   "id": "w6",
+   "text": "guarda.",
+   "start": 2.476,
+   "end": 2.918,
+   "seg": 0
+  },
+  {
+   "id": "w7",
+   "text": "Um:",
+   "start": 3.646,
+   "end": 4.136,
+   "seg": 1
+  },
+  {
+   "id": "w8",
+   "text": "imagens",
+   "start": 4.499,
+   "end": 4.926,
+   "seg": 1
+  },
+  {
+   "id": "w9",
+   "text": "e",
+   "start": 5.011,
+   "end": 5.054,
+   "seg": 1
+  },
+  {
+   "id": "w10",
+   "text": "cores.",
+   "start": 5.096,
+   "end": 6.115,
+   "seg": 1
+  },
+  {
+   "id": "w11",
+   "text": "Dois:",
+   "start": 6.641,
+   "end": 7.153,
+   "seg": 2
+  },
+  {
+   "id": "w12",
+   "text": "sons",
+   "start": 7.451,
+   "end": 7.793,
+   "seg": 2
+  },
+  {
+   "id": "w13",
+   "text": "e",
+   "start": 7.835,
+   "end": 7.921,
+   "seg": 2
+  },
+  {
+   "id": "w14",
+   "text": "cheiros.",
+   "start": 7.963,
+   "end": 8.564,
+   "seg": 2
+  },
+  {
+   "id": "w15",
+   "text": "Três:",
+   "start": 9.156,
+   "end": 9.626,
+   "seg": 3
+  },
+  {
+   "id": "w16",
+   "text": "emoções",
+   "start": 9.882,
+   "end": 10.436,
+   "seg": 3
+  },
+  {
+   "id": "w17",
+   "text": "e",
+   "start": 10.479,
+   "end": 10.564,
+   "seg": 3
+  },
+  {
+   "id": "w18",
+   "text": "sentimentos.",
+   "start": 10.607,
+   "end": 11.569,
+   "seg": 3
+  },
+  {
+   "id": "w19",
+   "text": "Qual",
+   "start": 12.066,
+   "end": 12.279,
+   "seg": 4
+  },
+  {
+   "id": "w20",
+   "text": "delas",
+   "start": 12.365,
+   "end": 12.663,
+   "seg": 4
+  },
+  {
+   "id": "w21",
+   "text": "mais",
+   "start": 12.749,
+   "end": 12.919,
+   "seg": 4
+  },
+  {
+   "id": "w22",
+   "text": "te",
+   "start": 13.005,
+   "end": 13.047,
+   "seg": 4
+  },
+  {
+   "id": "w23",
+   "text": "marca?",
+   "start": 13.133,
+   "end": 13.707,
+   "seg": 4
+  }
+ ],
+ "total": 13.943
+}

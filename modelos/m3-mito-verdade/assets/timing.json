@@ -1,0 +1,207 @@
+{
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "end": 3.696,
+   "text": "Mito: hipnose é terapia."
+  },
+  {
+   "id": "s2",
+   "start": 3.896,
+   "end": 9.904,
+   "text": "Verdade: a hipnose é só um conjunto de técnicas pra levar você a um estado ampliado de consciência."
+  },
+  {
+   "id": "s3",
+   "start": 10.104,
+   "end": 11.802,
+   "text": "A terapia vem depois."
+  }
+ ],
+ "words": [
+  {
+   "id": "w0",
+   "text": "Mito:",
+   "start": 0.599,
+   "end": 1.175,
+   "seg": 0
+  },
+  {
+   "id": "w1",
+   "text": "hipnose",
+   "start": 1.452,
+   "end": 2.177,
+   "seg": 0
+  },
+  {
+   "id": "w2",
+   "text": "é",
+   "start": 2.391,
+   "end": 2.433,
+   "seg": 0
+  },
+  {
+   "id": "w3",
+   "text": "terapia.",
+   "start": 2.476,
+   "end": 3.646,
+   "seg": 0
+  },
+  {
+   "id": "w4",
+   "text": "Verdade:",
+   "start": 4.152,
+   "end": 4.621,
+   "seg": 1
+  },
+  {
+   "id": "w5",
+   "text": "a",
+   "start": 4.707,
+   "end": 5.261,
+   "seg": 1
+  },
+  {
+   "id": "w6",
+   "text": "hipnose",
+   "start": 5.304,
+   "end": 5.603,
+   "seg": 1
+  },
+  {
+   "id": "w7",
+   "text": "é",
+   "start": 5.688,
+   "end": 5.731,
+   "seg": 1
+  },
+  {
+   "id": "w8",
+   "text": "só",
+   "start": 5.773,
+   "end": 5.859,
+   "seg": 1
+  },
+  {
+   "id": "w9",
+   "text": "um",
+   "start": 5.901,
+   "end": 5.944,
+   "seg": 1
+  },
+  {
+   "id": "w10",
+   "text": "conjunto",
+   "start": 5.987,
+   "end": 6.413,
+   "seg": 1
+  },
+  {
+   "id": "w11",
+   "text": "de",
+   "start": 6.499,
+   "end": 6.541,
+   "seg": 1
+  },
+  {
+   "id": "w12",
+   "text": "técnicas",
+   "start": 6.584,
+   "end": 7.096,
+   "seg": 1
+  },
+  {
+   "id": "w13",
+   "text": "pra",
+   "start": 7.181,
+   "end": 7.309,
+   "seg": 1
+  },
+  {
+   "id": "w14",
+   "text": "levar",
+   "start": 7.352,
+   "end": 7.565,
+   "seg": 1
+  },
+  {
+   "id": "w15",
+   "text": "você",
+   "start": 7.608,
+   "end": 7.864,
+   "seg": 1
+  },
+  {
+   "id": "w16",
+   "text": "a",
+   "start": 7.907,
+   "end": 7.949,
+   "seg": 1
+  },
+  {
+   "id": "w17",
+   "text": "um",
+   "start": 7.992,
+   "end": 8.035,
+   "seg": 1
+  },
+  {
+   "id": "w18",
+   "text": "estado",
+   "start": 8.077,
+   "end": 8.376,
+   "seg": 1
+  },
+  {
+   "id": "w19",
+   "text": "ampliado",
+   "start": 8.419,
+   "end": 8.931,
+   "seg": 1
+  },
+  {
+   "id": "w20",
+   "text": "de",
+   "start": 8.973,
+   "end": 9.016,
+   "seg": 1
+  },
+  {
+   "id": "w21",
+   "text": "consciência.",
+   "start": 9.059,
+   "end": 9.672,
+   "seg": 1
+  },
+  {
+   "id": "w22",
+   "text": "A",
+   "start": 10.36,
+   "end": 10.488,
+   "seg": 2
+  },
+  {
+   "id": "w23",
+   "text": "terapia",
+   "start": 10.531,
+   "end": 10.872,
+   "seg": 2
+  },
+  {
+   "id": "w24",
+   "text": "vem",
+   "start": 10.915,
+   "end": 11.0,
+   "seg": 2
+  },
+  {
+   "id": "w25",
+   "text": "depois.",
+   "start": 11.043,
+   "end": 11.77,
+   "seg": 2
+  }
+ ],
+ "total": 12.002
+}

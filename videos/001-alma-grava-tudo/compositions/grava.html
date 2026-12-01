@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #grava-fundo { background: radial-gradient(65% 42% at 50% 50%, #4a3f8f 0%, #2a2f66 50%, #14163a 100%); }
+  </style>
+  <div id="root" data-composition-id="grava" data-width="1080" data-height="1920">
+    <div id="grava-fundo" class="cena-fundo"></div>
+    <svg id="grava-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <defs>
+        <radialGradient id="grava-brilho"><stop offset="0" stop-color="#fff1c4"/><stop offset="0.35" stop-color="#f5c870" stop-opacity="0.8"/><stop offset="1" stop-color="#f5c870" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g class="boneco-luz" transform="translate(540 1180) scale(1.45)"><g id="grava-boneco-slot"></g></g>
+      <circle id="grava-alma" cx="540" cy="890" r="130" fill="url(#grava-brilho)"/>
+      <!-- ícones: imagem, cores, som, cheiro, emoção, pensamento -->
+      <g id="grava-i1" transform="translate(190 600)"><rect x="-62" y="-50" width="124" height="100" rx="10" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="7"/><path d="M-50 38 L-14 -6 L10 20 L26 4 L50 38 Z" fill="#8c7bc4" stroke="#1d1a2b" stroke-width="5" stroke-linejoin="round"/><circle cx="28" cy="-22" r="11" fill="#e0a63f"/></g>
+      <g id="grava-i2" transform="translate(890 600)"><path d="M0 -58 C60 -58 70 0 40 10 C20 16 30 50 0 58 C-60 58 -64 -58 0 -58 Z" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="7"/><circle cx="-24" cy="-20" r="11" fill="#d9534f"/><circle cx="8" cy="-32" r="11" fill="#e0a63f"/><circle cx="-30" cy="16" r="11" fill="#4f9d8a"/><circle cx="-4" cy="36" r="11" fill="#8c7bc4"/></g>
+      <g id="grava-i3" transform="translate(150 900)"><path d="M-20 40 L-20 -46 L44 -58 L44 26" fill="none" stroke="#fbf3e2" stroke-width="12" stroke-linejoin="round"/><ellipse cx="-34" cy="42" rx="22" ry="16" fill="#fbf3e2"/><ellipse cx="30" cy="28" rx="22" ry="16" fill="#fbf3e2"/></g>
+      <g id="grava-i4" transform="translate(930 900)"><path d="M-40 30 Q-50 0 -30 -10 Q-10 -20 -30 -40 M0 30 Q-10 0 10 -10 Q30 -20 10 -40 M40 30 Q30 0 50 -10 Q70 -20 50 -40" fill="none" stroke="#fbf3e2" stroke-width="10" stroke-linecap="round"/></g>
+      <g id="grava-i5" transform="translate(210 1120)"><path d="M0 46 C-70 0 -60 -56 -24 -56 C-8 -56 0 -42 0 -34 C0 -42 8 -56 24 -56 C60 -56 70 0 0 46 Z" fill="#d9534f" stroke="#1d1a2b" stroke-width="7" stroke-linejoin="round"/></g>
+      <g id="grava-i6" transform="translate(870 1120)"><path d="M-56 10 C-80 10 -76 -36 -46 -30 C-44 -60 0 -66 8 -40 C30 -60 70 -40 56 -10 C80 0 64 36 36 30 C20 50 -30 50 -56 10 Z" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="7"/><circle cx="-50" cy="52" r="9" fill="#fbf3e2" stroke="#1d1a2b" stroke-width="5"/></g>
+      <rect x="0" y="1340" width="1080" height="580" fill="#0e1028" opacity="0.5"/>
+    </svg>
+    <h1 id="grava-titulo" class="titulo clip" data-start="0" data-duration="6"><span>Tudo fica</span><br /><span>gravado</span></h1>
+  </div>
+  <script>
+    document.querySelector("#grava-boneco-slot").innerHTML = Boneco.svg("gg", { tipo: "voce", humor: "surpreso" });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#grava-titulo span", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.1 }, 0);
+    const alvo = [540, 890];
+    const pos = [[190, 600], [890, 600], [150, 900], [930, 900], [210, 1120], [870, 1120]];
+    const tempos = [0.16, 0.92, 1.53, 2.08, 3.13, 3.8];
+    pos.forEach(([x, y], i) => {
+      const id = "#grava-i" + (i + 1);
+      const t = tempos[i];
+      // aparece um pouco antes da palavra, segura, e voa para a alma
+      tl.fromTo(id, { opacity: 0, scale: 0.4, svgOrigin: `${x} ${y}`, x: x, y: y }, { opacity: 1, scale: 1, svgOrigin: `${x} ${y}`, duration: 0.3, ease: "back.out(2.5)" }, Math.max(0, t - 0.15));
+      tl.to(id, { x: alvo[0], y: alvo[1], scale: 0.15, opacity: 0, duration: 0.55, ease: "power3.in" }, t + 0.55);
+      tl.to("#grava-alma", { scale: 1.25 + i * 0.05, svgOrigin: "540 890", duration: 0.12, ease: "power2.out" }, t + 1.08);
+      tl.to("#grava-alma", { scale: 1 + i * 0.05, svgOrigin: "540 890", duration: 0.4, ease: "sine.out" }, t + 1.2);
+    });
+    // "sentimentos": a alma brilha forte e o boneco fica sereno
+    tl.to("#grava-alma", { scale: 1.9, svgOrigin: "540 890", duration: 0.6, ease: "power3.out" }, 4.74);
+    Boneco.humor(tl, "gg", "surpreso", "sereno", 4.7);
+    tl.fromTo("#gg-bracoE", { rotation: 0, svgOrigin: "0 0" }, { rotation: -35, svgOrigin: "0 0", duration: 0.5, ease: "back.out(2)" }, 4.75);
+    tl.fromTo("#gg-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: 35, svgOrigin: "0 0", duration: 0.5, ease: "back.out(2)" }, 4.82);
+    tl.fromTo("#gg-cabeca", { rotation: -5, svgOrigin: "0 -280" }, { rotation: 5, svgOrigin: "0 -280", duration: 2.4, ease: "sine.inOut" }, 0.2);
+    Boneco.respira(tl, "gg", 6);
+    window.__timelines["grava"] = tl;
+  </script>
+</template>

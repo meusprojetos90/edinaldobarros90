@@ -1,0 +1,38 @@
+[
+  {
+    "id": "w0",
+    "text": "A",
+    "start": 0.256,
+    "end": 0.384
+  },
+  {
+    "id": "w1",
+    "text": "terapia",
+    "start": 0.427,
+    "end": 0.768
+  },
+  {
+    "id": "w2",
+    "text": "acontece",
+    "start": 0.853,
+    "end": 1.237
+  },
+  {
+    "id": "w3",
+    "text": "depois.",
+    "start": 1.365,
+    "end": 2.069
+  },
+  {
+    "id": "w4",
+    "text": "Lá",
+    "start": 2.432,
+    "end": 2.645
+  },
+  {
+    "id": "w5",
+    "text": "dentro.",
+    "start": 2.688,
+    "end": 3.094
+  }
+]

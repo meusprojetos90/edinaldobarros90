@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #gancho-fundo { background: radial-gradient(60% 40% at 50% 52%, #3b3478 0%, #22265a 45%, #12142f 100%); }
+  </style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="gancho-fundo" class="cena-fundo"></div>
+    <svg id="gancho-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <g fill="#fbf3e2" opacity="0.6">
+        <circle cx="120" cy="640" r="3"/><circle cx="980" cy="1050" r="3"/><circle cx="170" cy="1080" r="3.5"/><circle cx="300" cy="560" r="2"/><circle cx="1000" cy="1240" r="3"/><circle cx="70" cy="1300" r="2"/>
+      </g>
+      <path id="gancho-espiral" d="M780 860 m0 0 a20 20 0 1 1 40 0 a40 40 0 1 1 -80 0 a80 80 0 1 1 160 0 a160 160 0 1 1 -320 0" fill="none" stroke="#8c7bc4" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+      <g class="boneco-luz" transform="translate(370 1180) scale(1.4)"><g id="gancho-boneco-slot"></g></g>
+      <!-- pêndulo -->
+      <g id="gancho-pendulo">
+        <path d="M780 560 L780 820" stroke="#fbf3e2" stroke-width="5"/>
+        <circle cx="780" cy="556" r="10" fill="#fbf3e2"/>
+        <circle cx="780" cy="850" r="38" fill="#e0a63f" stroke="#1d1a2b" stroke-width="7"/>
+        <circle cx="768" cy="838" r="10" fill="#ffe7a8"/>
+      </g>
+      <rect x="0" y="1340" width="1080" height="580" fill="#0e1028" opacity="0.55"/>
+    </svg>
+    <h1 id="gancho-titulo" class="titulo clip" data-start="0" data-duration="3.85"><span>Hipnose não</span><br /><span>é terapia</span></h1>
+  </div>
+  <script>
+    document.querySelector("#gancho-boneco-slot").innerHTML = Boneco.svg("gh", { tipo: "voce", humor: "surpreso" });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#gancho-titulo span", { scale: 1.12 }, { scale: 1, duration: 0.5, ease: "back.out(2)", stagger: 0.12 }, 0);
+    // pêndulo balança 4 vezes; os olhos do boneco seguem
+    tl.fromTo("#gancho-pendulo", { rotation: -24, svgOrigin: "780 556" }, { rotation: 24, svgOrigin: "780 556", duration: 0.55, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0);
+    tl.fromTo("#gh-humor-surpreso", { x: -8 }, { x: 10, duration: 0.55, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0);
+    tl.to("#gancho-pendulo", { rotation: 0, svgOrigin: "780 556", duration: 0.6, ease: "power2.out" }, 2.2);
+    tl.to("#gh-humor-surpreso", { x: 0, duration: 0.3 }, 2.2);
+    tl.fromTo("#gancho-espiral", { rotation: 0, svgOrigin: "780 860" }, { rotation: -200, svgOrigin: "780 860", duration: 3.85, ease: "none" }, 0);
+    // "Parece estranho, né?": fica pensativo, mão no queixo
+    Boneco.humor(tl, "gh", "surpreso", "pensativo", 1.95);
+    tl.fromTo("#gh-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: 140, svgOrigin: "0 0", duration: 0.45, ease: "back.out(2)" }, 2.0);
+    tl.fromTo("#gh-cabeca", { rotation: 0, svgOrigin: "0 -280" }, { rotation: 8, svgOrigin: "0 -280", duration: 0.5, ease: "sine.out" }, 2.05);
+    Boneco.respira(tl, "gh", 3.85);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

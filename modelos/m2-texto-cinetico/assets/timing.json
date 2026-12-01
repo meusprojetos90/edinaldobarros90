@@ -1,0 +1,144 @@
+{
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "end": 2.311,
+   "text": "Hipnose não é terapia."
+  },
+  {
+   "id": "s2",
+   "start": 2.511,
+   "end": 4.81,
+   "text": "Ela é só a porta de entrada."
+  },
+  {
+   "id": "s3",
+   "start": 5.01,
+   "end": 8.354,
+   "text": "A terapia acontece depois. Lá dentro."
+  }
+ ],
+ "words": [
+  {
+   "id": "w0",
+   "text": "Hipnose",
+   "start": 0.556,
+   "end": 1.068,
+   "seg": 0
+  },
+  {
+   "id": "w1",
+   "text": "não",
+   "start": 1.281,
+   "end": 1.58,
+   "seg": 0
+  },
+  {
+   "id": "w2",
+   "text": "é",
+   "start": 1.623,
+   "end": 1.665,
+   "seg": 0
+  },
+  {
+   "id": "w3",
+   "text": "terapia.",
+   "start": 1.708,
+   "end": 2.268,
+   "seg": 0
+  },
+  {
+   "id": "w4",
+   "text": "Ela",
+   "start": 2.81,
+   "end": 2.938,
+   "seg": 1
+  },
+  {
+   "id": "w5",
+   "text": "é",
+   "start": 3.023,
+   "end": 3.108,
+   "seg": 1
+  },
+  {
+   "id": "w6",
+   "text": "só",
+   "start": 3.151,
+   "end": 3.407,
+   "seg": 1
+  },
+  {
+   "id": "w7",
+   "text": "a",
+   "start": 3.492,
+   "end": 3.535,
+   "seg": 1
+  },
+  {
+   "id": "w8",
+   "text": "porta",
+   "start": 3.578,
+   "end": 3.919,
+   "seg": 1
+  },
+  {
+   "id": "w9",
+   "text": "de",
+   "start": 3.962,
+   "end": 4.004,
+   "seg": 1
+  },
+  {
+   "id": "w10",
+   "text": "entrada.",
+   "start": 4.09,
+   "end": 4.781,
+   "seg": 1
+  },
+  {
+   "id": "w11",
+   "text": "A",
+   "start": 5.266,
+   "end": 5.394,
+   "seg": 2
+  },
+  {
+   "id": "w12",
+   "text": "terapia",
+   "start": 5.437,
+   "end": 5.778,
+   "seg": 2
+  },
+  {
+   "id": "w13",
+   "text": "acontece",
+   "start": 5.863,
+   "end": 6.247,
+   "seg": 2
+  },
+  {
+   "id": "w14",
+   "text": "depois.",
+   "start": 6.375,
+   "end": 7.079,
+   "seg": 2
+  },
+  {
+   "id": "w15",
+   "text": "Lá",
+   "start": 7.442,
+   "end": 7.655,
+   "seg": 2
+  },
+  {
+   "id": "w16",
+   "text": "dentro.",
+   "start": 7.698,
+   "end": 8.104,
+   "seg": 2
+  }
+ ],
+ "total": 8.554
+}

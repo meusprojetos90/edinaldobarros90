@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Memória da Alma — modelos de vídeo</title>
+<style>
+  :root { --noite:#16193a; --ouro:#e0a63f; --ambar:#f5c870; --creme:#fbf3e2; --tinta:#1d1a2b; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--noite); color: var(--creme); font: 16px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; padding: 40px 24px 80px; }
+  h1 { font-family: Georgia, "Playfair Display", serif; color: var(--ambar); font-size: 40px; text-align: center; }
+  .sub { text-align: center; opacity: .8; margin: 8px auto 36px; max-width: 720px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 28px; max-width: 1400px; margin: 0 auto; }
+  .card { background: rgba(251,243,226,.06); border: 1px solid rgba(245,200,112,.3); border-radius: 18px; padding: 14px; }
+  video { width: 100%; aspect-ratio: 9/16; border-radius: 12px; background: #000; display: block; }
+  .tag { display: inline-block; background: var(--ambar); color: var(--tinta); font-weight: 800; font-size: 12px; padding: 2px 10px; border-radius: 20px; margin: 12px 0 6px; }
+  h2 { font-size: 19px; color: var(--creme); }
+  p { font-size: 14px; opacity: .85; margin-top: 6px; }
+  .bom { color: var(--ambar); font-weight: 700; }
+  section.vozes { max-width: 900px; margin: 56px auto 0; }
+  section.vozes h1 { font-size: 30px; }
+  .voz { display: flex; align-items: center; gap: 16px; background: rgba(251,243,226,.06); border-radius: 14px; padding: 12px 16px; margin-top: 12px; flex-wrap: wrap; }
+  .voz b { min-width: 220px; }
+  audio { flex: 1; min-width: 240px; }
+</style>
+</head>
+<body>
+  <h1>Modelos de vídeo — Memória da Alma</h1>
+  <p class="sub">Seis formatos com a mesma marca: mesmas cores, fontes e personagens. Os modelos 1 a 5 usam a nova voz neural (Wade), com legenda sincronizada palavra por palavra. O modelo 0 ainda está com a voz antiga. Escolha 1 ou 2 formatos fixos para a série.</p>
+  <div class="grade">
+    <div class="card"><video src="modelos/m0-bonecos-animados.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">0 · ANIMAÇÃO</span><h2>Bonecos animados</h2>
+      <p>O estilo da referência: personagens em cenas. É o que mais prende a atenção, mas dá mais trabalho.</p><p class="bom">Melhor para: histórias e explicações</p></div>
+    <div class="card"><video src="modelos/m1-carrossel-narrado.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">1 · COM IMAGEM</span><h2>Carrossel narrado</h2>
+      <p>Usa as imagens que ele já posta, com zoom lento, troca de slide e narração. É o mais rápido de produzir, porque reaproveita o carrossel inteiro.</p><p class="bom">Melhor para: reaproveitar posts antigos</p></div>
+    <div class="card"><video src="modelos/m2-texto-cinetico.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">2 · SÓ TEXTO</span><h2>Texto cinético</h2>
+      <p>Palavras grandes batendo no ritmo da voz, com o fundo trocando de cor. Não precisa de nenhuma imagem.</p><p class="bom">Melhor para: frases de impacto, 8–15 s</p></div>
+    <div class="card"><video src="modelos/m3-mito-verdade.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">3 · CARTÕES</span><h2>Mito × Verdade</h2>
+      <p>Um cartão de MITO é riscado e vira o cartão de VERDADE. Gera comentário e quebra crença.</p><p class="bom">Melhor para: desfazer mal-entendidos</p></div>
+    <div class="card"><video src="modelos/m4-citacao.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">4 · FRASE</span><h2>Citação do terapeuta</h2>
+      <p>Uma frase dele que vai acendendo enquanto é lida, com a assinatura. Calmo e elegante, passa autoridade.</p><p class="bom">Melhor para: frases fortes dos posts</p></div>
+    <div class="card"><video src="modelos/m5-lista-top3.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">5 · LISTA</span><h2>Top 3</h2>
+      <p>"3 coisas que…": os itens entram um por um e no final vem uma pergunta. Funciona bem para salvar e compartilhar.</p><p class="bom">Melhor para: conteúdo didático em partes</p></div>
+  </div>
+
+
+  <h1 style="margin-top:64px">Animação 3D com personagens (novo)</h1>
+  <p class="sub">Histórias com personagens dentro de cenários 3D, com luz de cinema e profundidade. Feitos com o motor do Kit E-se adaptado à marca: cabeça clara, Terapeuta de óculos e barba, cachecol dourado. Já usam a voz neural.</p>
+  <div class="grade">
+    <div class="card"><video src="animados/a-historia-paciente.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">A · HISTÓRIA</span><h2>História de paciente</h2>
+      <p>A Marina tem medo de água, os exames não explicam, ela lembra de um naufrágio na regressão e volta ao mar sorrindo. É o formato que mais emociona.</p><p class="bom">Melhor para: casos (ilustrativos) e transformação</p></div>
+    <div class="card"><video src="animados/b-pergunta-consultorio.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">B · CONSULTÓRIO</span><h2>Pergunta da semana</h2>
+      <p>O Terapeuta (seu pai) é o protagonista: responde uma dúvida, abre a "porta" e leva até a origem da dor. Dá para virar série fixa.</p><p class="bom">Melhor para: tirar dúvidas e criar autoridade</p></div>
+    <div class="card"><video src="animados/c-linha-do-tempo.mp4" controls playsinline preload="metadata"></video>
+      <span class="tag">C · VIDAS PASSADAS</span><h2>Linha do tempo da alma</h2>
+      <p>A mesma alma (o cachecol dourado) passa pelo Egito, por uma vila medieval, por uma guerra e chega a hoje. É muito visual e gera comentários.</p><p class="bom">Melhor para: vidas passadas e curiosidade</p></div>
+  </div>
+  <section class="vozes">
+    <h1>Escolha a voz</h1>
+    <p class="sub">Vozes neurais do HeyGen falando português. A melhor opção ainda é <b>clonar a voz do próprio Edinaldo</b> a partir de 1 a 2 minutos de gravação dele.</p>
+    <div class="voz"><b>Wade (masc., narrativa) · usada nos modelos</b><audio src="vozes/wade.mp3" controls></audio></div>
+    <div class="voz"><b>Roderic (masc., séria)</b><audio src="vozes/roderic.mp3" controls></audio></div>
+    <div class="voz"><b>Janet (fem., acolhedora)</b><audio src="vozes/janet.mp3" controls></audio></div>
+  </section>
+</body>
+</html>

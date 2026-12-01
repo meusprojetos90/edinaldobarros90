@@ -1,0 +1,18 @@
+{
+ "motor": "heygen",
+ "voz_heygen": "a3a4aa242aaf431ea8ec2c4b3bb332fa",
+ "falas": [
+  "Três coisas que a sua alma guarda.",
+  "Um: imagens e cores.",
+  "Dois: sons e cheiros.",
+  "Três: emoções e sentimentos.",
+  "Qual delas mais te marca?"
+ ],
+ "pausas": [
+  0.2,
+  0.2,
+  0.2,
+  0.2,
+  0.2
+ ]
+}

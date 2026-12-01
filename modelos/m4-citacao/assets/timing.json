@@ -1,0 +1,152 @@
+{
+ "segments": [
+  {
+   "id": "s1",
+   "start": 0.3,
+   "end": 6.099,
+   "text": "Toda doença emocional que não tem uma causa física diagnosticável reside na alma da pessoa."
+  },
+  {
+   "id": "s2",
+   "start": 6.299,
+   "end": 8.729,
+   "text": "Você concorda? Comenta aqui."
+  }
+ ],
+ "words": [
+  {
+   "id": "w0",
+   "text": "Toda",
+   "start": 0.599,
+   "end": 0.855,
+   "seg": 0
+  },
+  {
+   "id": "w1",
+   "text": "doença",
+   "start": 0.897,
+   "end": 1.196,
+   "seg": 0
+  },
+  {
+   "id": "w2",
+   "text": "emocional",
+   "start": 1.239,
+   "end": 1.58,
+   "seg": 0
+  },
+  {
+   "id": "w3",
+   "text": "que",
+   "start": 1.836,
+   "end": 1.921,
+   "seg": 0
+  },
+  {
+   "id": "w4",
+   "text": "não",
+   "start": 1.964,
+   "end": 2.092,
+   "seg": 0
+  },
+  {
+   "id": "w5",
+   "text": "tem",
+   "start": 2.135,
+   "end": 2.22,
+   "seg": 0
+  },
+  {
+   "id": "w6",
+   "text": "uma",
+   "start": 2.263,
+   "end": 2.391,
+   "seg": 0
+  },
+  {
+   "id": "w7",
+   "text": "causa",
+   "start": 2.433,
+   "end": 2.689,
+   "seg": 0
+  },
+  {
+   "id": "w8",
+   "text": "física",
+   "start": 2.732,
+   "end": 3.116,
+   "seg": 0
+  },
+  {
+   "id": "w9",
+   "text": "diagnosticável",
+   "start": 3.244,
+   "end": 4.14,
+   "seg": 0
+  },
+  {
+   "id": "w10",
+   "text": "reside",
+   "start": 4.311,
+   "end": 4.78,
+   "seg": 0
+  },
+  {
+   "id": "w11",
+   "text": "na",
+   "start": 4.908,
+   "end": 4.993,
+   "seg": 0
+  },
+  {
+   "id": "w12",
+   "text": "alma",
+   "start": 5.036,
+   "end": 5.249,
+   "seg": 0
+  },
+  {
+   "id": "w13",
+   "text": "da",
+   "start": 5.335,
+   "end": 5.377,
+   "seg": 0
+  },
+  {
+   "id": "w14",
+   "text": "pessoa.",
+   "start": 5.42,
+   "end": 5.856,
+   "seg": 0
+  },
+  {
+   "id": "w15",
+   "text": "Você",
+   "start": 6.598,
+   "end": 6.811,
+   "seg": 1
+  },
+  {
+   "id": "w16",
+   "text": "concorda?",
+   "start": 6.854,
+   "end": 7.515,
+   "seg": 1
+  },
+  {
+   "id": "w17",
+   "text": "Comenta",
+   "start": 7.792,
+   "end": 8.091,
+   "seg": 1
+  },
+  {
+   "id": "w18",
+   "text": "aqui.",
+   "start": 8.134,
+   "end": 8.679,
+   "seg": 1
+  }
+ ],
+ "total": 8.929
+}

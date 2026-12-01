@@ -1,0 +1,52 @@
+{
+ "motor": "mac",
+ "modelo": "A",
+ "destaques": [
+  "pavor",
+  "água",
+  "exames",
+  "regressão",
+  "navio",
+  "tempestade",
+  "sorrindo"
+ ],
+ "titulo": "Medo de água — parte 2",
+ "parte": {
+  "n": 2,
+  "de": 2
+ },
+ "falas": [
+  "Na terapia de regressão, o Rafael fechou os olhos",
+  "e se viu num navio, no meio de uma tempestade.",
+  "Hoje, ele entra no mar sorrindo.",
+  "E você, tem um medo que não sabe de onde vem? Comenta aqui."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "navio_tempestade",
+   "fala": 2,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "pill": {
+  "texto": "COMENTA AQUI",
+  "fala": 4
+ },
+ "legenda_post": "Parte 2 de 2 · O que o Rafael lembrou na regressão. ⛵\n\nE você, tem um medo que não sabe de onde vem? Comenta aqui 👇\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento"
+}

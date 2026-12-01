@@ -1,0 +1,17 @@
+# programas baixados (reinstala com npm install)
+node_modules/
+# prévias e cache do HyperFrames
+.hyperframes/
+# vídeos e áudios gerados (pesados; ficam só no computador / Metricool)
+animacao-3d/meus-videos/
+entregas/**/*.mp4
+entregas/vozes/
+modelo/vozes-teste/
+*.mp4
+!videos/**/assets/**/*.mp4
+# lixo do sistema
+.DS_Store
+*.log
+__pycache__/
+.claude/settings.local.json
+.claude/launch.json

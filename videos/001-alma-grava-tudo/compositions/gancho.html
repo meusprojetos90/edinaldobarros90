@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #gancho-fundo { background: radial-gradient(60% 40% at 50% 52%, #3b3478 0%, #22265a 45%, #12142f 100%); }
+  </style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="gancho-fundo" class="cena-fundo"></div>
+    <svg id="gancho-arte" class="arte" viewBox="0 0 1080 1920" style="left:0;top:0;width:1080px;height:1920px" data-layout-ignore>
+      <defs>
+        <radialGradient id="gancho-brilho"><stop offset="0" stop-color="#ffe7a8" stop-opacity="1"/><stop offset="0.35" stop-color="#f5c870" stop-opacity="0.75"/><stop offset="1" stop-color="#f5c870" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g id="gancho-estrelas" fill="#fbf3e2" opacity="0.7">
+        <circle cx="120" cy="620" r="3"/><circle cx="960" cy="560" r="4"/><circle cx="880" cy="980" r="2.5"/><circle cx="170" cy="1080" r="3.5"/><circle cx="300" cy="520" r="2"/><circle cx="760" cy="700" r="2"/><circle cx="1000" cy="1240" r="3"/><circle cx="70" cy="1300" r="2"/>
+      </g>
+      <path id="gancho-espiral" d="M540 860 m0 0 a20 20 0 1 1 40 0 a40 40 0 1 1 -80 0 a80 80 0 1 1 160 0 a160 160 0 1 1 -320 0 a260 260 0 1 1 520 0" fill="none" stroke="#f5c870" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+      <g class="boneco-luz" transform="translate(540 1180) scale(1.45)">
+        <g id="gancho-boneco-slot"></g>
+      </g>
+      <circle id="gancho-alma" cx="540" cy="890" r="120" fill="url(#gancho-brilho)"/>
+      <rect x="0" y="1300" width="1080" height="620" fill="#0e1028" opacity="0.55"/>
+    </svg>
+    <h1 id="gancho-titulo" class="titulo clip" data-start="0" data-duration="4"><span>Sua alma</span><br /><span>grava tudo</span></h1>
+  </div>
+  <script>
+    document.querySelector("#gancho-boneco-slot").innerHTML = Boneco.svg("gv", { tipo: "voce", humor: "curioso" });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#gancho-titulo span", { scale: 1.12, y: 0 }, { scale: 1, duration: 0.5, ease: "back.out(2)", stagger: 0.12 }, 0);
+    tl.fromTo("#gancho-espiral", { rotation: 0, svgOrigin: "540 860", opacity: 0.25 }, { rotation: 140, svgOrigin: "540 860", opacity: 0.5, duration: 4, ease: "none" }, 0);
+    tl.fromTo("#gancho-alma", { scale: 0.6, svgOrigin: "540 890", opacity: 0.5 }, { scale: 1.15, svgOrigin: "540 890", opacity: 1, duration: 1.6, ease: "sine.inOut" }, 0.3);
+    tl.to("#gancho-alma", { scale: 1.45, svgOrigin: "540 890", duration: 0.5, ease: "power3.out" }, 2.25);
+    tl.to("#gancho-alma", { scale: 1.2, svgOrigin: "540 890", duration: 1, ease: "sine.inOut" }, 2.8);
+    // braço direito aponta para a própria alma, depois reação de surpresa
+    tl.fromTo("#gv-bracoD", { rotation: 0, svgOrigin: "0 0" }, { rotation: 70, svgOrigin: "0 0", duration: 0.45, ease: "back.out(2)" }, 0.6);
+    tl.fromTo("#gv-cabeca", { rotation: 0, svgOrigin: "0 -280" }, { rotation: -8, svgOrigin: "0 -280", duration: 0.5, ease: "sine.inOut" }, 0.8);
+    Boneco.humor(tl, "gv", "curioso", "surpreso", 2.15);
+    tl.to("#gv-cabeca", { rotation: 4, svgOrigin: "0 -280", duration: 0.4, ease: "power2.out" }, 2.25);
+    tl.to("#gv-bracoE", { rotation: -150, svgOrigin: "0 0", duration: 0.3, ease: "back.out(2.5)" }, 2.2);
+    Boneco.respira(tl, "gv", 4);
+    tl.fromTo("#gancho-estrelas", { opacity: 0.4 }, { opacity: 0.9, duration: 2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

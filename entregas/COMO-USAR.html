@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Como fazer um vídeo — Memória da Alma</title>
+<style>
+  :root { --noite:#16193a; --indigo:#2a2f66; --ouro:#e0a63f; --ambar:#f5c870; --creme:#fbf3e2; --tinta:#1d1a2b; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--creme); color: var(--tinta); font: 18px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--noite); color: var(--creme); text-align: center; padding: 48px 20px 40px; }
+  header h1 { font-family: Georgia, "Playfair Display", serif; color: var(--ambar); font-size: 42px; line-height: 1.1; }
+  header p { margin-top: 10px; font-size: 19px; opacity: .9; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  h2 { font-family: Georgia, serif; font-size: 28px; margin: 40px 0 16px; color: var(--indigo); }
+  .passo { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: start; background: #fff; border: 2px solid #ead9b6; border-radius: 20px; padding: 20px; margin-bottom: 14px; position: relative; }
+  .num { width: 64px; height: 64px; border-radius: 50%; background: var(--ambar); border: 4px solid var(--tinta); font: 900 30px Georgia, serif; display: grid; place-items: center; }
+  .passo h3 { font-size: 21px; margin-bottom: 6px; }
+  .quem { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .08em; padding: 3px 10px; border-radius: 20px; margin-bottom: 8px; }
+  .voce { background: #dfe8ff; color: #2a2f66; } .claude { background: #fdebc8; color: #7a4a10; }
+  .msg { margin-top: 10px; background: #f6f1e6; border-left: 5px solid var(--ouro); border-radius: 10px; padding: 12px 16px; font-size: 16px; }
+  .msg.eu { background: #eaf0ff; border-left-color: #4a62c4; }
+  .seta { text-align: center; font-size: 28px; color: var(--ouro); margin: -6px 0 6px; }
+  .volta { background: #fff7e6; border: 2px dashed var(--ouro); border-radius: 16px; padding: 14px 18px; font-size: 16px; margin: 6px 0 16px 82px; }
+  .modelos { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+  .modelo { background: var(--noite); color: var(--creme); border-radius: 18px; overflow: hidden; }
+  .modelo img { width: 100%; aspect-ratio: 9/12; object-fit: cover; display: block; }
+  .modelo div { padding: 14px 16px 18px; }
+  .modelo b { color: var(--ambar); font-size: 20px; display: block; }
+  .modelo span { font-size: 15px; opacity: .9; }
+  .dicas li { margin: 8px 0 8px 22px; }
+  .kbd { background: var(--noite); color: var(--ambar); padding: 2px 10px; border-radius: 8px; font-weight: 800; }
+  @media print { header { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .modelo, .num { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Como fazer um vídeo<br/>da Memória da Alma</h1>
+  <p>Guia do Edinaldo · 4 passos · cerca de 5 minutos por vídeo</p>
+</header>
+<main>
+  <h2>Antes de começar (uma vez só)</h2>
+  <p>Abra o <b>app do Claude</b> no computador → aba <b>Code</b> → escolha a pasta <b>Edinado Barros</b> (na Mesa). Pronto, é só conversar.</p>
+
+  <h2>Os 4 passos</h2>
+
+  <div class="passo"><div class="num">1</div><div>
+    <span class="quem voce">VOCÊ</span><h3>Diga "oi"</h3>
+    <div class="msg eu">oi</div>
+    <div class="msg">Olá, Edinaldo! Vamos fazer um vídeo da Memória da Alma. Me mande o texto do post (pode colar, mandar print ou o link do Instagram). Se quiser, diga o modelo: A, B ou C.</div>
+  </div></div>
+  <div class="seta">▼</div>
+
+  <div class="passo"><div class="num">2</div><div>
+    <span class="quem voce">VOCÊ</span><h3>Mande o texto</h3>
+    <p>Cole o texto do post, arraste o print do carrossel ou cole o link do Instagram. Se quiser, escolha o modelo.</p>
+    <div class="msg eu">Modelo A. Texto: "Muitas fobias não têm explicação física. Na regressão, o paciente pode encontrar a origem…"</div>
+  </div></div>
+  <div class="seta">▼</div>
+
+  <div class="passo"><div class="num">3</div><div>
+    <span class="quem claude">CLAUDE</span><h3>Recebe a história e confere</h3>
+    <p>O Claude devolve a história cena por cena: o que aparece e o que a voz fala, mais a legenda do post.</p>
+    <div class="msg"><b>🎬 Medo de altura</b> · Modelo A · 25 segundos<br/>
+      <b>Cena 1</b> – Praia ao entardecer, Marina com medo…<br/>🎙️ "A Marina tinha pavor de…"<br/>…<br/>
+      Está bom assim? Responda <b>OK</b> que eu faço o vídeo, ou me diga o que mudar.</div>
+  </div></div>
+  <div class="volta">✏️ <b>Quer mudar algo?</b> Escreva do seu jeito: "troca o nome para Ana", "deixa mais curto", "fala de ansiedade em vez de medo". O Claude ajusta e mostra de novo.</div>
+  <div class="seta">▼</div>
+
+  <div class="passo"><div class="num">4</div><div>
+    <span class="quem voce">VOCÊ</span><h3>Responda <span class="kbd">OK</span> e receba o vídeo</h3>
+    <div class="msg eu">ok</div>
+    <div class="msg">✅ Vídeo pronto (25 s), já com legenda na tela.<br/>📁 Está em <b>entregas › videos</b><br/>📝 Legenda para o post: …<br/>👀 Assista antes de postar.</div>
+  </div></div>
+
+  <h2>Os 3 modelos</h2>
+  <div class="modelos">
+    <div class="modelo"><img src="animados/thumb-a.jpg" alt="Modelo A"/><div><b>A · História de paciente</b><span>Um caso contado como história: o sintoma, os exames, a regressão, a lembrança e a melhora. Sempre aparece "história ilustrativa".</span></div></div>
+    <div class="modelo"><img src="animados/thumb-b.jpg" alt="Modelo B"/><div><b>B · Pergunta da semana</b><span>Você, como Terapeuta, responde uma dúvida dos seguidores e convida para mandar perguntas.</span></div></div>
+    <div class="modelo"><img src="animados/thumb-c.jpg" alt="Modelo C"/><div><b>C · Linha do tempo da alma</b><span>A mesma alma passa pelo Egito, pela Idade Média, por uma guerra e chega a hoje. Ideal para vidas passadas.</span></div></div>
+  </div>
+
+  <h2>Dicas</h2>
+  <ul class="dicas">
+    <li>Não sabe qual modelo? Não diga nada: o Claude escolhe o que combina com o texto.</li>
+    <li>Cada vídeo tem <b>no máximo 29 segundos</b>. Texto grande vira <b>Parte 1, Parte 2, Parte 3…</b> automaticamente, com "Continua na parte 2" no fim. Poste na ordem, um por dia por exemplo.</li>
+    <li>A voz é de inteligência artificial e o plano grátis dá para <b>uns 5 vídeos por mês</b>.</li>
+    <li>O vídeo vem <b>sem música</b>. Se quiser, coloque uma música calminha no próprio Instagram, na hora de postar.</li>
+    <li>O Claude não ouve o áudio: <b>assista sempre</b> antes de postar.</li>
+    <li>Se a conversa travar ou fechar, escreva: <i>"continue o vídeo de onde parou"</i>.</li>
+  </ul>
+</main>
+</body>
+</html>

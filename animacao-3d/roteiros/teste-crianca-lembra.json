@@ -1,0 +1,24 @@
+{
+  "titulo": "Criança pode lembrar de vida passada?",
+  "modelo": "B+C",
+  "motor": "mac",
+  "falas": [
+    "Uma seguidora perguntou: criança pode lembrar de vida passada?",
+    "Sim. Crianças bem pequenas, mesmo de famílias que não acreditam em reencarnação,",
+    "contam detalhes de lugares e épocas que nunca viram.",
+    "Uma casa de pedra, uma rua antiga, um nome diferente.",
+    "Para a terapia de regressão, é a memória da alma aparecendo.",
+    "E você, já ouviu uma criança contar algo assim? Comenta aqui."
+  ],
+  "cenas": [
+    {"cena": "pergunta", "fala": 1, "opcoes": {"prot": "mulher"}},
+    {"cena": "porta_luz", "fala": 2, "opcoes": {"nega": false}},
+    {"cena": "egito", "fala": 3, "etiqueta": "LEMBRANÇAS"},
+    {"cena": "medieval", "fala": 4},
+    {"cena": "hoje_memorias", "fala": 5, "opcoes": {"prot": "mulher"}},
+    {"cena": "chamada_comentarios", "fala": 6}
+  ],
+  "destaques": ["criança", "vida", "passada?", "reencarnação", "nunca", "regressão", "alma", "comenta"],
+  "pill": {"texto": "COMENTA AQUI", "fala": 6},
+  "legenda_post": "Criança pode lembrar de vida passada? 👶✨\n\nCrianças bem pequenas, mesmo de famílias que não acreditam em reencarnação, contam detalhes de lugares e épocas que nunca viram.\n\nE você, já ouviu uma criança contar algo assim? Comenta aqui 👇\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento"
+}
