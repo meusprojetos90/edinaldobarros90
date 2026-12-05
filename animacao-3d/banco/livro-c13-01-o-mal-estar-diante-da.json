@@ -1,0 +1,55 @@
+{
+ "titulo": "O mal-estar diante da fortaleza",
+ "modelo": "A",
+ "falas": [
+  "Joana viu a fortaleza da Alhambra e perdeu o ar.",
+  "Meses antes, um documentário já a fizera chorar.",
+  "Agora as pernas não queriam obedecer.",
+  "Era como se algo terrível tivesse acontecido ali, com ela.",
+  "O que foi? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "medieval",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "ar",
+  "chorar",
+  "obedecer",
+  "ali",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O mal-estar diante da fortaleza ✨\n\nJoana viu a fortaleza da Alhambra e perdeu o ar.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nAlgum lugar desperta uma emoção sem explicação? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 13,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Ao ver a Alhambra, Joana travou. Meses antes, um documentário sobre o lugar já a deixara mal. Ela sentiu que precisava ir até lá."
+}

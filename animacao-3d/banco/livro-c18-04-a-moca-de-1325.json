@@ -1,0 +1,57 @@
+{
+ "titulo": "A moça de 1325",
+ "modelo": "A",
+ "falas": [
+  "Em regressão, Joana se viu no ano de 1325.",
+  "Era uma jovem muçulmana amando um rapaz cristão.",
+  "Um amor proibido, e os dois planejaram fugir.",
+  "Mas o plano não saiu como sonhavam.",
+  "O que fizeram com eles? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "1325",
+  "cristão",
+  "proibido",
+  "sonhavam",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A moça de 1325 ✨\n\nEm regressão, Joana se viu no ano de 1325.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê acredita que um amor pode voltar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 18,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Na regressão, Joana se vê em 1325. Muçulmana, apaixonada por um rapaz cristão, num amor proibido. Tentaram fugir juntos, mas o sonho foi interrompido."
+}

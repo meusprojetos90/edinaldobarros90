@@ -1,0 +1,56 @@
+{
+ "titulo": "O dilema de Juan",
+ "modelo": "A",
+ "falas": [
+  "O pai já tinha o futuro do filho planejado.",
+  "Uma empresa, um cargo, uma vida segura.",
+  "Só que Juan ouvia um chamado que ninguém mais ouvia.",
+  "Então surgiu uma moça do outro lado do oceano.",
+  "Qual caminho ele escolheu? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "planejado",
+  "segura",
+  "ouvia",
+  "oceano",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O dilema de Juan ✨\n\nO pai já tinha o futuro do filho planejado.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nE você, o que a sua alma está pedindo? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 2,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Emprego seguro ou o chamado da alma? Juan é professor, mas ama a terapia de regressão. O pai sonha com ele cuidando da empresa da família."
+}

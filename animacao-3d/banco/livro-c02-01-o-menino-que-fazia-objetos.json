@@ -1,0 +1,56 @@
+{
+ "titulo": "O menino que fazia objetos voarem",
+ "modelo": "A",
+ "falas": [
+  "A mãe entrou na cozinha e gritou.",
+  "Os talheres estavam flutuando no ar.",
+  "Diante deles, o pequeno Juan apenas sorria.",
+  "O pai ficou paralisado, sem saber o que fazer.",
+  "O que havia com aquele menino? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "gritou",
+  "ar",
+  "sorria",
+  "paralisado",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O menino que fazia objetos voarem ✨\n\nA mãe entrou na cozinha e gritou.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nAlguma criança da sua família já fez algo inexplicável? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 2,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Os pais viram os talheres flutuando na cozinha. No romance, o pequeno Juan tinha um dom que ninguém explicava. A família decidiu estudar em vez de temer."
+}

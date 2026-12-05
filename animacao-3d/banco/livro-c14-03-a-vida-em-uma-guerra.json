@@ -1,0 +1,57 @@
+{
+ "titulo": "A vida em uma guerra antiga",
+ "modelo": "A",
+ "falas": [
+  "De olhos fechados, Sofia disse que era um rapaz.",
+  "Estava na França, vestido para a guerra.",
+  "Só pensava em duas pessoas que deixou para trás.",
+  "Quando disse os nomes, Juan gelou.",
+  "Que nomes eram? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "guerra",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "rapaz",
+  "guerra",
+  "trás",
+  "gelou",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A vida em uma guerra antiga ✨\n\nDe olhos fechados, Sofia disse que era um rapaz.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nExiste um medo seu sem origem conhecida? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 14,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Em regressão, Sofia se vê como um rapaz na guerra. Ele partiu preocupado com os irmãos menores. O medo e a tristeza pareciam vir dali."
+}

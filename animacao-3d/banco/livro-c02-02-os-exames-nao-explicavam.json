@@ -1,0 +1,56 @@
+{
+ "titulo": "Os exames não explicavam",
+ "modelo": "A",
+ "falas": [
+  "Um menino, vários consultórios e nenhuma resposta.",
+  "Os médicos examinavam Juan e não achavam explicação.",
+  "Em casa, coisas estranhas continuavam acontecendo.",
+  "Até que os pais abriram um livro que mudou tudo.",
+  "O que eles encontraram? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "consultorio_medico",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "consultórios",
+  "explicação",
+  "acontecendo",
+  "mudou",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Os exames não explicavam ✨\n\nUm menino, vários consultórios e nenhuma resposta.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê já ficou sem resposta para algo que sentia? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 2,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Psicólogos, psiquiatras e muitos exames. Nenhum explicava o que o menino Juan percebia. Foi lendo e pesquisando que a família encontrou um caminho."
+}

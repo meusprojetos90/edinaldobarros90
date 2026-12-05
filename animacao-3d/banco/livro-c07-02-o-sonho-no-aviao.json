@@ -1,0 +1,55 @@
+{
+ "titulo": "O sonho no avião",
+ "modelo": "A",
+ "falas": [
+  "No avião para a Espanha, Juan adormeceu.",
+  "Viu uma fortaleza, ruas estreitas e uma criança.",
+  "Ela estava sentada num banco, esperando por ele.",
+  "Quando ia ouvir a sua voz, o avião pousou.",
+  "Quem era a criança? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "adormeceu",
+  "criança",
+  "ele",
+  "pousou",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O sonho no avião ✨\n\nNo avião para a Espanha, Juan adormeceu.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê já acordou querendo voltar ao sonho? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 7,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Cansado, Juan adormeceu rumo à Espanha. Sonhou com uma cidade antiga, uma fortaleza e uma criança num banco. Quando ia falar com ela, acordou."
+}

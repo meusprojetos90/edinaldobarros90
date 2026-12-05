@@ -1,0 +1,57 @@
+{
+ "titulo": "Como começa uma regressão",
+ "modelo": "A",
+ "falas": [
+  "Sofia aceitou fechar os olhos e relaxar.",
+  "No começo, só escuridão e desconfiança.",
+  "Então sua respiração mudou e ela começou a narrar.",
+  "O que saiu da sua boca deixou Juan imóvel.",
+  "O que ela viu? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "relaxar",
+  "desconfiança",
+  "narrar",
+  "imóvel",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Como começa uma regressão ✨\n\nSofia aceitou fechar os olhos e relaxar.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê teria curiosidade de experimentar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 14,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Como é uma sessão de regressão? No romance, há conversa, depois um relaxamento guiado. A pessoa narra o que a mente interna mostra."
+}

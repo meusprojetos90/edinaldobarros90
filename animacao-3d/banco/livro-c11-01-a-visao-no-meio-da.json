@@ -1,0 +1,55 @@
+{
+ "titulo": "A visão no meio da aula",
+ "modelo": "A",
+ "falas": [
+  "No meio da aula, Joana viu uma cena de perigo.",
+  "E quem estava nela era Juan.",
+  "Ligou várias vezes: ele esqueceu o celular.",
+  "Ela precisava achá-lo antes que fosse tarde.",
+  "Chegou a tempo? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "navio_tempestade",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "perigo",
+  "juan",
+  "celular",
+  "tarde",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A visão no meio da aula ✨\n\nNo meio da aula, Joana viu uma cena de perigo.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nJá sentiu que alguém querido precisava de você? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 11,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "No meio da aula, Joana viu uma cena de perigo. Ligou várias vezes, mas Juan havia esquecido o celular. Mais tarde, ele confirmou a ameaça."
+}

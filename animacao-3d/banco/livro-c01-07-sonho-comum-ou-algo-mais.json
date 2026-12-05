@@ -1,0 +1,56 @@
+{
+ "titulo": "Sonho comum ou algo mais?",
+ "modelo": "A",
+ "falas": [
+  "Você diria que Paris foi só imaginação de um homem cansado.",
+  "Juan também tentou pensar assim.",
+  "Mas havia detalhes que ele nunca tinha estudado.",
+  "E uma moça que, longe dali, também existia.",
+  "Coincidência? A história está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "cansado",
+  "assim",
+  "estudado",
+  "existia",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Sonho comum ou algo mais? ✨\n\nVocê diria que Paris foi só imaginação de um homem cansado.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nComo você sabe quando um sonho é diferente? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 1,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Todo sonho é só coisa da cabeça? No romance, alguns são preocupações do dia. Outros, mais profundos, são vividos pela alma."
+}

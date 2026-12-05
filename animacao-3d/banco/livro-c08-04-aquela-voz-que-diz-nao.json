@@ -1,0 +1,56 @@
+{
+ "titulo": "Aquela voz que diz: não faça",
+ "modelo": "A",
+ "falas": [
+  "Você já ouviu por dentro uma voz dizendo: não faça?",
+  "Juan também, e nem sempre obedecia.",
+  "Até alguém revelar de onde esses avisos podem vir.",
+  "E que há outras vozes querendo o contrário.",
+  "Como distinguir? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "faça",
+  "obedecia",
+  "vir",
+  "contrário",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Aquela voz que diz: não faça ✨\n\nVocê já ouviu por dentro uma voz dizendo: não faça?\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê costuma escutar essa voz? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 8,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Criança vai aprontar e algo por dentro diz não. Sócrates explica no livro que bons espíritos tentam nos aconselhar. Mas a escolha continua sendo nossa."
+}

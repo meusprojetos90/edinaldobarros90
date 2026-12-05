@@ -1,0 +1,56 @@
+{
+ "titulo": "Experiências de quase morte",
+ "modelo": "A",
+ "falas": [
+  "O coração para e, minutos depois, a pessoa volta.",
+  "Algumas contam de uma luz e de reencontros.",
+  "Juan e Joana conversaram sobre essas pesquisas.",
+  "Pouco depois, seria a vez dela de olhar para o além.",
+  "O que ela viu? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "volta",
+  "luz",
+  "pesquisas",
+  "além",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Experiências de quase morte ✨\n\nO coração para e, minutos depois, a pessoa volta.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê conhece alguém que viveu isso? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 18,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "O que se vive quando o coração para? Algumas pessoas reanimadas relatam túnel, luz e reencontros. Pesquisadores investigam esses relatos."
+}

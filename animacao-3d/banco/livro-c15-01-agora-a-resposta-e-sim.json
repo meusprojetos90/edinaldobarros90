@@ -1,0 +1,55 @@
+{
+ "titulo": "Agora a resposta é sim",
+ "modelo": "A",
+ "falas": [
+  "Os tios já tinham convidado Sofia muitas vezes.",
+  "Ela sempre dizia não e voltava para a rua.",
+  "Naquele dia, saiu da sessão diferente.",
+  "Olhou para Juan e o chamou por uma palavra inesperada.",
+  "Que palavra? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "vezes",
+  "rua",
+  "diferente",
+  "inesperada",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Agora a resposta é sim ✨\n\nOs tios já tinham convidado Sofia muitas vezes.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQual convite de amor você precisa aceitar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 15,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Antes, ela não aceitava morar com eles. Depois da sessão, Sofia disse sim à nova família. Ela e Juan passaram a se chamar de irmãos."
+}

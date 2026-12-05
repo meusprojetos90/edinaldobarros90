@@ -1,0 +1,55 @@
+{
+ "titulo": "Ouvir pode salvar o dia",
+ "modelo": "A",
+ "falas": [
+  "Sofia começou a contar a própria história.",
+  "Anos sem casa, sem família, com medo.",
+  "Juan ouvia sem pressa e sem julgar.",
+  "E percebeu que ali havia mais do que sofrimento.",
+  "O que ele percebeu? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "história",
+  "medo",
+  "julgar",
+  "sofrimento",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Ouvir pode salvar o dia ✨\n\nSofia começou a contar a própria história.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem você vai ouvir hoje? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 16,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Às vezes a pessoa pede socorro sem falar. Juan escuta a história de Sofia sem pressa. Não precisa ser terapeuta para oferecer um ombro."
+}

@@ -1,0 +1,55 @@
+{
+ "titulo": "A jovem do sonho era real",
+ "modelo": "A",
+ "falas": [
+  "Juan estava à mesa quando ela entrou pela porta.",
+  "Ele perdeu a fala.",
+  "Era a menina dos seus sonhos, agora uma mulher.",
+  "E ela não fazia ideia de quem ele era.",
+  "O que os unia? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "medieval",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "entrou",
+  "fala",
+  "mulher",
+  "era",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A jovem do sonho era real ✨\n\nJuan estava à mesa quando ela entrou pela porta.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nJá encontrou alguém que parecia ter sonhado? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 14,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Sofia entrou pela porta e Juan perdeu a fala. Era a mesma jovem dos seus sonhos de tantos anos. Agora faltava entender o porquê."
+}

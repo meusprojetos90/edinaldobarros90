@@ -1,0 +1,55 @@
+{
+ "titulo": "Por que esquecemos outras vidas?",
+ "modelo": "A",
+ "falas": [
+  "Por que ninguém lembra de quem foi antes?",
+  "Juan fez essa pergunta olhando nos olhos do guia.",
+  "A resposta envolvia alguém que senta à sua mesa.",
+  "E um motivo que pode mudar como você vê a família.",
+  "Qual motivo? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "foi",
+  "guia",
+  "mesa",
+  "família",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Por que esquecemos outras vidas? ✨\n\nPor que ninguém lembra de quem foi antes?\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê gostaria de lembrar ou esquecer? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 11,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Se vivemos antes, por que não lembramos? O mentor pergunta: e se um parente fosse um antigo inimigo? O esquecimento ajudaria a recomeçar."
+}

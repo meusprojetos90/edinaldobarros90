@@ -1,0 +1,55 @@
+{
+ "titulo": "O abraço diante da catedral",
+ "modelo": "A",
+ "falas": [
+  "Dois quase desconhecidos se viram diante da catedral de Sevilha.",
+  "Nenhum dos dois conseguiu dizer uma palavra.",
+  "Se abraçaram, e quem passava começou a aplaudir.",
+  "Joana então viu algo que os outros não viam.",
+  "O que apareceu ali? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "praia_feliz",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "sevilha",
+  "palavra",
+  "aplaudir",
+  "viam",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O abraço diante da catedral ✨\n\nDois quase desconhecidos se viram diante da catedral de Sevilha.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQual abraço você nunca esqueceu? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 8,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Quando se viram pela primeira vez, o mundo parou. Juan e Joana se abraçaram em Sevilha e quem passava se emocionou. Parecia um reencontro."
+}

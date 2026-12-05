@@ -1,0 +1,56 @@
+{
+ "titulo": "Um encontro em Paris durante o sono",
+ "modelo": "A",
+ "falas": [
+  "Juan fechou os olhos no Brasil.",
+  "De repente, estava numa estação em Paris.",
+  "Uma moça francesa o olhou como se já o conhecesse.",
+  "Eles riram, passearam, até a polícia aparecer.",
+  "Seria só um sonho? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "brasil",
+  "paris",
+  "conhecesse",
+  "polícia",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Um encontro em Paris durante o sono ✨\n\nJuan fechou os olhos no Brasil.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê já sonhou com alguém que parecia conhecer? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 1,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Ele dormia no Brasil e acordou em Paris. No romance, Juan se vê fora do corpo e encontra uma moça francesa. Os dois conversam como velhos amigos."
+}

@@ -1,0 +1,56 @@
+{
+ "titulo": "Crianças que lembram outras vidas",
+ "modelo": "A",
+ "falas": [
+  "Uma criança fala de uma casa onde nunca esteve.",
+  "Dá nomes, descreve rostos e até marcas.",
+  "Pesquisadores como Ian Stevenson estudaram relatos assim.",
+  "Juan cresceu cercado por essas perguntas.",
+  "Veja como elas entram na história no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "esteve",
+  "marcas",
+  "assim",
+  "perguntas",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Crianças que lembram outras vidas ✨\n\nUma criança fala de uma casa onde nunca esteve.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nAlguma criança já contou algo assim a você? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 18,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Crianças pequenas podem lembrar de outra vida? O doutor Ian Stevenson estudou muitos relatos assim por décadas. Os casos seguem sendo debatidos e pesquisados."
+}

@@ -33,14 +33,47 @@ os.makedirs(vo, exist_ok=True)
 def dur(p):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]).decode())
 
+def falar_heygen(texto, wav, wj):
+    """Voz neural no idioma do roteiro. Confere o resultado e tenta mais uma vez antes de desistir."""
+    cmd = ["node", HEYGEN_TTS, texto, "-o", wav, "--voice", voz_heygen, "--lang", r.get("idioma", "pt"), "--words", wj]
+    if not os.path.exists(HEYGEN_TTS):
+        sys.exit("VOZ NÃO INSTALADA: rode  npx --yes hyperframes skills update media-use")
+    problema = ""
+    for tentativa in (1, 2):
+        if os.path.exists(wj):
+            os.remove(wj)
+        p = subprocess.run(cmd, text=True, capture_output=True, encoding="utf-8", errors="replace")
+        if p.returncode != 0 and "expired" in (p.stdout + p.stderr).lower():
+            subprocess.run("npx --yes hyperframes@0.10.4 auth refresh", shell=True)    # renova o login que venceu
+            p = subprocess.run(cmd, text=True, capture_output=True, encoding="utf-8", errors="replace")
+        if p.returncode != 0:
+            sys.exit("A voz falhou: " + (p.stdout + p.stderr).strip()[-600:])
+        problema = problema_na_voz(texto, wav, wj)
+        if not problema:
+            return json.load(open(wj, encoding="utf-8"))
+        print(f"voz com problema ({problema}), tentativa {tentativa}: {texto}")
+    sys.exit(f"VOZ COM PROBLEMA ({problema}) na frase: {texto}")
+
+def problema_na_voz(texto, wav, wj):
+    if not os.path.exists(wj):
+        return "sem o tempo das palavras"
+    ditas, escritas, d = json.load(open(wj, encoding="utf-8")), len(texto.split()), dur(wav)
+    if len(ditas) < 0.8 * escritas:
+        return "faltam palavras"
+    if not 0.15 <= d / escritas <= 0.95:
+        return "velocidade estranha"
+    s = subprocess.run(["ffmpeg", "-nostdin", "-i", wav, "-af", "silencedetect=n=-40dB:d=1.5", "-f", "null", "-"], text=True, capture_output=True).stderr
+    inicios = [float(x.split()[0]) for x in s.split("silence_start:")[1:]]
+    if any(i < d - 1.6 for i in inicios):
+        return "silêncio no meio"
+    return ""
+
 t, segs, words, wid = 0.3, [], [], 0
 for i, l in enumerate(falas):
     wav = os.path.join(vo, f"s{i+1}.wav")
     palavras_reais = None
     if not sem_tts and motor == "heygen":
-        wj = os.path.join(vo, f"s{i+1}.words.json")
-        subprocess.run(["node", HEYGEN_TTS, l, "-o", wav, "--voice", voz_heygen, "--lang", "pt", "--words", wj], check=True)
-        palavras_reais = json.load(open(wj))
+        palavras_reais = falar_heygen(l, wav, os.path.join(vo, f"s{i+1}.words.json"))
     elif sem_tts and os.path.exists(os.path.join(vo, f"s{i+1}.words.json")):
         palavras_reais = json.load(open(os.path.join(vo, f"s{i+1}.words.json")))
     if not sem_tts and motor == "mac":

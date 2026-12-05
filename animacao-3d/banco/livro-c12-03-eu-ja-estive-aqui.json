@@ -1,0 +1,55 @@
+{
+ "titulo": "Eu já estive aqui",
+ "modelo": "A",
+ "falas": [
+  "Era a primeira vez de Juan em Granada.",
+  "Mesmo assim, ele sabia o que havia depois da esquina.",
+  "De repente, a cidade moderna sumiu.",
+  "Viu uma jovem de outro século segurando uma corda.",
+  "Quem era ela? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "medieval",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "egito",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "granada",
+  "esquina",
+  "sumiu",
+  "corda",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Eu já estive aqui ✨\n\nEra a primeira vez de Juan em Granada.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQue lugar fez você dizer: já estive aqui? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 12,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Primeira vez em Granada, e tudo parecia conhecido. Juan via cenas de outro tempo misturadas com as ruas de hoje. Entre elas, uma jovem em perigo."
+}

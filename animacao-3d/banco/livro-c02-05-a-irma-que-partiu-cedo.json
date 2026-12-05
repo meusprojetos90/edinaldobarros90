@@ -1,0 +1,55 @@
+{
+ "titulo": "A irmã que partiu cedo",
+ "modelo": "A",
+ "falas": [
+  "Havia um nome que fazia a casa ficar em silêncio.",
+  "Beatriz partiu com apenas onze meses.",
+  "Os pais seguiram em frente, com uma saudade sem cura.",
+  "Eles não imaginavam o que descobririam anos depois.",
+  "O que eles descobriram? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "guerra",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "silêncio",
+  "meses",
+  "saudade",
+  "depois",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A irmã que partiu cedo ✨\n\nHavia um nome que fazia a casa ficar em silêncio.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nExiste uma saudade que acompanha sua família? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 2,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Antes de Juan, seus pais perderam uma filha. Beatriz tinha só onze meses e os médicos não entenderam o porquê. No romance, essa história ainda vai reaparecer."
+}

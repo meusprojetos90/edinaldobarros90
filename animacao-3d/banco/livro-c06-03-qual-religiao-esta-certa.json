@@ -1,0 +1,56 @@
+{
+ "titulo": "Qual religião está certa?",
+ "modelo": "A",
+ "falas": [
+  "Se você pudesse perguntar tudo a um espírito, o que perguntaria?",
+  "Juan quis saber qual religião está certa.",
+  "A resposta não escolheu nenhum lado.",
+  "E o fez repensar tudo o que aprendeu em casa.",
+  "O que o mentor disse? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "espírito",
+  "certa",
+  "lado",
+  "casa",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Qual religião está certa? ✨\n\nSe você pudesse perguntar tudo a um espírito, o que perguntaria?\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que a sua fé ensina de mais bonito? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 6,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Com tantas religiões, em qual acreditar? No romance, o mentor responde que muitas guardam parte da verdade. O principal é praticar o amor e o bem."
+}

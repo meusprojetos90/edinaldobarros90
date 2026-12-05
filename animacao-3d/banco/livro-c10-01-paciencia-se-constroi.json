@@ -1,0 +1,55 @@
+{
+ "titulo": "Paciência se constrói",
+ "modelo": "A",
+ "falas": [
+  "Juan queria respostas, e queria agora.",
+  "Havia homens estranhos rondando e o tempo era curto.",
+  "O mentor sorriu e falou sobre paciência.",
+  "Parecia o pior momento, mas era a chave.",
+  "Chave de quê? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "agora",
+  "curto",
+  "paciência",
+  "chave",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Paciência se constrói ✨\n\nJuan queria respostas, e queria agora.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nEm que situação você quer ter mais calma? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 10,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Paciência é dom ou treino? No romance, o mentor diz que exercitar uma virtude faz ela ficar. Com o tempo, vira parte de você."
+}

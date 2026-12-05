@@ -9,6 +9,11 @@ entregas/vozes/
 modelo/vozes-teste/
 *.mp4
 !videos/**/assets/**/*.mp4
+# prévias leves dos modelos (aparecem na página)
+!entregas/modelos-previa/*.mp4
+# registro do painel e vídeos excluídos
+ferramentas/painel.log
+animacao-3d/roteiros/.voz-*
 # lixo do sistema
 .DS_Store
 *.log

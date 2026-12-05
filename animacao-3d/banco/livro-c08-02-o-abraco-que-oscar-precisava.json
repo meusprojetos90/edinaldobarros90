@@ -1,0 +1,56 @@
+{
+ "titulo": "O abraço que Oscar precisava",
+ "modelo": "A",
+ "falas": [
+  "Oscar estava acostumado a receber desprezo.",
+  "Por isso travou quando Juan abriu os braços.",
+  "Naquele abraço, Juan sentiu uma ferida muito antiga.",
+  "E disse algo que ninguém jamais tinha dito.",
+  "O que Oscar ouviu? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "desprezo",
+  "braços",
+  "antiga",
+  "dito",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O abraço que Oscar precisava ✨\n\nOscar estava acostumado a receber desprezo.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nUm simples abraço já mudou o seu dia? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 8,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "A maioria nem apertava a mão de Oscar. Juan o abraçou e percebeu o peso que ele carregava. Disse que aquela fase podia ser superada."
+}

@@ -37,8 +37,8 @@ export function consultorio_medico(t0, t1, o = {}) { const D = t1 - t0;
   const neg = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 1), new THREE.MeshStandardMaterial({ map: rx, emissiveMap: rx, emissive: '#ffffff', emissiveIntensity: 1.1 })); neg.position.set(-1.4, 2.2, -2.54); c.add(neg); c.add(box(1.4, 1.1, .05, '#E8EEF0', -1.4, 2.2, -2.57));
   quadro(c, 1.6, 2.6, -2.55, .7, .7, '#FBF3E2', (x) => { x.fillStyle = '#E8584F'; x.fillRect(170, 120, 60, 260); x.fillRect(70, 220, 260, 60); });
   c.add(box(1.8, .8, .8, '#F4F6F6', 2.6, .4, -1.8)); c.add(box(1.8, .1, .8, '#9EC3BE', 2.6, .85, -1.8)); estante(c, -3, -2.3); planta(c, 3.6, -.6, .9);
-  const itens = o.prancheta || ['Sangue', 'Coração', 'Imagem'];
-  const pr = canvasTex(256, 340, (x) => { x.fillStyle = '#FFFDF6'; x.fillRect(0, 0, 256, 340); x.fillStyle = '#1D1A2B'; x.font = '900 40px Montserrat'; x.textAlign = 'center'; x.fillText('EXAMES', 128, 60); itens.slice(0, 3).forEach((l, i) => { x.fillStyle = '#1D1A2B'; x.textAlign = 'left'; x.font = '700 26px Montserrat'; x.fillText(l, 24, 120 + i * 60); x.fillStyle = '#2E9E7E'; x.font = '900 34px Montserrat'; x.fillText('✓', 200, 122 + i * 60); }); x.fillStyle = '#2E9E7E'; x.font = '900 30px Montserrat'; x.textAlign = 'center'; x.fillText('NORMAL', 128, 310); });
+  const es = o.idioma === 'es'; const itens = o.prancheta || (es ? ['Sangre', 'Corazón', 'Imagen'] : ['Sangue', 'Coração', 'Imagem']);
+  const pr = canvasTex(256, 340, (x) => { x.fillStyle = '#FFFDF6'; x.fillRect(0, 0, 256, 340); x.fillStyle = '#1D1A2B'; x.font = '900 40px Montserrat'; x.textAlign = 'center'; x.fillText(es ? 'EXÁMENES' : 'EXAMES', 128, 60); itens.slice(0, 3).forEach((l, i) => { x.fillStyle = '#1D1A2B'; x.textAlign = 'left'; x.font = '700 26px Montserrat'; x.fillText(l, 24, 120 + i * 60); x.fillStyle = '#2E9E7E'; x.font = '900 34px Montserrat'; x.fillText('✓', 200, 122 + i * 60); }); x.fillStyle = '#2E9E7E'; x.font = '900 30px Montserrat'; x.textAlign = 'center'; x.fillText('NORMAL', 128, 310); });
   const prancheta = new THREE.Mesh(new THREE.PlaneGeometry(.42, .56), new THREE.MeshStandardMaterial({ map: pr, roughness: .8 })); c.add(prancheta);
   const doc = medico(); doc.place(.55, -.4, 0); c.add(doc.root); doc.tint('#FFFFFF');
   const m = prot(o); m.place(-.55, -.1, 0); c.add(m.root); m.tint('#FFF6EE'); const tn = T(o, 'nada', D * .5);
@@ -128,8 +128,8 @@ export function caminho_origem(t0, t1, o = {}) { const D = t1 - t0;
   const d = new THREE.DirectionalLight('#FFD9A0', .9); d.position.set(0, 6, -30); d.castShadow = true; d.shadow.mapSize.set(2048, 2048); Object.assign(d.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, far: 60 }); c.add(d);
   const v = o.prot === 'mulher' ? marina() : voce(); c.add(v.root); v.tint('#FFE9C8'); const tp = terapeuta(); c.add(tp.root); tp.tint('#FFE9C8'); const br = memorias(c, [0, .2, -8], 60);
   s.update = (t, u) => { const z = -1 - u * 1.4; v.place(-.4, z, 0); tp.place(.45, z - .2, 0); v.face(s.camera); tp.face(s.camera); v.walk(t, .9, .8); tp.walk(t + .3, .9, .7); v.eye(u < D * .7 ? 'look' : 'wide'); tp.eye('happy'); br(u);
-    orbe.scale.setScalar(6 + smooth(D * .65, D, u) * 4); aim(s.camera, [Math.sin(u * .3) * .5 + .3, 1.5, z + 4.2], [0, 1.3, z - 6], Math.sin(u * .4) * .01);
-    return { focus: 4.2, range: 3, blur: 16, bloom: .45, bloomT: .9, bloomR: .7, vig: .55, exposure: .95 }; };
+    orbe.scale.setScalar(6 + smooth(D * .65, D, u) * 4); aim(s.camera, [Math.sin(u * .3) * .2, 1.5, z + 5.4], [0, 1.3, z - 6], Math.sin(u * .4) * .01);
+    return { focus: 5.4, range: 3, blur: 16, bloom: .45, bloomT: .9, bloomR: .7, vig: .55, exposure: .95 }; };
   return s; }
 
 /** B4 · o Terapeuta acena e pede perguntas nos comentários (balão '...') */

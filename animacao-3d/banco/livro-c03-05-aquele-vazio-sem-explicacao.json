@@ -1,0 +1,55 @@
+{
+ "titulo": "Aquele vazio sem explicação",
+ "modelo": "A",
+ "falas": [
+  "Juan tinha trabalho, família e uma boa vida.",
+  "Por que então acordava com um vazio?",
+  "Um homem de capuz e barba branca começou a segui-lo.",
+  "Parecia saber exatamente o que ele procurava.",
+  "Quem era o estranho? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "vida",
+  "vazio",
+  "segui-lo",
+  "procurava",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Aquele vazio sem explicação ✨\n\nJuan tinha trabalho, família e uma boa vida.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que daria mais sentido aos seus dias? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 3,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Você sente que falta cumprir alguma coisa? Juan tinha uma vida boa e mesmo assim um vazio. Ele passou a perguntar qual era sua missão."
+}

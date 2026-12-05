@@ -1,0 +1,55 @@
+{
+ "titulo": "Coragem em família",
+ "modelo": "A",
+ "falas": [
+  "Juan sabia que um grupo perigoso o vigiava.",
+  "Calar era poupar os tios, falar era assustá-los.",
+  "Ele reuniu a família e contou tudo.",
+  "Juntos, montaram um plano com a polícia.",
+  "Deu certo? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "vigiava",
+  "assustá-los",
+  "tudo",
+  "polícia",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Coragem em família ✨\n\nJuan sabia que um grupo perigoso o vigiava.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê divide seus problemas ou carrega calado? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 16,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Contar o perigo ou guardar sozinho? Juan decidiu abrir o jogo com os tios. Juntos, pensaram numa saída com ajuda da polícia."
+}

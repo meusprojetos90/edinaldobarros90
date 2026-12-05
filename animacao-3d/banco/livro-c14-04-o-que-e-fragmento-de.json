@@ -1,0 +1,56 @@
+{
+ "titulo": "O que é fragmento de alma?",
+ "modelo": "A",
+ "falas": [
+  "Sofia sentia que faltava um pedaço dela.",
+  "Vivia cansada, triste, sem saber o motivo.",
+  "Na regressão, encontrou onde essa parte tinha ficado.",
+  "O difícil era trazê-la de volta.",
+  "Ela conseguiu? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "dela",
+  "motivo",
+  "ficado",
+  "volta",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O que é fragmento de alma? ✨\n\nSofia sentia que faltava um pedaço dela.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nJá se sentiu incompleto? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 14,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Você sente que deixou um pedaço de si para trás? O livro chama isso de fragmento de alma. Um trauma pode prender parte da nossa energia, e a terapia investiga."
+}

@@ -1,0 +1,56 @@
+{
+ "titulo": "A oração de uma mãe",
+ "modelo": "A",
+ "falas": [
+  "Juan chegou em casa e parou, em silêncio.",
+  "A mãe rezava baixinho, falando o seu nome.",
+  "Ela agradecia pelo filho que tinha criado.",
+  "Nenhum dos dois imaginava a viagem que mudaria tudo.",
+  "Para onde ela o levaria? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "silêncio",
+  "nome",
+  "criado",
+  "tudo",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A oração de uma mãe ✨\n\nJuan chegou em casa e parou, em silêncio.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuando foi a última vez que você agradeceu alguém que ama? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 3,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Juan ouviu a mãe rezando por ele, escondido. Ela agradecia por ter um filho tão solidário. Os dois se abraçaram chorando."
+}

@@ -1,0 +1,55 @@
+{
+ "titulo": "O puxão de orelha na mãe",
+ "modelo": "A",
+ "falas": [
+  "Um comentário à mesa deixou Juan indignado.",
+  "Pela primeira vez, ele corrigiu a própria mãe.",
+  "O silêncio entre os dois pesou como pedra.",
+  "Num passeio à beira do lago, ela resolveu falar.",
+  "Como terminou essa conversa? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "indignado",
+  "mãe",
+  "pedra",
+  "falar",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O puxão de orelha na mãe ✨\n\nUm comentário à mesa deixou Juan indignado.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê consegue admitir quando erra? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 6,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Até quem tem bom coração fala algo injusto. Dona Carmem fez um comentário com preconceito, e o filho a chamou à atenção. Ela reconheceu e pediu perdão."
+}

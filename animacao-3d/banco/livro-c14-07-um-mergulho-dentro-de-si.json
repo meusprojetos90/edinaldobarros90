@@ -1,0 +1,57 @@
+{
+ "titulo": "Um mergulho dentro de si",
+ "modelo": "A",
+ "falas": [
+  "Juan pensava que ajudaria apenas uma estranha.",
+  "Na sessão, surgiu uma guia chamada Arthemis.",
+  "Ela conduziu Sofia a uma lembrança bem guardada.",
+  "Um segredo que tocava a própria família de Juan.",
+  "Qual segredo? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "estranha",
+  "arthemis",
+  "guardada",
+  "juan",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Um mergulho dentro de si ✨\n\nJuan pensava que ajudaria apenas uma estranha.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que você gostaria de entender sobre si? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 14,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Fechar os olhos e olhar para dentro. Na história, Juan acompanha Sofia com calma e proteção. Ela encontra memórias que ajudam a compreender sua vida."
+}

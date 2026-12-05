@@ -1,0 +1,55 @@
+{
+ "titulo": "Quando os pais escolhem entender",
+ "modelo": "A",
+ "falas": [
+  "Carmem tinha duas escolhas: calar o filho ou entender.",
+  "Ela foi buscar respostas nos livros.",
+  "O medo era grande, o amor era maior.",
+  "Anos depois, aquele dom salvaria alguém.",
+  "Quem? A história completa está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "entender",
+  "livros",
+  "maior",
+  "alguém",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Quando os pais escolhem entender ✨\n\nCarmem tinha duas escolhas: calar o filho ou entender.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem acolheu você quando era diferente? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 2,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "O que fazer quando seu filho é diferente? Dona Carmem poderia ter sentido só medo. Ela escolheu estudar e ensinar o filho a usar o dom para o bem."
+}

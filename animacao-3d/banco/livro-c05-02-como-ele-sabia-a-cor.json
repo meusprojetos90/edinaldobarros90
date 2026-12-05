@@ -1,0 +1,56 @@
+{
+ "titulo": "Como ele sabia a cor da roupa?",
+ "modelo": "A",
+ "falas": [
+  "Joana ia contar o que viu, mas estava com vergonha.",
+  "Antes da primeira palavra, Juan perguntou.",
+  "A túnica dele era marrom?",
+  "Ela gelou, porque ele estava a um oceano de distância.",
+  "Como ele sabia? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "vergonha",
+  "perguntou",
+  "marrom",
+  "distância",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Como ele sabia a cor da roupa? ✨\n\nJoana ia contar o que viu, mas estava com vergonha.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nJá viveu uma coincidência grande demais? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 5,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Antes de Joana contar, Juan perguntou: a roupa era marrom? Ela gelou, porque ele também tinha visto o espírito. Dois países, a mesma aparição."
+}

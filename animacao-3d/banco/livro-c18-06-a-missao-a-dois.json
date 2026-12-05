@@ -1,0 +1,57 @@
+{
+ "titulo": "A missão a dois",
+ "modelo": "A",
+ "falas": [
+  "Depois de tudo, faltava uma última resposta.",
+  "Por que se reencontrar justamente agora?",
+  "Um ser de luz falou de culpa, perdão e missão.",
+  "E o casal precisou fazer uma grande escolha.",
+  "Qual foi? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "resposta",
+  "agora",
+  "missão",
+  "escolha",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A missão a dois ✨\n\nDepois de tudo, faltava uma última resposta.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQual é a sua missão? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 18,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Por que duas almas se reencontram? No fim do romance, Juan e Joana descobrem uma missão. Estudar e divulgar a terapia de regressão juntos."
+}

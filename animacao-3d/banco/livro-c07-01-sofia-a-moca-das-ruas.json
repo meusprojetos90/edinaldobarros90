@@ -1,0 +1,55 @@
+{
+ "titulo": "Sofia, a moça das ruas de Granada",
+ "modelo": "A",
+ "falas": [
+  "Aos nove anos, Sofia ficou sozinha nas ruas de Granada.",
+  "Sem casa e sem família, aprendeu a sobreviver.",
+  "Uma amiga lhe ensinou a ler, e ela não parou mais.",
+  "Sofia não sabia que, longe dali, alguém sonhava com ela.",
+  "Quem era? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "guerra",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "granada",
+  "sobreviver",
+  "mais",
+  "sonhava",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Sofia, a moça das ruas de Granada ✨\n\nAos nove anos, Sofia ficou sozinha nas ruas de Granada.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem estendeu a mão quando você precisou? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 7,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Abandonada aos nove anos, ela cresceu nas ruas. Uma amiga ensinou Sofia a ler, e a biblioteca virou refúgio. Mesmo sofrendo, ela ajudava os outros."
+}

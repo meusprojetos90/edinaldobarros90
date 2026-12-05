@@ -32,4 +32,6 @@ Quem faz: **Edimar junto com o Edinaldo**. Leva uns 20 minutos.
 | **salvar** | Guarda tudo no GitHub (também acontece sozinho depois de cada vídeo) |
 | **baixar atualização** | Pega a versão nova que o Edimar mandou |
 
+**Roteiros e vídeos:** duplo clique em **Abrir o Painel** (arraste um atalho para a Mesa, se quiser). No Mac, se bloquear na primeira vez: botão direito → **Abrir**.
+
 Guia visual do passo a passo de vídeo: `entregas/COMO-USAR.html`.

@@ -2,6 +2,9 @@
 
 **Vídeo-modelo pronto:** [entregas/001-alma-grava-tudo.mp4](entregas/001-alma-grava-tudo.mp4) (34 s, 1080×1920, feito a partir do post de 30/set sobre doenças emocionais)
 
+## O Painel
+Duplo clique em **Abrir o Painel** (`.command` no Mac, `.bat` no Windows). Nele estão os roteiros do livro (ler, editar, aprovar, excluir), o botão **Gerar vídeo**, a escolha da voz e do idioma (Português ou Español) e os vídeos prontos. Para criar um vídeo de um texto novo, converse com o Claude: diga **oi**.
+
 ## O que tem aqui
 | Arquivo | Para quê |
 |---|---|

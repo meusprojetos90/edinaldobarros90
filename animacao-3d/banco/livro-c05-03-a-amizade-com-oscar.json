@@ -1,0 +1,55 @@
+{
+ "titulo": "A amizade com Oscar",
+ "modelo": "A",
+ "falas": [
+  "Todos viravam o rosto quando Oscar passava.",
+  "Menos Joana, que o defendia sem medo.",
+  "Foi ele quem estava ao seu lado quando o impossível aconteceu.",
+  "Mas Oscar carregava uma dor que quase ninguém via.",
+  "O que mudou a vida dele? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "oscar",
+  "medo",
+  "aconteceu",
+  "via",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A amizade com Oscar ✨\n\nTodos viravam o rosto quando Oscar passava.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem enxergou o seu valor quando outros não viam? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 5,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Quase ninguém queria ser amigo de Oscar. Joana enxergou o grande ser humano por trás do preconceito. E defendia o amigo sem hesitar."
+}

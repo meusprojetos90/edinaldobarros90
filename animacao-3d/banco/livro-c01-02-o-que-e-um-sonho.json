@@ -1,0 +1,56 @@
+{
+ "titulo": "O que é um sonho lúcido?",
+ "modelo": "A",
+ "falas": [
+  "Juan sabia que o seu corpo estava dormindo.",
+  "Mesmo assim, caminhava ao lado do rio Sena.",
+  "Tocava, falava, sentia tudo com clareza.",
+  "Mas o que ele fazia ali, e quem o esperava?",
+  "A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "dormindo",
+  "sena",
+  "clareza",
+  "esperava",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O que é um sonho lúcido? ✨\n\nJuan sabia que o seu corpo estava dormindo.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê lembra de um sonho que parecia real demais? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 1,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Já percebeu que estava sonhando dentro do sonho? Isso se chama sonho lúcido. No livro, a alma passeia enquanto o corpo descansa."
+}

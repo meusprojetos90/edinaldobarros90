@@ -1,0 +1,56 @@
+{
+ "titulo": "O rapaz de outra vida",
+ "modelo": "A",
+ "falas": [
+  "A jovem de 1325 olhou nos olhos do amado.",
+  "Joana, ainda de olhos fechados, começou a tremer.",
+  "Ela conhecia aquele olhar desta vida.",
+  "E ele estava sentado bem ao seu lado.",
+  "Como a história terminou? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "amado",
+  "tremer",
+  "vida",
+  "lado",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O rapaz de outra vida ✨\n\nA jovem de 1325 olhou nos olhos do amado.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem você acha que já conhecia? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 18,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Ela olhou nos olhos dele naquela lembrança. E reconheceu: o rapaz do passado era Juan. As visões dele ganharam uma explicação no romance."
+}

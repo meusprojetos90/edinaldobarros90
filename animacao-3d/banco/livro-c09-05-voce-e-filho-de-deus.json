@@ -1,0 +1,56 @@
+{
+ "titulo": "Você é filho de Deus também",
+ "modelo": "A",
+ "falas": [
+  "Oscar sofria por ser tratado com desprezo.",
+  "Anos de preconceito deixaram marcas fundas.",
+  "Será que alguém como ele era amado por Deus?",
+  "O que Juan respondeu mudou o clima da mesa.",
+  "Que resposta foi essa? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "desprezo",
+  "fundas",
+  "deus",
+  "mesa",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Você é filho de Deus também ✨\n\nOscar sofria por ser tratado com desprezo.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQue palavra de acolhimento você gostaria de ouvir? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 9,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Oscar sofria por ser tratado com desprezo. Juan lembrou que ninguém é dono do amor do Criador. E pediu que ele vivesse feliz."
+}

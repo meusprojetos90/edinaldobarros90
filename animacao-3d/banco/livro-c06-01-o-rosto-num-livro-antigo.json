@@ -1,0 +1,55 @@
+{
+ "titulo": "O rosto num livro antigo",
+ "modelo": "A",
+ "falas": [
+  "Juan abriu um livro antigo e quase o deixou cair.",
+  "Na página estava o rosto do homem que o visitava.",
+  "Não podia ser: aquele homem viveu há mais de dois mil anos.",
+  "Um dos maiores filósofos da história.",
+  "Por que ele voltou? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "medieval",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "egito",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "cair",
+  "visitava",
+  "anos",
+  "história",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O rosto num livro antigo ✨\n\nJuan abriu um livro antigo e quase o deixou cair.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nCom que sábio você gostaria de conversar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 6,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Juan procurou o rosto do espírito em sua biblioteca. Encontrou um busto muito parecido: o filósofo Sócrates. Seria possível um mestre de mais de dois mil anos?"
+}

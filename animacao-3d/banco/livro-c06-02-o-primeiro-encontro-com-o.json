@@ -1,0 +1,56 @@
+{
+ "titulo": "O primeiro encontro com o mentor",
+ "modelo": "A",
+ "falas": [
+  "Juan se virou no quarto e não estava sozinho.",
+  "O homem da túnica o olhava com calma.",
+  "Acompanho você há muito tempo, ele disse.",
+  "E agora chegou a hora da sua missão.",
+  "Que missão era essa? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "sozinho",
+  "calma",
+  "disse",
+  "missão",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O primeiro encontro com o mentor ✨\n\nJuan se virou no quarto e não estava sozinho.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que você perguntaria ao seu guia? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 6,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Ao virar-se no quarto, Juan viu o espírito. Acalme-se, disse ele: acompanho você há muitas vidas. E anunciou que havia uma missão pela frente."
+}

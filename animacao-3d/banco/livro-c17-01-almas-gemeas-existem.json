@@ -1,0 +1,55 @@
+{
+ "titulo": "Almas gêmeas existem?",
+ "modelo": "A",
+ "falas": [
+  "Joana perguntou o que todo apaixonado quer saber.",
+  "Nós já tínhamos combinado esse encontro?",
+  "O mentor olhou para os dois em silêncio.",
+  "E falou de uma promessa feita antes de nascer.",
+  "Que promessa? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "saber",
+  "encontro",
+  "silêncio",
+  "nascer",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Almas gêmeas existem? ✨\n\nJoana perguntou o que todo apaixonado quer saber.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê acredita em almas gêmeas? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 17,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Existe alguém marcado para você? No romance, o mentor diz que o casal combinou o reencontro antes de nascer. Por isso o sentimento chegou tão forte."
+}

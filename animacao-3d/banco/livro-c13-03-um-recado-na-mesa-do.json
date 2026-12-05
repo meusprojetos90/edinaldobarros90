@@ -1,0 +1,55 @@
+{
+ "titulo": "Um recado na mesa do café",
+ "modelo": "A",
+ "falas": [
+  "O casal tomava café quando um bilhete apareceu.",
+  "Poucas palavras: estamos de olho em vocês.",
+  "Juan olhou em volta e não viu ninguém.",
+  "Ir embora ou ficar e enfrentar o perigo?",
+  "O que eles decidiram? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "bilhete",
+  "vocês",
+  "ninguém",
+  "perigo",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Um recado na mesa do café ✨\n\nO casal tomava café quando um bilhete apareceu.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem fica ao seu lado nos momentos difíceis? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 13,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Um bilhete dizia: estamos de olho. Juan sentiu o perigo, mas não quis viver fugindo. Joana pediu cautela e ficou ao seu lado."
+}

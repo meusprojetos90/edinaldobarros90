@@ -1,0 +1,55 @@
+{
+ "titulo": "Seguir a alma muda caminhos",
+ "modelo": "A",
+ "falas": [
+  "Juan tinha passagem de volta para o Brasil.",
+  "Joana tinha a vida inteira planejada.",
+  "Mas os dois já não eram os mesmos de antes.",
+  "Em Granada, tomaram uma decisão que mudou tudo.",
+  "Qual? O final está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "caminho_origem",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "brasil",
+  "planejada",
+  "antes",
+  "tudo",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Seguir a alma muda caminhos ✨\n\nJuan tinha passagem de volta para o Brasil.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQue passo você está adiando? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 18,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Deixar o certo pelo que faz sentido. Juan decide seguir a terapia e viver em Granada com Joana. Um livro sobre amor, coragem e propósito."
+}

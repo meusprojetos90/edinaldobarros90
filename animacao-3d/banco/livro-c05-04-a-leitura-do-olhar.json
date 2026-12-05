@@ -1,0 +1,55 @@
+{
+ "titulo": "A leitura do olhar",
+ "modelo": "A",
+ "falas": [
+  "Uma neblina estranha desceu sobre Toledo naquela noite.",
+  "Da sacada, Juan sentiu que alguém o observava.",
+  "Entre as luzes, um vulto parou diante da casa.",
+  "E não tirava os olhos da janela dele.",
+  "Quem estava ali? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "toledo",
+  "observava",
+  "casa",
+  "janela",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A leitura do olhar ✨\n\nUma neblina estranha desceu sobre Toledo naquela noite.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nAlguém já percebeu sua dor sem você falar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 5,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Você olha as pessoas ou só a aparência? Da sacada, Juan tentava perceber como cada um estava por dentro. Ele queria saber das dores e das alegrias."
+}

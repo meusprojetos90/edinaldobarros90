@@ -1,0 +1,56 @@
+{
+ "titulo": "A mente tensa não escuta",
+ "modelo": "A",
+ "falas": [
+  "Com o perigo por perto, a tensão tomou conta de Juan.",
+  "E a intuição, justo agora, parecia calada.",
+  "Sem nenhum aviso, como se proteger?",
+  "O mentor explicou o que estava atrapalhando.",
+  "O que era? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "juan",
+  "calada",
+  "proteger",
+  "atrapalhando",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A mente tensa não escuta ✨\n\nCom o perigo por perto, a tensão tomou conta de Juan.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que ajuda você a relaxar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 10,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Nervoso, você não ouve a própria intuição. Sócrates explica no livro que a tensão atrapalha os avisos do guia. Relaxando, as ideias chegam."
+}

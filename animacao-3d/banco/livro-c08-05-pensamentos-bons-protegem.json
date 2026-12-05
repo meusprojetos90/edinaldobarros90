@@ -1,0 +1,55 @@
+{
+ "titulo": "Pensamentos bons protegem",
+ "modelo": "A",
+ "falas": [
+  "Juan achava que seus pensamentos ficavam só na cabeça.",
+  "O mentor mostrou que eles atraem companhias.",
+  "Algumas protegem, outras apenas pesam.",
+  "E um grande perigo se aproximava do grupo.",
+  "Eles conseguiram se proteger? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "cabeça",
+  "companhias",
+  "pesam",
+  "grupo",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Pensamentos bons protegem ✨\n\nJuan achava que seus pensamentos ficavam só na cabeça.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que ajuda você a mudar de sintonia? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 8,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Por que cuidar do que se pensa? Para o mentor de Juan, bons pensamentos geram bons sentimentos. E isso nos aproxima de boas influências."
+}

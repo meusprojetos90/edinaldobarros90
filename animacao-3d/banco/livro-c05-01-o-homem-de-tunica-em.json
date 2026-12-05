@@ -1,0 +1,55 @@
+{
+ "titulo": "O homem de túnica em Sevilha",
+ "modelo": "A",
+ "falas": [
+  "Oito vezes no mesmo dia, o mesmo homem a encarava.",
+  "Túnica antiga, em plena Sevilha.",
+  "E o amigo ao lado não via ninguém.",
+  "A cada parada do passeio, lá estava ele de novo.",
+  "O que ele queria? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "encarava",
+  "sevilha",
+  "ninguém",
+  "novo",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O homem de túnica em Sevilha ✨\n\nOito vezes no mesmo dia, o mesmo homem a encarava.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que você faria no lugar dela? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 5,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Oito vezes no mesmo dia, o mesmo homem. Joana passeava por Sevilha quando viu alguém de túnica antiga. O amigo ao lado não via ninguém."
+}

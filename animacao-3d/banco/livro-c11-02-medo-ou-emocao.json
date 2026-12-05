@@ -1,0 +1,56 @@
+{
+ "titulo": "Medo ou emoção?",
+ "modelo": "A",
+ "falas": [
+  "Joana implorava para nunca ver o espírito de perto.",
+  "Só de pensar, as mãos tremiam.",
+  "Até que ele surgiu bem diante dela.",
+  "O que ela fez em seguida surpreendeu o próprio Juan.",
+  "O que foi? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "espírito",
+  "tremiam",
+  "dela",
+  "juan",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Medo ou emoção? ✨\n\nJoana implorava para nunca ver o espírito de perto.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQual medo seu já virou serenidade? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 11,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Joana tremia só de pensar em ver um espírito. Quando ele surgiu, ela chorou, mas de emoção. Em vez de susto, sentiu paz."
+}

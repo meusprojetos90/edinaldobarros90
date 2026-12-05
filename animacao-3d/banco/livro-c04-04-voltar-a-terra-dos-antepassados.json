@@ -1,0 +1,55 @@
+{
+ "titulo": "Voltar à terra dos antepassados",
+ "modelo": "A",
+ "falas": [
+  "Quarenta anos sem pisar na terra onde nasceram.",
+  "Os pais de Juan evitavam falar em voltar.",
+  "Até o filho anunciar uma viagem para a Espanha.",
+  "Lá, uma surpresa sobre a própria família esperava.",
+  "Que surpresa? A história está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "medieval",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "egito",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "nasceram",
+  "voltar",
+  "espanha",
+  "esperava",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Voltar à terra dos antepassados ✨\n\nQuarenta anos sem pisar na terra onde nasceram.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQual lugar mora na sua memória? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 4,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Quarenta anos longe da cidade onde nasceram. Os pais de Juan guardam Granada na memória, com ruas antigas e saudade. Uma viagem do filho reacende o desejo de voltar."
+}

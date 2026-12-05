@@ -1,0 +1,56 @@
+{
+ "titulo": "O reflexo no computador",
+ "modelo": "A",
+ "falas": [
+  "A conversa estava leve até a tela travar.",
+  "No reflexo, atrás de Juan, surgiu um senhor grisalho.",
+  "Ele virou depressa e o quarto estava vazio.",
+  "Mas Joana, do outro lado do mundo, andava vendo alguém.",
+  "Seria o mesmo? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "travar",
+  "senhor",
+  "vazio",
+  "alguém",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O reflexo no computador ✨\n\nA conversa estava leve até a tela travar.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê já viu algo e duvidou dos próprios olhos? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 4,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "O computador demorou e um senhor apareceu no reflexo. Juan virou para trás e viu apenas o guarda-roupa. Era só o começo de um mistério."
+}

@@ -1,0 +1,55 @@
+{
+ "titulo": "Antipatia à primeira vista",
+ "modelo": "A",
+ "falas": [
+  "Você mal conhece a pessoa e já quer distância.",
+  "No romance, isso pode ter uma história muito antiga.",
+  "Juan quis saber como desfazer esse nó.",
+  "E a explicação do mentor foi surpreendente.",
+  "O que ele ensinou? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "distância",
+  "antiga",
+  "nó",
+  "surpreendente",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Antipatia à primeira vista ✨\n\nVocê mal conhece a pessoa e já quer distância.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nCom quem você precisa fazer as pazes? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 11,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Já antipatizou com alguém sem motivo? No livro, pode ser um laço de outra vida pedindo paz. Ou apenas energias que não combinam."
+}

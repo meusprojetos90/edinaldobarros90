@@ -1,0 +1,56 @@
+{
+ "titulo": "Queria ser uma pessoa comum",
+ "modelo": "A",
+ "falas": [
+  "Juan chegou a pedir para ser uma pessoa comum.",
+  "Estava cansado de sentir a dor dos outros.",
+  "Sem visões, sem sonhos, sem avisos.",
+  "Mas alguém estava prestes a depender justamente desse dom.",
+  "Ele desistiu? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "comum",
+  "outros",
+  "avisos",
+  "dom",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Queria ser uma pessoa comum ✨\n\nJuan chegou a pedir para ser uma pessoa comum.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nSua sensibilidade é peso ou presente? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 7,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Já desejou não sentir as coisas tão forte? Juan se perguntou se uma vida comum seria mais fácil. Depois lembrou como era bom poder ajudar."
+}

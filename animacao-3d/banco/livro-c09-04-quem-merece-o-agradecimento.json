@@ -1,0 +1,55 @@
+{
+ "titulo": "Quem merece o agradecimento?",
+ "modelo": "A",
+ "falas": [
+  "Depois daquele encontro, Oscar já não era o mesmo.",
+  "O peso que carregava parecia ter sumido.",
+  "Emocionado, ele quis agradecer a Juan.",
+  "Mas Juan apontou para outro responsável.",
+  "O que aconteceu com Oscar? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "mesmo",
+  "sumido",
+  "agradecer",
+  "responsável",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Quem merece o agradecimento? ✨\n\nDepois daquele encontro, Oscar já não era o mesmo.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nPelo que você é grato hoje? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 9,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Depois de um grande alívio, Oscar quis agradecer. Juan respondeu que era apenas um instrumento. E convidou o amigo a uma oração de gratidão."
+}

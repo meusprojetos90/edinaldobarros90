@@ -1,0 +1,57 @@
+{
+ "pt": {
+  "nome": "Português (Brasil)",
+  "opcoes": [
+   {
+    "id": "d703f08d1ef34302a36945aa3efc7b3f",
+    "nome": "Murilo (homem)",
+    "previa": "https://resource2.heygen.ai/voice_preview/wzvW3dnWbpwHSkZFUKo9.mp3"
+   },
+   {
+    "id": "e53736ed385f4b9f9dc8635a4eef3b4f",
+    "nome": "Rogério (homem)",
+    "previa": "https://resource2.heygen.ai/voice_preview/qzkSOIXp5ABLFQtseVB8.mp3"
+   },
+   {
+    "id": "8514c9f3863c454d80cb32d1488d4e63",
+    "nome": "Lourdes (mulher)",
+    "previa": "https://resource2.heygen.ai/voice_preview/mwfPMTc1rKOtnFb1K5Pb.mp3"
+   },
+   {
+    "id": "e808da2329754929803c8bd98dc36857",
+    "nome": "Lucilene (mulher)",
+    "previa": "https://resource2.heygen.ai/voice_preview/TCdWaNVZjwYds8hop36r.mp3"
+   },
+   {
+    "id": "a8c7b58e38c44719b3ab36342f080e95",
+    "nome": "Thaís (mulher)",
+    "previa": "https://resource2.heygen.ai/voice_preview/upofFV94ohMu5Q4w9zPY.mp3"
+   }
+  ]
+ },
+ "es": {
+  "nome": "Español",
+  "opcoes": [
+   {
+    "id": "a30d6f524721470fb244e2ffd93501f9",
+    "nome": "Facundo (homem)",
+    "previa": "https://resource2.heygen.ai/voice_preview/ql1SrunVbOiRPg4oEf5P.mp3"
+   },
+   {
+    "id": "a3c3ea2abe9f472f80c18d14f0141f1a",
+    "nome": "Patricio (homem)",
+    "previa": "https://resource2.heygen.ai/voice_preview/wyVa2PxgqcYGlkDeIS99.mp3"
+   },
+   {
+    "id": "84854979e66846989bc6c5855f53268f",
+    "nome": "Rocío (mulher)",
+    "previa": "https://resource2.heygen.ai/voice_preview/6EiAsYp9HgecQcbVicet.mp3"
+   },
+   {
+    "id": "6fac2e71fc1c481497a64cb4023d1f1e",
+    "nome": "Catalina (mulher)",
+    "previa": "https://resource.heygen.ai/text_to_speech/locale=model=id=nokRBFRvCZCdG8v9FJitke.mp3"
+   }
+  ]
+ }
+}

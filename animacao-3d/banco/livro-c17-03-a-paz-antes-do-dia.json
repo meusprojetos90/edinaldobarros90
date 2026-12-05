@@ -1,0 +1,56 @@
+{
+ "titulo": "A paz antes do dia difícil",
+ "modelo": "A",
+ "falas": [
+  "Na véspera do dia mais arriscado, a casa estava tensa.",
+  "Juan e Joana sabiam o perigo que corriam.",
+  "Foi então que o quarto se encheu de paz.",
+  "O mentor veio trazer um recado.",
+  "O que houve no dia seguinte? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "tensa",
+  "corriam",
+  "paz",
+  "recado",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A paz antes do dia difícil ✨\n\nNa véspera do dia mais arriscado, a casa estava tensa.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nDe onde vem a sua coragem? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 17,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Na véspera de um grande risco, veio um alento. O mentor apareceu para trazer confiança ao casal. Eles dormiram com o coração mais leve."
+}

@@ -1,0 +1,57 @@
+{
+ "titulo": "Pensamentos que não são seus",
+ "modelo": "A",
+ "falas": [
+  "Sofia bebia para calar uma vontade que não parecia dela.",
+  "Durante a sessão, uma outra presença se revelou.",
+  "Alguém perdido, que nem sabia o que tinha acontecido.",
+  "Juan precisou conversar com ele com muito cuidado.",
+  "Como terminou? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "dela",
+  "revelou",
+  "acontecido",
+  "cuidado",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Pensamentos que não são seus ✨\n\nSofia bebia para calar uma vontade que não parecia dela.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nJá mudou de humor do nada? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 14,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Nem tudo o que você sente começa em você? No livro, almas perdidas podem influenciar nosso ânimo. A terapia busca conduzi-las à luz, com respeito."
+}

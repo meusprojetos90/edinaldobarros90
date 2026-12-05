@@ -1,0 +1,55 @@
+{
+ "titulo": "A mãe percebe tudo",
+ "modelo": "A",
+ "falas": [
+  "Bastou uma foto de Joana para a mãe de Juan desconfiar.",
+  "Filho, isso é amor? ela quis saber.",
+  "Ele sabia que havia ali um magnetismo difícil de explicar.",
+  "E já pensava em atravessar o oceano.",
+  "O que os atraía tanto? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "desconfiar",
+  "amor",
+  "magnetismo",
+  "oceano",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A mãe percebe tudo ✨\n\nBastou uma foto de Joana para a mãe de Juan desconfiar.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê acredita em amor que vem de antes? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 4,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Paixão à primeira vista pela internet? Dona Carmem olhou a foto de Joana e provocou o filho. Juan respondeu que era algo mais profundo que paixão."
+}

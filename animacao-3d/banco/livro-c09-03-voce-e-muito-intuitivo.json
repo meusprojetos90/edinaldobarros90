@@ -1,0 +1,55 @@
+{
+ "titulo": "Você é muito intuitivo?",
+ "modelo": "A",
+ "falas": [
+  "Joana sabia coisas antes de acontecerem.",
+  "Para ela, isso não era dom, era pesadelo.",
+  "Fingia não sentir, até o próximo aviso chegar.",
+  "Desta vez, a pessoa em perigo era quem ela amava.",
+  "Ela conseguiu avisar? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "acontecerem",
+  "pesadelo",
+  "chegar",
+  "amava",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Você é muito intuitivo? ✨\n\nJoana sabia coisas antes de acontecerem.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê confia na sua intuição? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 9,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Algumas pessoas sentem as coisas antes de acontecer. No livro, Joana tem premonições e muita insegurança. Estudar sobre o que sente trouxe confiança."
+}

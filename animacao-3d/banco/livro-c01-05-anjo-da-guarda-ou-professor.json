@@ -1,0 +1,56 @@
+{
+ "titulo": "Anjo da guarda ou professor?",
+ "modelo": "A",
+ "falas": [
+  "Enquanto o corpo dorme, alguém pode estar ensinando você.",
+  "Juan achava que sabia de quem recebia ajuda.",
+  "Até que o seu professor invisível resolveu aparecer.",
+  "E o nome dele deixou Juan sem palavras.",
+  "Quem era? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "ensinando",
+  "recebia",
+  "aparecer",
+  "palavras",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Anjo da guarda ou professor? ✨\n\nEnquanto o corpo dorme, alguém pode estar ensinando você.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê já se sentiu protegido sem explicação? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 1,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Quem cuida de você enquanto você dorme? O livro fala de um professor espiritual que nos orienta. Muitos o chamam de anjo da guarda."
+}

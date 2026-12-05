@@ -1,0 +1,56 @@
+{
+ "titulo": "O trem que ela não pegou",
+ "modelo": "A",
+ "falas": [
+  "Joana acordou apavorada: tinha sonhado com explosões.",
+  "Naquela manhã, a família ia pegar o trem.",
+  "Ela inventou um mal-estar, e todos ficaram.",
+  "Horas depois, o noticiário deixou Madri em choque.",
+  "O que veio depois? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "guerra",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "explosões",
+  "trem",
+  "ficaram",
+  "madri",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O trem que ela não pegou ✨\n\nJoana acordou apavorada: tinha sonhado com explosões.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nUm pressentimento já mudou seus planos? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 9,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Joana sonhou com explosões na noite anterior. De manhã, inventou um mal-estar e a família não pegou o trem. No romance, aquele aviso salvou os três."
+}

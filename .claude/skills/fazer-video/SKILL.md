@@ -16,19 +16,36 @@ OI  →  ele manda o TEXTO  →  você devolve a HISTÓRIA  →  ele diz OK  →
 1. Em silêncio, confira se o computador está pronto (na 1ª vez num computador novo, isso instala tudo):
    - `node -v` (18+), `ffmpeg -version`, `python3 --version`, `git --version`. Faltando no Mac: `brew install node ffmpeg` (sem Homebrew, peça para ele colar no app Terminal a linha de instalação do site brew.sh e digitar a senha do Mac — você nunca digita senha). No Windows: `winget install OpenJS.NodeJS.LTS Gyan.FFmpeg Python.Python.3.12 Git.Git` e depois fechar e abrir o app.
    - `animacao-3d/node_modules/three` existe? Se não: `cd animacao-3d && npm install`.
-   - Voz: `npx --yes hyperframes@0.10.4 auth status`. Se não estiver logado, peça para ele digitar na caixa de mensagem: `! npx hyperframes auth login` e entrar com a conta HeyGen dele (grátis). 
+   - Voz: se não existir `~/.claude/skills/media-use`, rode `npx --yes hyperframes skills update media-use`. Depois `npx --yes hyperframes@0.10.4 auth status`. Se não estiver logado, peça para ele digitar na caixa de mensagem: `! npx hyperframes auth login` e entrar com a conta HeyGen dele (grátis). 
    - Explique só o que ele precisa fazer, em 1–2 linhas. Depois siga.
 2. Responda exatamente neste estilo (pode variar a saudação):
 
-> Olá, Edinaldo! Vamos fazer um vídeo da **Memória da Alma**. 🎬
-> Me mande **o texto** do post: pode colar o texto, mandar o print do carrossel ou o link do Instagram.
-> Se quiser, diga também o modelo:
-> **A** – História de paciente · **B** – Pergunta da semana · **C** – Linha do tempo da alma
-> (se não disser, eu escolho o que combina melhor)
+> Olá, Edinaldo! O que vamos fazer na **Memória da Alma**? 🎬
+> **1** – Fazer um vídeo
+> **2** – Abrir o Painel (roteiros do livro e vídeos prontos)
+> **3** – Ver os modelos
+> (ou já me mande o texto do post)
 
 Pare e espere.
 
+## Menu
+- **1** → peça: "Me mande **o texto**: pode colar, mandar o print do carrossel ou o link do Instagram. Se quiser, diga o modelo: **A** história de paciente · **B** pergunta da semana · **C** linha do tempo da alma (se não disser, eu escolho)."
+- **2** (ou "painel", "meus vídeos", "quero assistir") → rode `python3 ferramentas/painel.py --abrir` (para ir direto aos vídeos: `--aba=prontos`) e diga em 1 linha: "Abri o Painel no seu navegador."
+- **3** → `python3 ferramentas/painel.py --abrir --aba=modelos`. No Windows use `python` no lugar de `python3`.
+
+## Painel e roteiros do livro
+- Os roteiros prontos ficam em `animacao-3d/banco/*.json`. No Painel ele lê, edita, aprova, exclui e clica em **Gerar vídeo** sozinho.
+- Se ele colar um texto do botão **Copiar para o Claude** (começa com "GERE O VÍDEO COMPLETO"): colar é o pedido para fazer o vídeo. Passe título, linhas FALA e legenda para o arquivo do banco citado (campos `titulo`, `falas`, `legenda_post`; em espanhol, dentro de `es`). Se houver texto em "O QUE EU QUERO MUDAR", aplique (cenas, falas, destaques; voz via `animacao-3d/roteiros` com `voz_heygen`) e apague o campo `pedido`. Máximo 55 palavras. Marque `banco.status` como "aprovado" e gere: `python3 -c "import sys;sys.path.insert(0,'ferramentas');import painel;print(painel.preparar('.','<id>','pt'))"` e depois `python3 animacao-3d/fazer_video.py <caminho impresso>`. Confira a prévia e entregue como na Etapa 2.
+- Se ele colar um **pedido de ajuda** do Painel: leia o erro, resolva, e explique em 1 linha.
+- **Versão em espanhol:** acrescente no arquivo do banco o campo `"es": {"titulo", "falas", "legenda_post", "destaques"}`, com o mesmo número de falas, até 55 palavras, última fala terminando em "Link en la bio.".
+- **Histórias do livro existem para vender o livro.** Cada uma conta uma cena com suspense: gancho forte, tensão, uma virada, e para antes da resposta. A última fala é uma pergunta + "Descubra no livro. Link na bio." (ou parecida, sempre terminando em "Link na bio."). `pill`: "LINK NA BIO". A legenda do post cita o romance Amor e Missão de Almas e faz uma pergunta pessoal. Não invente fato que não está no livro e não entregue o final. Máximo 52 palavras.
+- Histórias novas para guardar vão para o banco com `"banco": {"capitulo": 0, "origem": "real" ou "inventada", "status": "novo", "excluido": false, "mudou": false}`.
+- **História real:** antes de escrever, confirme que a pessoa autorizou. Troque o nome E os detalhes que identificam (cidade, profissão, idade, datas, parentes) e use a etiqueta "HISTÓRIA ILUSTRATIVA". Nunca grave o nome verdadeiro em arquivo nenhum.
+- O livro inteiro nunca é copiado para dentro do projeto.
+
 ## Etapa 1 — chegou o texto → escreva a HISTÓRIA (ainda sem gerar nada)
+Antes de escrever, leia `marca/PREFERENCIAS.md` e siga o que estiver lá.
+
 1. Link do Instagram: abra no navegador embutido, feche o pop-up de login e leia legenda e imagens do carrossel. Print: leia a imagem.
 2. Escolha o modelo (se ele não escolheu):
    - **A** quando o texto fala de um sintoma, medo, trauma ou transformação → história de um paciente **fictício** (nome comum brasileiro), sempre com a etiqueta "HISTÓRIA ILUSTRATIVA".
@@ -60,12 +77,12 @@ Pare e espere.
 Mude só o que ele pediu, salve o JSON e mostre a história de novo no mesmo formato. Pare.
 
 ## Etapa 2 — "ok" → faça o vídeo
-1. Diga: "Perfeito! Estou fazendo o vídeo, leva uns 3 minutos." 
+1. Se ele ainda não disse o idioma, pergunte: "Em **Português** ou **Español**?" Para espanhol, o roteiro leva `"idioma": "es"`, falas em espanhol e termina em "Comenta aquí." (história do livro: "Link en la bio."). Diga: "Perfeito! Estou fazendo o vídeo, leva uns 3 minutos." 
 2. Rode: `python3 animacao-3d/fazer_video.py animacao-3d/roteiros/<nome>.json` — com partes, passe todos os arquivos na ordem no mesmo comando (`…-parte-1.json …-parte-2.json …`). Cada parte leva ~2 min; rode em segundo plano se demorar. Se o comando disser "LONGO DEMAIS", encurte as falas (ou crie mais uma parte) e rode de novo.
 3. Abra a imagem `PREVIA:` que o comando imprime e confira cada quadro: personagem dentro do quadro? legenda legível? nada tampando o rosto? Se algo estiver errado, ajuste (`opcoes`/`tempos` no JSON, ou a cena em `animacao-3d/motor/cenas-marca.js`) e rode de novo.
 4. Entregue em 4 linhas (com partes: liste cada arquivo na ordem de postar e a legenda de cada uma):
    > ✅ Vídeo pronto: **[Título]** ([N] s)
-   > 📁 Está em `entregas/videos/<nome>.mp4`
+   > 🖥️ Abri o **Painel** nos vídeos prontos: é só dar play
    > 📝 Legenda para o post: (cole a legenda)
    > 👀 Assista antes de postar — eu não consigo ouvir o áudio. Quer mudar alguma coisa?
    Envie o MP4 com a ferramenta de enviar arquivos, se existir.
@@ -74,8 +91,14 @@ Mude só o que ele pediu, salve o JSON e mostre a história de novo no mesmo for
 ## Etapa 3 — mudança num vídeo pronto
 Ajuste o JSON (falas, cenas, opções) e rode `fazer_video.py` de novo. A voz só é refeita se as falas mudarem.
 
+## Gosto do Edinaldo (`marca/PREFERENCIAS.md`)
+- Quando ele disser "gostei", "faz sempre assim", "não gosto de…" ou pedir um ajuste que vale para os próximos, acrescente **uma linha** no arquivo e avise: "Anotei para os próximos vídeos."
+- Ajuste só daquele vídeo não entra. Preferência nova que contraria uma antiga substitui a antiga.
+- Nunca anote nome ou história de paciente real (o projeto vai para o GitHub).
+- As regras fixas abaixo e o guia de marca continuam valendo.
+
 ## Regras fixas
 - Personagens nunca mudam: **Terapeuta** = óculos redondos, barba castanha, blazer bege (é o Edinaldo); **Você** = cachecol dourado; paciente mulher = **Marina** (visual), homem = o Você. Cabeças claras.
-- Voz neural HeyGen grátis = **3 minutos por mês** (≈ 5–6 vídeos). Se a voz falhar por limite, explique em 1 linha e ofereça usar a voz provisória (`"motor": "mac"` no JSON) ou esperar o próximo mês.
+- Voz neural HeyGen grátis = **3 minutos por mês** (≈ 5–6 vídeos). Se a voz falhar por limite, explique em 1 linha e espere o próximo mês. **Nunca use a voz do computador** (`"motor": "mac"`): o som fica ruim. A voz é sempre nativa em português do Brasil ou espanhol (lista em `animacao-3d/vozes.json`; ele escolhe no Painel). Se o comando disser "VOZ COM PROBLEMA", refaça com `--nova-voz`; nunca entregue vídeo com erro no som.
 - Sem música (o Edinaldo coloca no Instagram/CapCut se quiser).
 - Se ele pedir outro formato (texto cinético, mito × verdade, citação, top 3, carrossel narrado, bonecos 2D), siga `AGENTS.md`.

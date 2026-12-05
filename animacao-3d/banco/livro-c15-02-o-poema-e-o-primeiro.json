@@ -1,0 +1,55 @@
+{
+ "titulo": "O poema e o primeiro beijo",
+ "modelo": "A",
+ "falas": [
+  "Num parque de Granada, Juan começou um poema.",
+  "Eram versos de Lorca, ditos bem baixinho.",
+  "Joana tentou disfarçar as lágrimas.",
+  "Os dois sabiam que não dava mais para fingir.",
+  "O que aconteceu ali? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "praia_feliz",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "poema",
+  "lorca",
+  "lágrimas",
+  "fingir",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O poema e o primeiro beijo ✨\n\nNum parque de Granada, Juan começou um poema.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQual momento simples marcou sua história? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 15,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Um parque, um poema e um silêncio bonito. Juan recitou Lorca e Joana se emocionou. Ali os dois assumiram o amor."
+}

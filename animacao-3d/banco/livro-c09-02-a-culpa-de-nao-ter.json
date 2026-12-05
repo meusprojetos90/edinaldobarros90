@@ -1,0 +1,56 @@
+{
+ "titulo": "A culpa de não ter avisado",
+ "modelo": "A",
+ "falas": [
+  "Ela salvou a própria família e passou anos se culpando.",
+  "Nunca teve coragem de contar a ninguém.",
+  "E se eu tivesse avisado os outros?",
+  "Foi Juan quem ouviu esse segredo, num almoço em Sevilha.",
+  "O que ele respondeu? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "culpando",
+  "ninguém",
+  "outros",
+  "sevilha",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A culpa de não ter avisado ✨\n\nEla salvou a própria família e passou anos se culpando.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQue culpa antiga você precisa soltar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 9,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Ela se salvou, mas carregou uma grande culpa. Joana achava que deveria ter avisado alguém. Juan lembra: ela ainda não confiava no que sentia."
+}

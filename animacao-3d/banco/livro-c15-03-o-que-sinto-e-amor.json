@@ -1,0 +1,56 @@
+{
+ "titulo": "O que sinto é amor",
+ "modelo": "A",
+ "falas": [
+  "Eles insistiam: somos apenas amigos.",
+  "Mas os olhos diziam outra coisa.",
+  "Até que Juan resolveu arriscar tudo numa só frase.",
+  "Joana ouviu sem desviar o olhar.",
+  "O que ela respondeu? A resposta está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "amigos",
+  "coisa",
+  "frase",
+  "olhar",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O que sinto é amor ✨\n\nEles insistiam: somos apenas amigos.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que o seu coração ainda não disse? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 15,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Eles ainda diziam que eram só amigos. Até Juan falar sem rodeios: o que sinto é amor. Joana sentia o mesmo desde o começo."
+}

@@ -1,0 +1,55 @@
+{
+ "titulo": "O poder do pensamento",
+ "modelo": "A",
+ "falas": [
+  "Um pensamento pode viajar até outra pessoa?",
+  "Juan resolveu testar com quem lhe causava arrepios.",
+  "Em vez de raiva, ele enviou amor.",
+  "E a reação veio de um jeito que ele não esperava.",
+  "O que aconteceu? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "pessoa",
+  "arrepios",
+  "amor",
+  "esperava",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O poder do pensamento ✨\n\nUm pensamento pode viajar até outra pessoa?\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQual pensamento você quer cultivar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 3,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "O que você pensa muda o que você sente? Juan acredita que o pensamento ajuda a criar o clima ao nosso redor. Por isso ele prefere enviar boas vibrações, até a quem incomoda."
+}

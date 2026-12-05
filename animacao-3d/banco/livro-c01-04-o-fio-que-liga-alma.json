@@ -1,0 +1,56 @@
+{
+ "titulo": "O fio que liga alma e corpo",
+ "modelo": "A",
+ "falas": [
+  "No meio da multidão, Juan olhou para as costas das pessoas.",
+  "Algumas tinham um fio brilhante.",
+  "Outras, nenhum, e agiam como se estivessem vivas.",
+  "Então um deles veio na sua direção.",
+  "O que Juan descobriu? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "caminho_origem",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "costas",
+  "fio",
+  "vivas",
+  "direção",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O fio que liga alma e corpo ✨\n\nNo meio da multidão, Juan olhou para as costas das pessoas.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nJá sentiu um puxão ao acordar? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 1,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "E se existisse um fio entre você e o seu corpo? No romance, Juan reconhece quem está vivo por um cordão de energia. Ele se estica enquanto a alma viaja."
+}

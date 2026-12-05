@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edinaldo Barros</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#16193A;color:#FBF3E2;font:20px/1.5 system-ui,sans-serif}
+main,header{max-width:980px;margin:auto;padding:0 18px}
+h1{font-family:Georgia,serif;color:#F5C870;margin:22px 0 8px;font-size:38px}
+nav{position:sticky;top:0;z-index:5;background:#16193A;padding:10px 0;display:flex;flex-wrap:wrap;gap:10px}
+button,select,input,textarea{font:inherit}
+button{cursor:pointer;border:2px solid #8C7BC4;background:transparent;color:#FBF3E2;border-radius:12px;padding:12px 20px;font-weight:700;min-height:56px}
+button:hover{filter:brightness(1.15)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:4px solid #F5C870;outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.forte{background:#E0A63F;border-color:#E0A63F;color:#16193A}
+.verde{background:#4E9E6A;border-color:#4E9E6A;color:#fff}
+.apagar{border-color:#E08A8A;color:#FFC9C9}
+nav button[aria-current=true]{background:#F5C870;border-color:#F5C870;color:#16193A}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 16px}
+input,select,textarea{border:0;border-radius:10px;padding:12px;background:#FBF3E2;color:#1D1A2B}
+.filtros input{flex:1;min-width:220px}
+article{background:#2A2F66;border-radius:16px;padding:18px;margin:0 0 16px}
+article h3{margin:2px 0 6px;font-size:24px}
+.selo{font-size:15px;font-weight:700;color:#F5C870;text-transform:uppercase;letter-spacing:.04em}
+.gancho{margin:0 0 12px;opacity:.9}
+.botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+label{display:block;font-weight:700;margin:14px 0 4px}
+.editor textarea,.editor input{width:100%;resize:vertical}
+label small{display:block;font-weight:400;opacity:.85;margin-bottom:6px}
+.contador{margin:10px 0;font-weight:700}.contador.longo{color:#FFB0B0}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.grade article{margin:0}video{width:100%;aspect-ratio:9/16;background:#000;border-radius:10px}
+#andamento{position:sticky;bottom:0;z-index:6;padding:16px 20px;background:#F5C870;color:#16193A;font-weight:700;text-align:center}
+#andamento.erro{background:#FFC9C9}#andamento.ok{background:#BDE8C8}
+#andamento button{color:#16193A;border-color:#16193A;margin:8px 6px 0}
+#recado{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);z-index:9;background:#FBF3E2;color:#16193A;border-radius:12px;padding:16px 22px;font-weight:700;max-width:92vw;box-shadow:0 8px 30px #0008}
+.vazio{padding:30px 0;opacity:.85}
+[hidden]{display:none!important}
+</style>
+<body>
+<script src="../entregas/menu.js" data-aqui="painel"></script>
+<header>
+  <h1>Edinaldo Barros</h1>
+  <nav id="abas"></nav>
+  <div class="filtros" id="filtros">
+    <input id="busca" type="search" placeholder="Procurar por uma palavra…" aria-label="Procurar">
+    <select id="capitulo" aria-label="Capítulo"></select>
+  </div>
+</header>
+<main id="lista"></main>
+<div id="recado" role="status" hidden></div>
+<div id="andamento" role="status" hidden></div>
+<script>
+const CENAS={praia_medo:"Praia: medo da água",consultorio_medico:"Consultório do médico",sala_regressao:"Sala de regressão",navio_tempestade:"Navio na tempestade",praia_feliz:"Praia feliz",pergunta:"Uma pergunta ao terapeuta",porta_luz:"Porta de luz",caminho_origem:"Caminho das memórias",chamada_comentarios:"Terapeuta chama para comentar",egito:"Egito antigo",medieval:"Vila antiga à noite",guerra:"Cidade em guerra",hoje_memorias:"Memórias no consultório",janela_pergunta:"Pensando à janela"};
+const ABAS=[["aprovar","Para aprovar"],["aprovados","Aprovados"],["prontos","Vídeos prontos"],["lixeira","Lixeira"]];
+// vozes e modelos moram juntos numa página só; endereços antigos vão para lá
+const FORA={voz:"vozes",modelos:"modelos"};
+function mudouDeLugar(){const s=FORA[location.hash.slice(1)];if(s&&location.protocol!=="file:")location.replace("/MODELOS.html#"+s);return s}
+mudouDeLugar();
+let dados={roteiros:[],videos:[],lixeira:[],trabalho:{}}, aba=location.hash.slice(1), abertos=new Set(), rascunhos={}, idiomas={};
+const NOMES={pt:"Português (Brasil)",es:"Español"}, lingua=r=>idiomas[r.id]||"pt", texto=r=>lingua(r)==="es"&&r.es?r.es:r;
+if(!ABAS.some(a=>a[0]===aba)) aba="aprovar";
+const $=id=>document.getElementById(id);
+function el(tag,props={},...filhos){const e=document.createElement(tag);for(const[k,v]of Object.entries(props)){if(k in e)e[k]=v;else e.setAttribute(k,v)}e.append(...filhos.filter(f=>f!=null&&f!==false));return e}
+const botao=(texto,acao,classe="")=>el("button",{type:"button",textContent:texto,className:classe,onclick:acao});
+let relogio;
+function avisar(texto){const r=$("recado");r.textContent=texto;r.hidden=false;clearTimeout(relogio);relogio=setTimeout(()=>r.hidden=true,6000)}
+async function mandar(rota,corpo){
+  try{const r=await fetch(rota,{method:"POST",headers:{"X-Painel":"1","Content-Type":"application/json"},body:JSON.stringify(corpo)});
+    const j=await r.json();if(!r.ok){avisar(j.erro);return false}return true}
+  catch{avisar("O painel desligou. Feche esta página e dê duplo clique em \"Abrir o Painel\".");return false}
+}
+async function atualizar(redesenhar=true){
+  try{dados=await(await fetch("/api/dados")).json()}catch{return}
+  andamento();if(redesenhar)desenhar();
+}
+async function fazer(rota,corpo,depois){if(await mandar(rota,corpo)){await atualizar();if(depois)avisar(depois)}}
+function copiar(texto,recado){
+  const antigo=()=>{const t=el("textarea",{value:texto});document.body.append(t);t.select();const ok=document.execCommand("copy");t.remove();ok?avisar(recado):prompt("Copie o texto abaixo:",texto)};
+  navigator.clipboard?navigator.clipboard.writeText(texto).then(()=>avisar(recado),antigo):antigo();
+}
+const rascunho=r=>rascunhos[r.id+lingua(r)]||{titulo:texto(r).titulo,video:r.video[lingua(r)],legenda:texto(r).legenda};
+// tudo o que o Claude precisa para fazer o vídeo, num texto só
+function textoClaude(r){
+  const t=rascunho(r);
+  return `GERE O VÍDEO COMPLETO deste roteiro do painel. Se eu escrevi algo em "O QUE EU QUERO MUDAR", faça a mudança antes.\n\n=== TÍTULO ===\n${t.titulo}\n\n=== VÍDEO ===\n${t.video}\n\n=== LEGENDA DO POST ===\n${t.legenda}\n\n=== DADOS TÉCNICOS ===\n${r.tecnico[lingua(r)]}\n`;
+}
+const falasDo=video=>video.split("\n").map(l=>l.match(/^\s*FALA\s*\d+\s*:(.*)$/i)).filter(Boolean).map(m=>m[1]);
+const palavras=falas=>falas.join(" ").split(/\s+/).filter(Boolean).length;
+const COPIADO="Copiado com tudo. Cole no Claude e envie.";
+
+function editor(r){
+  const l=lingua(r), chave=r.id+l, t={...rascunho(r)};
+  const conta=el("p",{className:"contador"});
+  const contar=()=>{const n=palavras(falasDo(t.video));conta.textContent=n>55?`Falas compridas: ${n} palavras. O máximo é 55.`:`As falas têm ${n} de 55 palavras ✓`;conta.classList.toggle("longo",n>55)};
+  const campo=(nome,qual,linhas,ajuda)=>{const c=el(linhas?"textarea":"input",{value:t[qual]});if(linhas)c.rows=linhas;c.oninput=()=>{t[qual]=c.value;rascunhos[chave]=t;contar()};return el("label",{},nome,ajuda&&el("small",{textContent:ajuda}),c)};
+  const salvar=async aprovar=>{
+    if(!await mandar("/api/salvar",{id:r.id,idioma:l,...t}))return;
+    delete rascunhos[chave];
+    if(aprovar&&await mandar("/api/acao",{id:r.id,acao:"aprovar"})){abertos.delete(r.id);await atualizar();return avisar("Salvo e aprovado. Está na aba \"Aprovados\".")}
+    await atualizar();if(!aprovar)avisar("Salvo.");
+  };
+  const caixa=el("div",{className:"editor"},
+    campo("1. Título","titulo",0),
+    campo("2. Vídeo","video",24,"Tudo o que vai acontecer. Para mudar o que a voz fala, edite as linhas FALA. Para pedir outra coisa, escreva no fim."),
+    conta,
+    campo("3. Legenda do post","legenda",8),
+    el("div",{className:"botoes"},botao("SALVAR",()=>salvar(false),"forte"),r.status==="novo"&&botao("SALVAR E APROVAR",()=>salvar(true),"verde"),botao("COPIAR PARA O CLAUDE",()=>copiar(textoClaude(r),COPIADO))));
+  contar();return caixa;
+}
+const semSalvar=r=>rascunhos[r.id+"pt"]||rascunhos[r.id+"es"];
+function ouvir(r,refazer){
+  if(semSalvar(r))return avisar("Toque em SALVAR antes.");
+  if(refazer&&!confirm("Fazer a voz de novo? Isso gasta um pouco da cota do mês."))return;
+  fazer("/api/gerar",{id:r.id,idioma:lingua(r),soVoz:true,refazer});
+}
+function gerar(r){
+  if(semSalvar(r))return avisar("Toque em SALVAR antes de gerar o vídeo.");
+  if(r.pedido&&!confirm("Você escreveu um pedido de mudança que só o Claude faz (use COPIAR PARA O CLAUDE). Gerar o vídeo sem essa mudança?"))return;
+  const s=r.saidas[lingua(r)];
+  if(!s.voz&&!confirm("Você ainda não ouviu a voz deste texto. Gerar o vídeo mesmo assim?"))return;
+  if(s.voz&&!confirm(s.video?"Já existe um vídeo desta história. Fazer de novo e substituir?":`Gerar o vídeo "${texto(r).titulo}"? Leva uns 3 minutos.`))return;
+  fazer("/api/gerar",{id:r.id,idioma:lingua(r)});
+}
+function producao(r){
+  const l=lingua(r), s=r.saidas[l], rodando=dados.trabalho.estado==="rodando";
+  const escolha=el("div",{className:"botoes"},el("span",{textContent:"Idioma do vídeo:",style:"align-self:center;font-weight:700"}),...Object.keys(NOMES).map(k=>{const b=botao(NOMES[k],()=>{idiomas[r.id]=k;desenhar()},k===l?"forte":"");b.setAttribute("aria-pressed",k===l);return b}));
+  if(l==="es"&&!r.es)return el("div",{},escolha,el("div",{className:"botoes"},botao("PEDIR VERSÃO EM ESPANHOL AO CLAUDE",()=>copiar(`Crie a versão em espanhol do roteiro animacao-3d/banco/${r.id}.json (campo "es", seguindo a skill fazer-video).`,"Copiado. Cole no Claude e envie. Depois volte aqui."),"forte")));
+  const passo=(texto,acao,classe)=>el("button",{type:"button",textContent:texto,className:classe,disabled:rodando,onclick:acao});
+  return el("div",{},escolha,
+    s.voz&&el("audio",{controls:true,preload:"none",src:`/voz/${r.id}${l==="es"?"-es":""}.wav?${s.voz}`,style:"width:100%;margin-top:12px"}),
+    el("div",{className:"botoes"},...(s.voz?[passo("▶ GERAR VÍDEO",()=>gerar(r),"forte"),passo("REFAZER A VOZ",()=>ouvir(r,true),"")]:[passo("🔊 1. OUVIR A VOZ",()=>ouvir(r,false),"forte"),passo("2. GERAR VÍDEO",()=>gerar(r),"")])));
+}
+function excluir(r){
+  if(!confirm(`Excluir "${r.titulo}"?\nEle vai para a Lixeira e dá para recuperar.`))return;
+  abertos.delete(r.id);fazer("/api/acao",{id:r.id,acao:"excluir"},"Foi para a Lixeira.");
+}
+function cartao(r){
+  const aberto=abertos.has(r.id);
+  const situacao=r.excluido?"Excluído":r.status==="novo"?"Para aprovar":r.mudou&&r.pronto?"Mudou depois do vídeo: gere de novo":r.pronto?"Vídeo feito":"Aprovado, falta gerar o vídeo";
+  const b=el("div",{className:"botoes"});
+  if(r.excluido)b.append(botao("RECUPERAR",()=>fazer("/api/acao",{id:r.id,acao:"restaurar"},"Recuperado."),"verde"));
+  else{
+    b.append(botao(aberto?"FECHAR":"LER E EDITAR",()=>{aberto?abertos.delete(r.id):abertos.add(r.id);desenhar()}));
+    if(r.status==="novo"){if(!aberto)b.append(botao("APROVAR",()=>semSalvar(r)?avisar("Toque em SALVAR antes de aprovar."):fazer("/api/acao",{id:r.id,acao:"aprovar"},"Aprovado. Está na aba \"Aprovados\"."),"verde"))}
+    else b.append(botao("VOLTAR PARA REVISÃO",()=>fazer("/api/acao",{id:r.id,acao:"desaprovar"})));
+    if(!aberto)b.append(botao("COPIAR PARA O CLAUDE",()=>copiar(textoClaude(r),COPIADO)));
+    b.append(botao("🗑 EXCLUIR",()=>excluir(r),"apagar"));
+  }
+  return el("article",{},el("div",{className:"selo",textContent:`${r.capitulo?"Capítulo "+r.capitulo:"História"} · ${situacao}`}),el("h3",{textContent:texto(r).titulo}),!aberto&&el("p",{className:"gancho",textContent:`"${texto(r).falas[0]}"`}),aberto&&!r.excluido&&editor(r),!r.excluido&&r.status==="aprovado"&&producao(r),b);
+}
+const video=(src,extra={})=>el("video",{src,controls:true,playsInline:true,preload:"metadata",...extra});
+function cartaoVideo(v){
+  const src="/videos/"+encodeURIComponent(v.arquivo), r=dados.roteiros.find(r=>(r.id===v.slug||r.id+"-es"===v.slug)&&!r.excluido);
+  const info=[v.parte&&`Parte ${v.parte.n} de ${v.parte.de}`,v.duracao&&`${v.duracao} s`,new Date(v.data*1000).toLocaleDateString("pt-BR"),r&&r.mudou&&"roteiro mudou depois"].filter(Boolean).join(" · ");
+  return el("article",{},video(src),el("h3",{textContent:v.titulo}),el("p",{textContent:info}),el("div",{className:"botoes"},
+    v.legenda&&botao("COPIAR LEGENDA",()=>copiar(v.legenda,"Legenda copiada."),"forte"),
+    el("a",{href:src,download:v.arquivo},botao("SALVAR CÓPIA",null)),
+    r&&botao("VER ROTEIRO",()=>{aba=r.status==="novo"?"aprovar":"aprovados";abertos.add(r.id);$("busca").value=r.titulo;$("capitulo").value="";desenhar()}),
+    botao("🗑 EXCLUIR",()=>confirm(`Excluir o vídeo "${v.titulo}"?\nEle vai para a Lixeira e dá para recuperar.`)&&fazer("/api/video",{arquivo:v.arquivo,acao:"excluir"},"Foi para a Lixeira."),"apagar")));
+}
+const doGrupo={
+  aprovar:r=>!r.excluido&&r.status==="novo",
+  aprovados:r=>!r.excluido&&r.status==="aprovado"&&(!r.pronto||r.mudou||abertos.has(r.id)),
+  lixeira:r=>r.excluido
+};
+function desenhar(){
+  const conta={aprovar:dados.roteiros.filter(doGrupo.aprovar).length,aprovados:dados.roteiros.filter(doGrupo.aprovados).length,prontos:dados.videos.length,lixeira:dados.roteiros.filter(doGrupo.lixeira).length+dados.lixeira.length};
+  $("abas").replaceChildren(...ABAS.map(([id,nome])=>{const b=botao(id in conta?`${nome} (${conta[id]})`:nome,()=>{aba=id;location.hash=id;desenhar();scrollTo(0,0)});b.setAttribute("aria-current",aba===id);return b}));
+  const comFiltro=aba in doGrupo;$("filtros").hidden=!comFiltro;
+  const caps=[...new Set(dados.roteiros.map(r=>r.capitulo).filter(Boolean))].sort((a,b)=>a-b);
+  if($("capitulo").options.length!==caps.length+1){const v=$("capitulo").value;$("capitulo").replaceChildren(el("option",{value:"",textContent:"Todos os capítulos"}),...caps.map(c=>el("option",{value:c,textContent:"Capítulo "+c})));$("capitulo").value=v}
+  const lista=$("lista");
+  if(aba==="prontos")return lista.replaceChildren(dados.videos.length?el("div",{className:"grade"},...dados.videos.map(cartaoVideo)):el("p",{className:"vazio",textContent:"Nenhum vídeo ainda. Aprove um roteiro e toque em GERAR VÍDEO."}));
+  const limpo=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(), q=limpo($("busca").value), cap=$("capitulo").value;
+  const itens=dados.roteiros.filter(doGrupo[aba]).filter(r=>(!cap||String(r.capitulo)===cap)&&limpo(r.titulo+" "+r.falas.join(" ")).includes(q));
+  const extras=aba==="lixeira"?dados.lixeira.map(n=>el("article",{},el("div",{className:"selo",textContent:"Vídeo excluído"}),el("h3",{textContent:n}),video("/lixeira/"+encodeURIComponent(n),{style:"max-width:240px"}),el("div",{className:"botoes"},botao("RECUPERAR",()=>fazer("/api/video",{arquivo:n,acao:"restaurar"},"Recuperado."),"verde")))):[];
+  const nada={aprovar:"Nada para aprovar com este filtro.",aprovados:"Nenhum roteiro aprovado esperando. Vá em \"Para aprovar\".",lixeira:"A Lixeira está vazia."}[aba];
+  lista.replaceChildren(...itens.map(cartao),...extras);
+  if(!itens.length&&!extras.length)lista.append(el("p",{className:"vazio",textContent:nada}));
+}
+let visto="";
+function andamento(){
+  const t=dados.trabalho, a=$("andamento");
+  if(!t.estado||visto===t.estado+t.desde){a.hidden=true;return}
+  a.hidden=false;a.className=t.estado;
+  if(t.estado==="rodando"){const m=Math.floor((Date.now()/1000-t.desde)/60);a.replaceChildren(`Fazendo ${t.soVoz?"a voz":"o vídeo"} de "${t.titulo}"… ${m?`há ${m} min.`:t.soVoz?"leva menos de um minuto.":"leva uns 3 minutos."} Pode continuar usando o painel.`);return}
+  const fechar=botao("FECHAR AVISO",()=>{visto=t.estado+t.desde;a.hidden=true});
+  a.replaceChildren(el("div",{textContent:t.mensagem}),t.estado==="ok"?botao(t.soVoz?"OUVIR A VOZ":"VER O VÍDEO",()=>{aba=t.soVoz?"aprovados":"prontos";if(t.soVoz){$("busca").value="";$("capitulo").value=""}visto=t.estado+t.desde;a.hidden=true;desenhar();scrollTo(0,0)}):botao("COPIAR PEDIDO DE AJUDA",()=>copiar(`Tentei gerar o vídeo do roteiro animacao-3d/banco/${t.id}.json pelo painel e deu erro. Resolva para mim.\n\n${t.detalhe}`,"Copiado. Cole no Claude.")),fechar);
+}
+$("busca").oninput=$("capitulo").onchange=desenhar;
+// aberto direto do arquivo, o painel não funciona: explica na hora e, se der para ver que está ligado, entra sozinho
+if(location.protocol==="file:"){
+  const endereco="http://127.0.0.1:8777/"+location.hash;
+  $("filtros").hidden=true;
+  $("lista").replaceChildren(el("p",{className:"vazio",textContent:"Para usar o painel, dê duplo clique em \"Abrir o Painel\" na pasta do projeto."}),
+    el("p",{className:"vazio"},el("a",{href:endereco,textContent:"JÁ ESTÁ LIGADO? ENTRAR NO PAINEL",style:"display:inline-block;background:#E0A63F;color:#16193A;font-weight:700;padding:16px 24px;border-radius:12px;text-decoration:none"})));
+  fetch("http://127.0.0.1:8777/api/ping",{mode:"no-cors"}).then(()=>location.replace(endereco),()=>{});
+}
+addEventListener("hashchange",()=>{if(mudouDeLugar())return;const h=location.hash.slice(1);if(ABAS.some(a=>a[0]===h)){aba=h;desenhar()}});
+document.addEventListener("play",ev=>document.querySelectorAll("video,audio").forEach(v=>v!==ev.target&&v.pause()),true);
+addEventListener("beforeunload",e=>{if(Object.keys(rascunhos).length)e.preventDefault()});
+if(location.protocol!=="file:")atualizar();
+// enquanto um vídeo está sendo feito, acompanha; só redesenha quando termina (não atrapalha quem está digitando)
+setInterval(async()=>{if(dados.trabalho.estado==="rodando"){await atualizar(false);if(dados.trabalho.estado!=="rodando")atualizar()}},4000);
+addEventListener("focus",()=>{if(!/TEXTAREA|INPUT/.test(document.activeElement.tagName))atualizar()});
+</script>
+</html>

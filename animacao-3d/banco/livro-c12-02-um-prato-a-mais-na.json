@@ -1,0 +1,55 @@
+{
+ "titulo": "Um prato a mais na mesa",
+ "modelo": "A",
+ "falas": [
+  "Todas as manhãs, os tios de Juan punham um prato a mais.",
+  "Era para uma moça que dormia na rua.",
+  "Eles a amavam como filha, mas ela nunca ficava.",
+  "Havia algo naquele casal que ela não entendia.",
+  "O segredo está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "medieval",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "mais",
+  "rua",
+  "filha",
+  "entendia",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Um prato a mais na mesa ✨\n\nTodas as manhãs, os tios de Juan punham um prato a mais.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê tem dificuldade de receber carinho? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 12,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Todos os dias, uma moça de rua tomava café ali. Dona Rocío e seu Alonso a tratavam como filha. Ela só não queria ser um peso."
+}

@@ -1,0 +1,56 @@
+{
+ "titulo": "Uma voz dizendo: ajude",
+ "modelo": "A",
+ "falas": [
+  "Juan seguia seu caminho quando ouviu: vá agora.",
+  "Não havia ninguém falando ao seu lado.",
+  "Ele correu até a casa de Júlia.",
+  "O que encontrou mostrou que não existia tempo a perder.",
+  "Que voz era essa? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "agora",
+  "lado",
+  "júlia",
+  "perder",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Uma voz dizendo: ajude ✨\n\nJuan seguia seu caminho quando ouviu: vá agora.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem precisa da sua escuta hoje? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 3,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Ele passava na rua quando uma voz interior avisou. Júlia estava em grande sofrimento, e Juan parou para ouvir. No romance, um gesto de atenção mudou aquele dia."
+}

@@ -1,0 +1,56 @@
+{
+ "titulo": "Irmãos reencontrados",
+ "modelo": "A",
+ "falas": [
+  "Por que uma moça de rua se sentia em casa com aquele casal?",
+  "Eles também não sabiam explicar tanto amor.",
+  "Até uma lembrança surgir durante a regressão.",
+  "E tudo fazer sentido de uma vez.",
+  "Que lembrança? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "sala_regressao",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher",
+    "flashFim": false
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "casal",
+  "amor",
+  "regressão",
+  "vez",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Irmãos reencontrados ✨\n\nPor que uma moça de rua se sentia em casa com aquele casal?\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem é família para você sem ser de sangue? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 14,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Por que ela se sentia em casa com aquele casal? Na regressão do romance, os três já foram irmãos. O carinho de hoje ganhou um novo sentido."
+}

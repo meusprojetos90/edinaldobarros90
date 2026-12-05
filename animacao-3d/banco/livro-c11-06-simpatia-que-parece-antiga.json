@@ -1,0 +1,55 @@
+{
+ "titulo": "Simpatia que parece antiga",
+ "modelo": "A",
+ "falas": [
+  "Um olhar e parecia amizade de vinte anos.",
+  "Joana não entendia por que confiava tanto em um estranho.",
+  "O mentor sabia de onde vinha aquela afinidade.",
+  "Mas só parte dela podia ser contada naquele dia.",
+  "O resto você descobre no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "vinte",
+  "estranho",
+  "afinidade",
+  "dia",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Simpatia que parece antiga ✨\n\nUm olhar e parecia amizade de vinte anos.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuem é essa pessoa na sua vida? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 11,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Conheceu alguém e pareceu amizade de anos? Sócrates sugere no romance que pode ser um ser querido do passado. A afinidade fala antes das palavras."
+}

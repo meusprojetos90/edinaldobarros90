@@ -1,0 +1,55 @@
+{
+ "titulo": "Um filósofo como guia",
+ "modelo": "A",
+ "falas": [
+  "O homem de túnica finalmente disse o próprio nome.",
+  "Juan achou que tinha ouvido errado.",
+  "Era o filósofo que ensinou o mundo a perguntar.",
+  "E ele vinha com um pedido para o casal.",
+  "Que pedido? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "egito",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "nome",
+  "errado",
+  "perguntar",
+  "casal",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Um filósofo como guia ✨\n\nO homem de túnica finalmente disse o próprio nome.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQue ensinamento antigo você leva na vida? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 8,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "E se o seu guia tivesse sido um grande filósofo? No romance, o espírito se apresenta como Sócrates. Ele diz que o saber de ontem ainda nos ajuda a evoluir."
+}

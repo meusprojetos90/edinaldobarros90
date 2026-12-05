@@ -1,0 +1,55 @@
+{
+ "titulo": "A menina do sonho repetido",
+ "modelo": "A",
+ "falas": [
+  "A mesma menina aparecia nos sonhos de Juan.",
+  "Ela estendia a mão e pedia socorro.",
+  "A cada ano, voltava mais crescida.",
+  "Até ele a ver mendigando, junto a uma cruz.",
+  "Ela existe de verdade? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "menina",
+  "socorro",
+  "crescida",
+  "cruz",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A menina do sonho repetido ✨\n\nA mesma menina aparecia nos sonhos de Juan.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê tem um sonho que se repete? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 3,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Desde criança, o mesmo sonho voltava. Uma menina de rua pedia ajuda numa cidade muito antiga. Com os anos, ela foi crescendo dentro do sonho."
+}

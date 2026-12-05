@@ -1,0 +1,56 @@
+{
+ "titulo": "A alma tem sexo?",
+ "modelo": "A",
+ "falas": [
+  "Juan quis saber se a alma é de homem ou de mulher.",
+  "A resposta do mentor desmontou o que ele imaginava.",
+  "E explicou por que alguns amores atravessam vidas.",
+  "Mudando de forma, de nome e de país.",
+  "Quer entender? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "mulher",
+  "imaginava",
+  "vidas",
+  "país",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A alma tem sexo? ✨\n\nJuan quis saber se a alma é de homem ou de mulher.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que você pensa sobre isso? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 17,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "No plano espiritual, importa ser homem ou mulher? No livro, Sócrates diz que o espírito não tem sexo. Sua forma original seria uma bola de luz."
+}

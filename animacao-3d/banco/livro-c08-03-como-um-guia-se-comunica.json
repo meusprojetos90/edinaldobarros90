@@ -1,0 +1,56 @@
+{
+ "titulo": "Como um guia se comunica?",
+ "modelo": "A",
+ "falas": [
+  "Juan fez a pergunta que guardava desde menino.",
+  "Quem é você e como fala comigo?",
+  "O espírito explicou algo sobre a nossa própria intuição.",
+  "Depois disso, Juan nunca mais ignorou um pressentimento.",
+  "O que ele ouviu? Leia no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "menino",
+  "comigo",
+  "intuição",
+  "pressentimento",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Como um guia se comunica? ✨\n\nJuan fez a pergunta que guardava desde menino.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQuando sua intuição acertou em cheio? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 8,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Como um guia espiritual fala com você? No romance, quase sempre por intuição. Aquele pensamento calmo que chega e orienta."
+}

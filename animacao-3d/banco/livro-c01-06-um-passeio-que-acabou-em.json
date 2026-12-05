@@ -1,0 +1,55 @@
+{
+ "titulo": "Um passeio que acabou em confusão",
+ "modelo": "A",
+ "falas": [
+  "Era para ser uma brincadeira entre dois desconhecidos.",
+  "Juan e a francesa fingiram uma briga na rua.",
+  "Gente se juntou, gritaria, alguém chamou a polícia.",
+  "Só que aquela plateia escondia um segredo.",
+  "Quem eram eles? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "hoje_memorias",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "brincadeira",
+  "briga",
+  "polícia",
+  "segredo",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Um passeio que acabou em confusão ✨\n\nEra para ser uma brincadeira entre dois desconhecidos.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nJá teve um sonho assim, estranho e real? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 1,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Uma brincadeira em Paris acabou chamando a polícia. Só que, no sonho de Juan, aquele povo já havia partido e não sabia. O livro conta que a crença pode nos confundir."
+}

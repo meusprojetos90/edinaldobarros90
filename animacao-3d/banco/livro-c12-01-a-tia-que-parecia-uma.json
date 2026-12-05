@@ -1,0 +1,55 @@
+{
+ "titulo": "A tia que parecia uma segunda mãe",
+ "modelo": "A",
+ "falas": [
+  "A porta se abriu em Granada e a mulher gritou: meu filho!",
+  "Era tia Rocío, igualzinha à mãe de Juan.",
+  "Entre abraços, ela falou de uma moça que alimentava.",
+  "Juan não imaginava quem iria encontrar.",
+  "Quem era a moça? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "mulher"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  },
+  {
+   "cena": "praia_feliz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "mulher"
+   }
+  }
+ ],
+ "destaques": [
+  "filho",
+  "juan",
+  "alimentava",
+  "encontrar",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "A tia que parecia uma segunda mãe ✨\n\nA porta se abriu em Granada e a mulher gritou: meu filho!\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nQue parente distante mora no seu coração? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 12,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "A porta se abriu e ela disse: meu filho! Juan só conhecia tia Rocío pela tela. Mesmo assim, o carinho parecia de muitas vidas."
+}

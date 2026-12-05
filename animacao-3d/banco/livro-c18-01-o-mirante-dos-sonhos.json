@@ -1,0 +1,55 @@
+{
+ "titulo": "O mirante dos sonhos",
+ "modelo": "A",
+ "falas": [
+  "Juan subiu até um mirante e parou.",
+  "Cada casa, cada cor, ele já tinha visto.",
+  "Era o cenário exato dos sonhos de infância.",
+  "Sofia então contou o que fazia naquele lugar.",
+  "O que ela disse? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "medieval",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "parou",
+  "visto",
+  "infância",
+  "lugar",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "O mirante dos sonhos ✨\n\nJuan subiu até um mirante e parou.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nUm sonho seu já apareceu na vida real? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 18,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Ele subiu até um mirante e disse: conheço este lugar. Era o cenário dos sonhos de tantos anos. Sofia confirmou: ali viveu boa parte da vida."
+}

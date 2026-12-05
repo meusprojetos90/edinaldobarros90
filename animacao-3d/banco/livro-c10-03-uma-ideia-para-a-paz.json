@@ -1,0 +1,55 @@
+{
+ "titulo": "Uma ideia para a paz",
+ "modelo": "A",
+ "falas": [
+  "Um brasileiro e uma francesa tiveram uma ideia ousada.",
+  "Aproximar jovens de povos que vivem em conflito.",
+  "Parecia sonho de dois apaixonados.",
+  "Mas alguém, nas sombras, tinha planos bem diferentes.",
+  "O que se seguiu? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "hoje_memorias",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "janela_pergunta",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "ousada",
+  "conflito",
+  "apaixonados",
+  "diferentes",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Uma ideia para a paz ✨\n\nUm brasileiro e uma francesa tiveram uma ideia ousada.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nO que você faria pela paz? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 10,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "E se jovens de países em guerra estudassem juntos? Juan imagina trocas de estudo para mudar culturas sem violência. Joana achou a ideia maravilhosa."
+}

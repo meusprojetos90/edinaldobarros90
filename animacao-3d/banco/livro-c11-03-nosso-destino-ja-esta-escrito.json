@@ -1,0 +1,63 @@
+{
+ "titulo": "Nosso destino já está escrito?",
+ "modelo": "A",
+ "falas": [
+  "Antes de nascer, você teria escolhido os seus problemas?",
+  "Juan e Joana ouviram isso de um mentor.",
+  "Eles quiseram saber se o encontro dos dois estava marcado.",
+  "A resposta falava em plano e em escolha.",
+  "Quer entender? Está no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 2,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  },
+  {
+   "cena": "caminho_origem",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "chamada_comentarios",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem"
+   }
+  }
+ ],
+ "destaques": [
+  "problemas",
+  "mentor",
+  "marcado",
+  "escolha",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Nosso destino já está escrito? ✨\n\nAntes de nascer, você teria escolhido os seus problemas?\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê acredita em destino ou escolha? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 11,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Tudo já está marcado? No romance, antes de nascer a alma escolhe seus desafios. Mas o livre-arbítrio continua valendo. Cabe a cada um colocar o plano em prática."
+}

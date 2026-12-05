@@ -8,6 +8,7 @@ Uso (de qualquer pasta):
 Roteiro (JSON):
 {
   "titulo": "Medo de água",
+  "idioma": "pt",                      # "pt" (Português do Brasil) ou "es" (espanhol)
   "modelo": "A",                       # A = historia de paciente, B = pergunta no consultorio, C = linha do tempo
   "falas": ["Frase 1.", "Frase 2.", ...],          # 70 a 130 palavras no total
   "cenas": [ {"cena": "praia_medo", "fala": 1, "opcoes": {"prot": "mulher"}, "etiqueta": "HISTÓRIA ILUSTRATIVA"}, ... ],
@@ -22,19 +23,25 @@ Cada cena começa na primeira palavra da sua fala e vai até a próxima cena.
 Cenas disponíveis: ver animacao-3d/CENAS.md
 """
 import json, os, re, shutil, subprocess, sys
+from vozes import voz_do_idioma
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 args = [a for a in sys.argv[1:] if not a.startswith("--")]
-PREVIA, NOVA_VOZ = "--previa" in sys.argv, "--nova-voz" in sys.argv
+PREVIA, NOVA_VOZ, SO_VOZ = "--previa" in sys.argv, "--nova-voz" in sys.argv, "--so-voz" in sys.argv
 MAX_SEG = 29.0          # duração máxima de cada vídeo (Reels curto). Passou disso: dividir em partes.
 MAX_PALAVRAS = 55       # ≈ 27 s de fala na voz neural
+def abrir_pagina():     # abre o painel nos vídeos prontos; se falhar, o vídeo continua valendo
+    subprocess.run([sys.executable, os.path.join(RAIZ, "ferramentas", "painel.py"), "--abrir", "--aba=prontos"])
+
 if len(args) > 1:       # várias partes: faz uma por vez, na ordem
     flags = [a for a in sys.argv[1:] if a.startswith("--")]
     for a in args:
         print(f"\n===== {os.path.basename(a)} =====")
-        if subprocess.run(["python3", os.path.abspath(__file__), a, *flags]).returncode != 0:
+        if subprocess.run([sys.executable, os.path.abspath(__file__), a, *flags, "--sem-pagina"]).returncode != 0:
             sys.exit(f"Parou em {a}")
+    if not PREVIA and not SO_VOZ:
+        abrir_pagina()
     sys.exit(0)
 rp = os.path.abspath(args[0])
 R = json.load(open(rp))
@@ -56,16 +63,23 @@ if n_pal > MAX_PALAVRAS:
 
 # 1) projeto + voz (a voz só é refeita se as falas mudaram ou com --nova-voz)
 falas_json = os.path.join(P, "roteiro.json")
-voz_roteiro = {"motor": R.get("motor", "heygen"), "voz_heygen": R.get("voz_heygen", "a3a4aa242aaf431ea8ec2c4b3bb332fa"), "falas": R["falas"], "pausas": R.get("pausas", [0.3] * len(R["falas"]))}
-precisa_voz = NOVA_VOZ or not os.path.exists(P) or json.load(open(falas_json)).get("falas") != R["falas"]
+IDIOMA = R.get("idioma", "pt")
+assert IDIOMA in ("pt", "es"), "idioma: use pt ou es"
+# sempre voz neural nativa do idioma (a voz do computador saía ruim e foi retirada)
+voz_roteiro = {"motor": "heygen", "idioma": IDIOMA, "voz_heygen": R.get("voz_heygen") or voz_do_idioma(AQUI, IDIOMA), "falas": R["falas"], "pausas": R.get("pausas", [0.3] * len(R["falas"]))}
+if os.path.exists(P) and not os.path.exists(os.path.join(P, "assets", "audio", "voz.wav")):
+    shutil.rmtree(P)    # a voz falhou na última tentativa: começa o projeto de novo
+antigo = json.load(open(falas_json)) if os.path.exists(P) else {}
+precisa_voz = NOVA_VOZ or any(antigo.get(k) != voz_roteiro[k] for k in ("falas", "motor", "voz_heygen", "idioma"))
 if not os.path.exists(P):
     tmp = os.path.join(AQUI, "roteiros", f".voz-{slug}.json")
     json.dump(voz_roteiro, open(tmp, "w"), ensure_ascii=False)
-    run(["python3", os.path.join(AQUI, "novo_video.py"), slug, tmp]); os.remove(tmp)
+    run([sys.executable, os.path.join(AQUI, "novo_video.py"), slug, tmp]); os.remove(tmp)
 elif precisa_voz:
     json.dump(voz_roteiro, open(falas_json, "w"), ensure_ascii=False, indent=1)
     shutil.rmtree(os.path.join(P, "assets", "vo"), ignore_errors=True)
-    run(["python3", os.path.join(RAIZ, "modelo", "scripts", "gerar_voz.py"), falas_json])
+    os.remove(os.path.join(P, "assets", "audio", "voz.wav"))    # se a voz falhar, a próxima vez recomeça
+    run([sys.executable, os.path.join(RAIZ, "modelo", "scripts", "gerar_voz.py"), falas_json])
     src = os.path.join(P, "assets", "voz.wav"); dst = os.path.join(P, "assets", "audio", "voz.wav")
     run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", src, "-ac", "2", "-ar", "48000", "-c:a", "pcm_s16le", dst]); os.remove(src)
     d = json.load(open(os.path.join(P, "assets", "timing.json")))
@@ -79,6 +93,14 @@ elif precisa_voz:
         s = re.sub(r'(id="voz"[^>]*data-duration=")[\d.]+', rf'\g<1>{voz:.3f}', s)
         s = re.sub(r'\.set\(\{\}, \{\}, [\d.]+\)', f'.set({{}}, {{}}, {total})', s)
         open(fp, "w").write(s)
+
+if SO_VOZ:
+    wav = os.path.join(P, "assets", "audio", "voz.wav")
+    s = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", wav], quiet=True).stdout)
+    if s + 1.8 > MAX_SEG + .05:
+        sys.exit(f"VÍDEO LONGO DEMAIS: {s + 1.8:.1f} s (máximo {MAX_SEG:.0f} s). Encurte as falas.")
+    print(f"VOZ: {wav}")
+    sys.exit(0)
 
 # motor sempre atualizado (biblioteca de cenas e personagens)
 for f in os.listdir(os.path.join(AQUI, "motor")):
@@ -97,6 +119,9 @@ fim = ini[1:] + [total]
 catalogo = open(os.path.join(AQUI, "motor", "cenas-marca.js")).read()
 for c in cenas:
     assert f"export function {c['cena']}(" in catalogo, f"cena desconhecida: {c['cena']} (ver CENAS.md)"
+if IDIOMA == "es":
+    for c in cenas:
+        c.setdefault("opcoes", {})["idioma"] = "es"
 linhas = [f"  [(a, b) => C.{c['cena']}(a, b, {json.dumps(c.get('opcoes', {}), ensure_ascii=False)}), {a}, {b if i < len(cenas) - 1 else 999}]," for i, (c, a, b) in enumerate(zip(cenas, ini, fim))]
 open(os.path.join(P, "src", "cenas.js"), "w").write(
     f"// Gerado por fazer_video.py a partir de roteiros/{slug}.json — não edite à mão.\n"
@@ -108,7 +133,7 @@ parte = R.get("parte")
 if parte and not cenas[0].get("etiqueta"):
     cenas[0]["etiqueta"] = f"PARTE {parte['n']} DE {parte['de']}"
 if parte and parte["n"] < parte["de"] and not R.get("pill"):
-    R["pill"] = {"texto": f"CONTINUA NA PARTE {parte['n'] + 1}", "fala": len(R["falas"])}
+    R["pill"] = {"texto": f"{'CONTINÚA EN LA' if IDIOMA == 'es' else 'CONTINUA NA'} PARTE {parte['n'] + 1}", "fala": len(R["falas"])}
 for c, a, b in zip(cenas, ini, fim):
     if c.get("etiqueta"):
         el.append({"tipo": "etiqueta", "texto": c["etiqueta"], "inicio": round(a + .2, 2), "fim": round(b, 2), "topo": 230})
@@ -140,3 +165,5 @@ shutil.copy(os.path.join(P, f"{slug}.mp4"), final)
 if R.get("legenda_post"):
     open(os.path.join(RAIZ, "entregas", "videos", f"{slug}-legenda.txt"), "w").write(R["legenda_post"].strip() + "\n")
 print(f"\nVIDEO: {final}")
+if "--sem-pagina" not in sys.argv:
+    abrir_pagina()

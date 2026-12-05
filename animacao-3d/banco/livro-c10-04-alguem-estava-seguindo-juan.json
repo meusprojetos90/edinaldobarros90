@@ -1,0 +1,56 @@
+{
+ "titulo": "Alguém estava seguindo Juan",
+ "modelo": "A",
+ "falas": [
+  "Juan olhou pela janela do hotel e viu um capuz.",
+  "O homem não se mexia, só olhava para cima.",
+  "Parecia o mesmo que o seguia no Brasil.",
+  "Como ele teria chegado até ali?",
+  "E o que queria? Descubra no livro. Link na bio."
+ ],
+ "cenas": [
+  {
+   "cena": "janela_pergunta",
+   "fala": 1,
+   "opcoes": {
+    "prot": "homem"
+   },
+   "etiqueta": "DO ROMANCE"
+  },
+  {
+   "cena": "navio_tempestade",
+   "fala": 3,
+   "opcoes": {
+    "prot": "homem"
+   }
+  },
+  {
+   "cena": "porta_luz",
+   "fala": 5,
+   "opcoes": {
+    "prot": "homem",
+    "nega": false
+   }
+  }
+ ],
+ "destaques": [
+  "capuz",
+  "cima",
+  "brasil",
+  "ali",
+  "livro"
+ ],
+ "pill": {
+  "texto": "LINK NA BIO",
+  "fala": 5
+ },
+ "legenda_post": "Alguém estava seguindo Juan ✨\n\nJuan olhou pela janela do hotel e viu um capuz.\n\nA história continua no romance Amor e Missão de Almas, de Edinaldo Barros. 📖 Link na bio 🔗\n\nVocê costuma ouvir seus alertas internos? Conta nos comentários.\n\n#regressaodememoria #vidaspassadas #terapia #alma #autoconhecimento",
+ "banco": {
+  "capitulo": 10,
+  "origem": "romance",
+  "status": "novo",
+  "excluido": false,
+  "mudou": false
+ },
+ "historia": "Um homem de capuz parado, olhando para o hotel. Juan reconhece: parecia o mesmo que o seguia no Brasil. Sua intuição dizia para ter cuidado."
+}
