@@ -28,7 +28,7 @@ Quem faz: **Edimar junto com o Edinaldo**. Leva uns 20 minutos.
 ## Pronto. No dia a dia ele só usa 3 frases
 | Ele escreve | O que acontece |
 |---|---|
-| **oi** | Começa um vídeo novo (texto → história → OK → vídeo) |
+| **oi** | Abre o Painel no navegador e começa a conversa (texto → história → OK → vídeo) |
 | **salvar** | Guarda tudo no GitHub (também acontece sozinho depois de cada vídeo) |
 | **baixar atualização** | Pega a versão nova que o Edimar mandou |
 

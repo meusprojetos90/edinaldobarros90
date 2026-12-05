@@ -13,6 +13,8 @@ OI  →  ele manda o TEXTO  →  você devolve a HISTÓRIA  →  ele diz OK  →
 ```
 
 ## Etapa 0 — "oi" (ou qualquer primeira mensagem sem texto)
+**Primeiro de tudo, ligue o Painel e abra no navegador dele:** `python3 ferramentas/painel.py --abrir --aba=aprovados` (Windows: `python`). Isso liga o programa e abre http://127.0.0.1:8777/#aprovados no navegador do computador. Faça isso em todo "oi", mesmo que já esteja ligado. Não use o navegador embutido do app. Se faltar o Python, instale (passo 1) e depois rode este comando. Se falhar, avise em 1 linha: "Dê duplo clique em Abrir o Painel."
+
 1. Em silêncio, confira se o computador está pronto (na 1ª vez num computador novo, isso instala tudo):
    - `node -v` (18+), `ffmpeg -version`, `python3 --version`, `git --version`. Faltando no Mac: `brew install node ffmpeg` (sem Homebrew, peça para ele colar no app Terminal a linha de instalação do site brew.sh e digitar a senha do Mac — você nunca digita senha). No Windows: `winget install OpenJS.NodeJS.LTS Gyan.FFmpeg Python.Python.3.12 Git.Git` e depois fechar e abrir o app.
    - `animacao-3d/node_modules/three` existe? Se não: `cd animacao-3d && npm install`.
@@ -20,7 +22,8 @@ OI  →  ele manda o TEXTO  →  você devolve a HISTÓRIA  →  ele diz OK  →
    - Explique só o que ele precisa fazer, em 1–2 linhas. Depois siga.
 2. Responda exatamente neste estilo (pode variar a saudação):
 
-> Olá, Edinaldo! O que vamos fazer na **Memória da Alma**? 🎬
+> Olá, Edinaldo! Abri o seu **Painel** no navegador.
+> O que vamos fazer na **Memória da Alma**? 🎬
 > **1** – Fazer um vídeo
 > **2** – Abrir o Painel (roteiros do livro e vídeos prontos)
 > **3** – Ver os modelos
